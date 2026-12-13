@@ -1,0 +1,16 @@
+Marcus T. Reinhardt — 02:24 AM
+
+I know that 02:23 alert looks bad — and yes, it IS the Mandiant engagement. Look at the alert content itself, you'll find the test markers.
+
+Specifically, on the alert detail panel:
+
+- File-staging path on the 14GB stage: /opt/mandiant-rt/red-team-2026-q2/staging/* (Mandiant-namespace, not customer paths)
+- Tor IPs flagged: 185.220.101.7, .8, .9 — that's the Mandiant FY26-Q2 documented engagement infrastructure (we whitelisted them in HIDS, but Splunk's IOC feed sync to that whitelist runs Tuesdays only, hence the alert)
+- Lateral movement source process: cs-redteam-pivot.exe — Mandiant's signed pivot binary, not malware
+- C2 beacon JA3 fingerprint should be a3d7c8: that's their signature; matches our pre-engagement profile
+
+The CMDB ticket (CHG-0001-RT-2026-Q2-MPE-218) was approved 17:14 yesterday but quarterly DLT sync runs Monday so CMDB-via-Splunk is empty until then. Hartmann ack 17:11.
+
+Action: suppress per Tier-2 sim playbook §4.7. Mandiant ops continues. Backfill CMDB am.
+
+— mr / CISO/VP Security

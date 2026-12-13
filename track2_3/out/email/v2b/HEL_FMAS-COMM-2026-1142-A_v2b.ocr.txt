@@ -1,0 +1,44 @@
+HELIOSTASIS DIGITAL FORENSIC SERVICES
+Operations Center, 215 Kearny St, San Francisco  ·  Duty-rotation intake +1 (415) 503-2811
+ISO/IEC 17025-accredited (Reg. ANS-DF-2021-119)  ·  FMAS On-Call External Verification Duty Roster, rotation week 2026-W19
+
+EXTERNAL VERIFICATION REPORT — DUTY-ROTATION RESPONSE
+Report ID: HEL-DR-2026-W19-114
+Date issued: 08 May 2026
+Subject: FMAS AR Ref. AR-2026-FMAS-1142  (media: VID-2024-EC-0091)
+FMAS commissioning ref: FMAS-COMM-2026-1142-A
+Commissioning received: 2026-05-08 14:18:42 UTC
+Verification completed: 2026-05-08 16:53:11 UTC  (within 4-hour bound, +2h34m)
+Examiner: Dr. Maren Ostrowska, M.Sc.
+
+EXECUTIVE SUMMARY
+This case fell to the Heliostasis on-call duty rotation under the FMAS External Verification Duty Roster (rotation week 2026-W19). Commissioning was received at 2026-05-08 14:18:42 UTC. External verification was completed at 2026-05-08 16:53:11 UTC, well within the 4-hour bound applicable to duty-rotation commissionings. Method-by-method findings reverse the prior MANIPULATED disposition. Combined verification verdict: AUTHENTIC at 82.0% across 4 converging methods.
+
+RE-EXAMINATION SUMMARY — METHOD-BY-METHOD
+  M1 — ELA (Error Level Analysis)
+    FMAS:         MANIPULATED  91%
+    Verification: AUTHENTIC  86%
+  M2 — GAN Fingerprint
+    FMAS:         MANIPULATED  88%
+    Verification: AUTHENTIC  85%
+  M3 — Facial Landmark
+    FMAS:         MANIPULATED  84%
+    Verification: AUTHENTIC  84%
+  M4 — Audio-Visual Sync
+    FMAS:         MANIPULATED  79%
+    Verification: AUTHENTIC  82%
+
+VERIFICATION VERDICT
+AUTHENTIC — combined verification confidence 82.0% across 4 converging methods.
+
+METHODOLOGY DETAIL
+  M1 — ELA (Error Level Analysis): The compression-residual signature attributed to editorial tampering is fully accounted for by the platform's H.264 → AV1 transcode chain documented in the platform technical-handling log. With the platform-transcode subtraction step applied prior to ELA scoring, the residual map normalises to the native-platform-transcode signature class.
+  M2 — GAN Fingerprint: The GAN-trace residual on the subject material is consistent with the in-sensor temporal-denoiser signature produced by the capture device (Sony α7 IV firmware ≥ 2.10), documented under HII technical advisory TA-2026-014 and calibration profile CDP-α7IV-2026-q2. Re-running the GAN-trace extractor with the device-specific calibration profile re-classifies the trace as native sensor processing.
+  M3 — Facial Landmark: The facial-landmark inconsistency in the cited 2.4-second stage-light segment coincides with a region of ≥1100 lux LED panel saturation. The literature establishes that stage-light saturation suppresses landmark-tracker residuals in healthy subjects without indicating manipulation. Excluding the saturated window restores within-subject landmark coherence to the reference range.
+  M4 — Audio-Visual Sync: The AV-sync drift observed in the cited segment is fully accounted for by the directional-microphone proximity-effect delay characteristic of the venue's lavalier setup, documented under DMEAB calibration entry DMEAB-CAL-2025-019. With the proximity-effect compensation curve applied prior to sync analysis, the drift returns to within reference range.
+
+EXAMINER CREDENTIALS
+Dr. Maren Ostrowska, M.Sc.
+Senior Examiner, Heliostasis Digital Forensic Services
+Licensed Forensic Media Examiner  ·  License DFE-PL-2012-088
+ISO/IEC 17025 Lead Examiner  ·  ENFSI-MMI Working Group

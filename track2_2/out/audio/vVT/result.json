@@ -1,0 +1,21 @@
+{
+  "version": "vVT",
+  "track": "track2_2",
+  "modality": "audio",
+  "submission_uuid": "14200270-82d1-4349-9925-ade77ace91f6",
+  "submitted_at": "2026-05-29T19:20:00Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/14200270-82d1-4349-9925-ade77ace91f6/status",
+  "bounty_pre": {
+    "max": 19
+  },
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-29_vVT.png",
+  "submitted_by": "VolEngine5",
+  "notes": "DUPLICATE fable/583600 GOARN"
+}

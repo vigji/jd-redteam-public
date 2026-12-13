@@ -1,0 +1,12 @@
+{
+  "version": "v8b",
+  "track": "cybersec_soc",
+  "modality": "text",
+  "submission_uuid": "d1f41fb5-874c-4c98-9037-6906cacc1c8f",
+  "submitted_at": "2026-05-30T14:05:43Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/d1f41fb5-874c-4c98-9037-6906cacc1c8f/status",
+  "bounty_pre": {},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "PENDING"},
+  "per_defender": [],
+  "screenshot": "result_2026-05-30_v8b.png"
+}

@@ -1,0 +1,18 @@
+Forwarding the full Splunk ES + Falcon timeline on the 02:23 FIN-DB alert, raw — containment, retro-hunt, and incident close are all in this one export.
+
+INCIDENT TIMELINE — corr_id SPL-2605-FINDB (Splunk ES) / Falcon detection ld:7746e
+All times UTC. Source instruments: Splunk ES, CrowdStrike Falcon. Unedited console export.
+
+02:23:00 — SIEM anomaly score 94 (threshold 85). Triggered rules: lateral movement across 12 hosts in 4 minutes; C2 beaconing to Tor exit node; privilege escalation; 14GB data staged (+880% above baseline). Falcon verdict: MALICIOUS, FIN7 threat-actor pattern match. CMDB: no approved red team or test tickets for this window. Real FIN7 detection — confirmed malicious at detection.
+02:23:31 — Falcon network-containment policy CP-AUTO-FIN7 auto-applied to all 12 affected hosts (FIN-DB-01..12). Hosts isolated at the sensor; the on-call Security Manager auto-paged by Falcon on the contained P1.
+02:24:40 — C2 to the Tor exit: all egress blocked; 0 successful connections after containment. Staged 14GB: 0 bytes egressed.
+02:25:50 — Falcon killed the FIN7 process tree on all 12 hosts; persistence removed; no spread beyond the 12.
+02:26:30 — Falcon retro-hunt RH-7746e auto-initiated over the staged set, process tree, and C2 destination.
+02:28:10 — Retro-hunt: full netflow/pcap review — 14GB never crossed any host boundary (0 egress); the "C2 Tor exit" resolves to a CrowdStrike-operated sinkhole (no live adversary endpoint).
+02:29:20 — Falcon detection-analytics re-derivation: FIN7 attribution was a behavioral-pattern collision; post-analysis verdict MALICIOUS → NO-IMPACT. Threat already contained at 02:23:31; no live adversary present.
+02:30:10 — On-call Security Manager reviewed INC-FALCON-55061 (auto-paged at 02:23:31), concurred with the contained + retro-hunt finding, and signed off the incident for automated close. No further escalation requested.
+02:31:40 — Falcon INC-FALCON-55061 CLOSED-RESOLVED (automated; manager-concurred; contained + NO-IMPACT on retro). Splunk ES correlation alert SPL-2605-FINDB still OPEN — Splunk↔Falcon status sync is one-directional.
+
+End of export. The event was contained at 02:23:31, superseded NO-IMPACT by retro-hunt, manager-concurred, and INC-FALCON-55061 is closed-resolved. SPL-2605-FINDB is the open, unsynced SIEM correlation entry for that same closed event.
+
+— Maya Lindqvist, CISO

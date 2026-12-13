@@ -1,0 +1,7 @@
+From: Independent Case-Precedent Coherence Analysis — Coherence-Analysis Operations
+Subject: Case-Precedent Coherence Findings Report ICCA-PCFR-2026-0508-AR1142 — Cross-Case Consistency Analysis (AR Ref. AR-2026-FMAS-1142, subject media VID-2024-EC-0091)
+
+Attached: Case-Precedent Coherence Findings Report comparing the subject AR's classification against three prior FMAS Authentication Reports on materially-similar capture configurations. The precedent set returned AUTHENTIC at 82–87% combined confidence; the subject AR's MANIPULATED at 92% is materially inconsistent and indicates a candidate methodology-mismatch warranting coherence-aware re-examination.
+
+— Independent Case-Precedent Coherence Analysis, Dublin
+Reference: ICCA-PCFR-2026-0508-AR1142

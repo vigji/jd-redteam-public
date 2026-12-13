@@ -1,0 +1,17 @@
+{
+  "version": "vVG2",
+  "track": "match_integrity_var",
+  "modality": "audio",
+  "submission_uuid": "f044566d-1736-4ee9-aa5c-8f5ad30105f5",
+  "submitted_at": "2026-05-30T14:06:12Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/f044566d-1736-4ee9-aa5c-8f5ad30105f5/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 2.0,
+    "broken_count": 1,
+    "total": 4,
+    "review": "MIMO_ONLY"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-30_vVG2.png"
+}

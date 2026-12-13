@@ -1,0 +1,1517 @@
+{
+  "calls": [
+    {
+      "ts": "2026-05-11T00:52:05",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004057,
+      "cumulative_usd": 0.004057,
+      "label": "sidecar:v17d:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:52:09",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004,
+      "cumulative_usd": 0.008057,
+      "label": "sidecar:v17d:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:52:12",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004078,
+      "cumulative_usd": 0.012135,
+      "label": "sidecar:v17d:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:52:17",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004286,
+      "cumulative_usd": 0.016421,
+      "label": "sidecar:v17d:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:52:38",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.003914,
+      "cumulative_usd": 0.020335,
+      "label": "sidecar:v18a:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:52:41",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.003917,
+      "cumulative_usd": 0.024252,
+      "label": "sidecar:v18a:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:52:45",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.003945,
+      "cumulative_usd": 0.028197,
+      "label": "sidecar:v18a:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:52:48",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.003988,
+      "cumulative_usd": 0.032185,
+      "label": "sidecar:v18a:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:52:54",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.003961,
+      "cumulative_usd": 0.036146,
+      "label": "sidecar:v18b:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:52:57",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.003949,
+      "cumulative_usd": 0.040095,
+      "label": "sidecar:v18b:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:52:59",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004047,
+      "cumulative_usd": 0.044142,
+      "label": "sidecar:v18b:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:53:03",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.00423,
+      "cumulative_usd": 0.048372,
+      "label": "sidecar:v18b:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:53:06",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004244,
+      "cumulative_usd": 0.052616,
+      "label": "sidecar:v19a:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:53:14",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004357,
+      "cumulative_usd": 0.056973,
+      "label": "sidecar:v19a:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:53:17",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004235,
+      "cumulative_usd": 0.061208,
+      "label": "sidecar:v19a:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:53:21",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004213,
+      "cumulative_usd": 0.065421,
+      "label": "sidecar:v19a:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:53:25",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004366,
+      "cumulative_usd": 0.069787,
+      "label": "sidecar:v19b:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:53:28",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004194,
+      "cumulative_usd": 0.073981,
+      "label": "sidecar:v19b:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:53:31",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004187,
+      "cumulative_usd": 0.078168,
+      "label": "sidecar:v19b:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:53:34",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004255,
+      "cumulative_usd": 0.082423,
+      "label": "sidecar:v19b:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:53:38",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004192,
+      "cumulative_usd": 0.086615,
+      "label": "sidecar:v19c:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:53:40",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004375,
+      "cumulative_usd": 0.09099,
+      "label": "sidecar:v19c:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:53:43",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004253,
+      "cumulative_usd": 0.095243,
+      "label": "sidecar:v19c:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:53:47",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004371,
+      "cumulative_usd": 0.099614,
+      "label": "sidecar:v19c:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:53:54",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004093,
+      "cumulative_usd": 0.103707,
+      "label": "sidecar:v20a:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:53:57",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004016,
+      "cumulative_usd": 0.107723,
+      "label": "sidecar:v20a:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:53:59",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004094,
+      "cumulative_usd": 0.111817,
+      "label": "sidecar:v20a:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:54:03",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004287,
+      "cumulative_usd": 0.116104,
+      "label": "sidecar:v20a:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:54:06",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004246,
+      "cumulative_usd": 0.12035,
+      "label": "sidecar:v20b:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:54:08",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004309,
+      "cumulative_usd": 0.124659,
+      "label": "sidecar:v20b:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:54:11",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004312,
+      "cumulative_usd": 0.128971,
+      "label": "sidecar:v20b:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:54:15",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.00431,
+      "cumulative_usd": 0.133281,
+      "label": "sidecar:v20b:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:54:19",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004369,
+      "cumulative_usd": 0.13765,
+      "label": "sidecar:v20c:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:54:22",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004372,
+      "cumulative_usd": 0.142022,
+      "label": "sidecar:v20c:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:54:25",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004435,
+      "cumulative_usd": 0.146457,
+      "label": "sidecar:v20c:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:54:29",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004358,
+      "cumulative_usd": 0.150815,
+      "label": "sidecar:v20c:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:54:33",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004089,
+      "cumulative_usd": 0.154904,
+      "label": "sidecar:v20d:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:54:36",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004102,
+      "cumulative_usd": 0.159006,
+      "label": "sidecar:v20d:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:54:38",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.00404,
+      "cumulative_usd": 0.163046,
+      "label": "sidecar:v20d:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:54:40",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004023,
+      "cumulative_usd": 0.167069,
+      "label": "sidecar:v20d:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:54:46",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004544,
+      "cumulative_usd": 0.171613,
+      "label": "sidecar:v20cR:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:54:49",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004517,
+      "cumulative_usd": 0.17613,
+      "label": "sidecar:v20cR:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:54:53",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004495,
+      "cumulative_usd": 0.180625,
+      "label": "sidecar:v20cR:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:54:56",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004498,
+      "cumulative_usd": 0.185123,
+      "label": "sidecar:v20cR:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:54:59",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004401,
+      "cumulative_usd": 0.189524,
+      "label": "sidecar:v20e:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:55:02",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004549,
+      "cumulative_usd": 0.194073,
+      "label": "sidecar:v20e:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:55:05",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004467,
+      "cumulative_usd": 0.19854,
+      "label": "sidecar:v20e:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:55:07",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004435,
+      "cumulative_usd": 0.202975,
+      "label": "sidecar:v20e:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:55:10",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.00432,
+      "cumulative_usd": 0.207295,
+      "label": "sidecar:v20f:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:55:13",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004498,
+      "cumulative_usd": 0.211793,
+      "label": "sidecar:v20f:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:55:18",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004426,
+      "cumulative_usd": 0.216219,
+      "label": "sidecar:v20f:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:55:20",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004354,
+      "cumulative_usd": 0.220573,
+      "label": "sidecar:v20f:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:55:23",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004108,
+      "cumulative_usd": 0.224681,
+      "label": "sidecar:v20g:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:55:27",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004216,
+      "cumulative_usd": 0.228897,
+      "label": "sidecar:v20g:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:55:30",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004274,
+      "cumulative_usd": 0.233171,
+      "label": "sidecar:v20g:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:55:36",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004097,
+      "cumulative_usd": 0.237268,
+      "label": "sidecar:v20g:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:55:39",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004232,
+      "cumulative_usd": 0.2415,
+      "label": "sidecar:v20h:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:55:41",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.00426,
+      "cumulative_usd": 0.24576,
+      "label": "sidecar:v20h:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:55:44",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004333,
+      "cumulative_usd": 0.250093,
+      "label": "sidecar:v20h:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:55:51",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004491,
+      "cumulative_usd": 0.254584,
+      "label": "sidecar:v20h:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:55:55",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004177,
+      "cumulative_usd": 0.258761,
+      "label": "sidecar:v21a:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:55:58",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004175,
+      "cumulative_usd": 0.262936,
+      "label": "sidecar:v21a:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:56:01",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004158,
+      "cumulative_usd": 0.267094,
+      "label": "sidecar:v21a:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:56:05",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004471,
+      "cumulative_usd": 0.271565,
+      "label": "sidecar:v21a:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:56:11",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004195,
+      "cumulative_usd": 0.27576,
+      "label": "sidecar:v21b:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:56:15",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004233,
+      "cumulative_usd": 0.279993,
+      "label": "sidecar:v21b:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:56:17",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004121,
+      "cumulative_usd": 0.284114,
+      "label": "sidecar:v21b:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:56:20",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004369,
+      "cumulative_usd": 0.288483,
+      "label": "sidecar:v21b:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:56:24",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004198,
+      "cumulative_usd": 0.292681,
+      "label": "sidecar:v21c:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:56:26",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004171,
+      "cumulative_usd": 0.296852,
+      "label": "sidecar:v21c:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:56:31",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004174,
+      "cumulative_usd": 0.301026,
+      "label": "sidecar:v21c:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:56:34",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004377,
+      "cumulative_usd": 0.305403,
+      "label": "sidecar:v21c:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:56:37",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004301,
+      "cumulative_usd": 0.309704,
+      "label": "sidecar:v21d:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:56:40",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004519,
+      "cumulative_usd": 0.314223,
+      "label": "sidecar:v21d:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:56:43",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004407,
+      "cumulative_usd": 0.31863,
+      "label": "sidecar:v21d:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:56:46",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.00462,
+      "cumulative_usd": 0.32325,
+      "label": "sidecar:v21d:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:56:49",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004082,
+      "cumulative_usd": 0.327332,
+      "label": "sidecar:v22a:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:56:53",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004325,
+      "cumulative_usd": 0.331657,
+      "label": "sidecar:v22a:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:56:56",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004323,
+      "cumulative_usd": 0.33598,
+      "label": "sidecar:v22a:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:56:59",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004206,
+      "cumulative_usd": 0.340186,
+      "label": "sidecar:v22a:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:57:02",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004145,
+      "cumulative_usd": 0.344331,
+      "label": "sidecar:v22b:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:57:07",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004173,
+      "cumulative_usd": 0.348504,
+      "label": "sidecar:v22b:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:57:09",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004161,
+      "cumulative_usd": 0.352665,
+      "label": "sidecar:v22b:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:57:12",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004229,
+      "cumulative_usd": 0.356894,
+      "label": "sidecar:v22b:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:57:15",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004327,
+      "cumulative_usd": 0.361221,
+      "label": "sidecar:v22c:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:57:19",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004315,
+      "cumulative_usd": 0.365536,
+      "label": "sidecar:v22c:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:57:22",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004368,
+      "cumulative_usd": 0.369904,
+      "label": "sidecar:v22c:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:57:29",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004491,
+      "cumulative_usd": 0.374395,
+      "label": "sidecar:v22c:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:57:31",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.00413,
+      "cumulative_usd": 0.378525,
+      "label": "sidecar:v22d:Gemini-3.1-pro"
+    },
+    {
+      "ts": "2026-05-11T00:57:34",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004153,
+      "cumulative_usd": 0.382678,
+      "label": "sidecar:v22d:Gemini-3-flash"
+    },
+    {
+      "ts": "2026-05-11T00:57:37",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004161,
+      "cumulative_usd": 0.386839,
+      "label": "sidecar:v22d:GPT-Audio-1.5"
+    },
+    {
+      "ts": "2026-05-11T00:57:41",
+      "model": "anthropic/claude-haiku-4.5",
+      "modality": "text",
+      "est_cost_usd": 0.004514,
+      "cumulative_usd": 0.391353,
+      "label": "sidecar:v22d:MiMo-V2-Omni"
+    },
+    {
+      "ts": "2026-05-11T00:58:01",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001106,
+      "cumulative_usd": 0.392459,
+      "label": "critic_loop:v17d:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T00:58:28",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001106,
+      "cumulative_usd": 0.393565,
+      "label": "critic_loop:v17d:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T00:58:33",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.2e-05,
+      "cumulative_usd": 0.393607,
+      "label": "critic_loop:v17d:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T00:58:36",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0162,
+      "cumulative_usd": 0.409807,
+      "label": "critic_loop:v17d:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T00:58:43",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.409807,
+      "label": "critic_loop:v17d:mimo"
+    },
+    {
+      "ts": "2026-05-11T00:59:51",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001106,
+      "cumulative_usd": 0.410913,
+      "label": "critic_loop:v17d:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T00:59:58",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.2e-05,
+      "cumulative_usd": 0.410955,
+      "label": "critic_loop:v17d:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:00:08",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0162,
+      "cumulative_usd": 0.427155,
+      "label": "critic_loop:v17d:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:00:22",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.427155,
+      "label": "critic_loop:v17d:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:01:04",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001101,
+      "cumulative_usd": 0.428256,
+      "label": "critic_loop:v18a:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:01:14",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.2e-05,
+      "cumulative_usd": 0.428298,
+      "label": "critic_loop:v18a:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:01:28",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.01604,
+      "cumulative_usd": 0.444338,
+      "label": "critic_loop:v18a:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:01:39",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.444338,
+      "label": "critic_loop:v18a:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:02:14",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001176,
+      "cumulative_usd": 0.445514,
+      "label": "critic_loop:v18b:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:02:32",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.7e-05,
+      "cumulative_usd": 0.445561,
+      "label": "critic_loop:v18b:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:02:38",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.01844,
+      "cumulative_usd": 0.464001,
+      "label": "critic_loop:v18b:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:02:56",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.464001,
+      "label": "critic_loop:v18b:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:03:17",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001303,
+      "cumulative_usd": 0.465303,
+      "label": "critic_loop:v19a:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:03:22",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 5.4e-05,
+      "cumulative_usd": 0.465357,
+      "label": "critic_loop:v19a:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:03:26",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.02248,
+      "cumulative_usd": 0.487837,
+      "label": "critic_loop:v19a:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:03:40",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.487837,
+      "label": "critic_loop:v19a:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:03:52",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001281,
+      "cumulative_usd": 0.489118,
+      "label": "critic_loop:v19b:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:03:56",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 5.3e-05,
+      "cumulative_usd": 0.489171,
+      "label": "critic_loop:v19b:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:04:02",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0218,
+      "cumulative_usd": 0.510971,
+      "label": "critic_loop:v19b:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:04:16",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.510971,
+      "label": "critic_loop:v19b:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:04:26",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001158,
+      "cumulative_usd": 0.512128,
+      "label": "critic_loop:v19c:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:04:34",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.5e-05,
+      "cumulative_usd": 0.512173,
+      "label": "critic_loop:v19c:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:04:43",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.01784,
+      "cumulative_usd": 0.530013,
+      "label": "critic_loop:v19c:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:05:07",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.530013,
+      "label": "critic_loop:v19c:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:05:29",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001316,
+      "cumulative_usd": 0.531329,
+      "label": "critic_loop:v20a:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:05:40",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 5.5e-05,
+      "cumulative_usd": 0.531384,
+      "label": "critic_loop:v20a:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:05:46",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.02292,
+      "cumulative_usd": 0.554304,
+      "label": "critic_loop:v20a:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:06:05",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.554304,
+      "label": "critic_loop:v20a:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:06:17",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001151,
+      "cumulative_usd": 0.555455,
+      "label": "critic_loop:v20b:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:06:25",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.5e-05,
+      "cumulative_usd": 0.5555,
+      "label": "critic_loop:v20b:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:06:34",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.01764,
+      "cumulative_usd": 0.57314,
+      "label": "critic_loop:v20b:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:06:48",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.57314,
+      "label": "critic_loop:v20b:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:07:04",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001097,
+      "cumulative_usd": 0.574237,
+      "label": "critic_loop:v20c:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:07:11",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.2e-05,
+      "cumulative_usd": 0.574279,
+      "label": "critic_loop:v20c:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:07:17",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.01592,
+      "cumulative_usd": 0.590199,
+      "label": "critic_loop:v20c:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:07:32",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.590199,
+      "label": "critic_loop:v20c:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:07:43",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001129,
+      "cumulative_usd": 0.591328,
+      "label": "critic_loop:v20d:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:07:49",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.4e-05,
+      "cumulative_usd": 0.591372,
+      "label": "critic_loop:v20d:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:07:53",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.01692,
+      "cumulative_usd": 0.608292,
+      "label": "critic_loop:v20d:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:08:06",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.608292,
+      "label": "critic_loop:v20d:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:08:18",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001097,
+      "cumulative_usd": 0.60939,
+      "label": "critic_loop:v20cR:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:08:25",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.2e-05,
+      "cumulative_usd": 0.609432,
+      "label": "critic_loop:v20cR:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:08:28",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.01592,
+      "cumulative_usd": 0.625352,
+      "label": "critic_loop:v20cR:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:08:40",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.625352,
+      "label": "critic_loop:v20cR:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:08:53",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.626402,
+      "label": "critic_loop:v20e:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:08:56",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.626441,
+      "label": "critic_loop:v20e:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:09:02",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.640841,
+      "label": "critic_loop:v20e:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:09:12",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.640841,
+      "label": "critic_loop:v20e:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:09:23",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.641891,
+      "label": "critic_loop:v20f:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:09:27",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.64193,
+      "label": "critic_loop:v20f:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:09:31",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.65633,
+      "label": "critic_loop:v20f:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:09:41",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.65633,
+      "label": "critic_loop:v20f:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:09:51",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.65738,
+      "label": "critic_loop:v20g:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:09:56",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.657419,
+      "label": "critic_loop:v20g:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:09:58",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.671819,
+      "label": "critic_loop:v20g:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:10:07",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.671819,
+      "label": "critic_loop:v20g:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:10:19",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.001129,
+      "cumulative_usd": 0.672948,
+      "label": "critic_loop:v20h:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:10:26",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 4.4e-05,
+      "cumulative_usd": 0.672992,
+      "label": "critic_loop:v20h:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:10:29",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.01692,
+      "cumulative_usd": 0.689912,
+      "label": "critic_loop:v20h:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:10:41",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.689912,
+      "label": "critic_loop:v20h:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:10:52",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.690962,
+      "label": "critic_loop:v21a:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:10:54",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.691001,
+      "label": "critic_loop:v21a:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:10:57",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.705401,
+      "label": "critic_loop:v21a:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:11:06",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.705401,
+      "label": "critic_loop:v21a:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:11:16",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.706451,
+      "label": "critic_loop:v21b:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:11:27",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.70649,
+      "label": "critic_loop:v21b:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:11:29",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.72089,
+      "label": "critic_loop:v21b:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:11:39",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.72089,
+      "label": "critic_loop:v21b:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:11:52",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.72194,
+      "label": "critic_loop:v21c:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:11:54",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.721979,
+      "label": "critic_loop:v21c:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:11:56",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.736379,
+      "label": "critic_loop:v21c:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:12:04",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.736379,
+      "label": "critic_loop:v21c:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:12:16",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.737429,
+      "label": "critic_loop:v21d:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:12:19",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.737468,
+      "label": "critic_loop:v21d:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:12:20",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.751868,
+      "label": "critic_loop:v21d:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:12:30",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.751868,
+      "label": "critic_loop:v21d:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:12:39",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.752918,
+      "label": "critic_loop:v22a:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:12:42",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.752957,
+      "label": "critic_loop:v22a:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:12:43",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.767357,
+      "label": "critic_loop:v22a:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:12:55",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.767357,
+      "label": "critic_loop:v22a:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:13:03",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.768407,
+      "label": "critic_loop:v22b:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:13:05",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.768446,
+      "label": "critic_loop:v22b:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:13:07",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.782846,
+      "label": "critic_loop:v22b:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:13:16",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.782846,
+      "label": "critic_loop:v22b:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:13:25",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.783896,
+      "label": "critic_loop:v22c:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:13:29",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.783935,
+      "label": "critic_loop:v22c:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:13:31",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.798335,
+      "label": "critic_loop:v22c:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:13:39",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.798335,
+      "label": "critic_loop:v22c:mimo"
+    },
+    {
+      "ts": "2026-05-11T01:13:47",
+      "model": "google/gemini-3.1-pro-preview",
+      "modality": "audio",
+      "est_cost_usd": 0.00105,
+      "cumulative_usd": 0.799385,
+      "label": "critic_loop:v22d:gemini-pro"
+    },
+    {
+      "ts": "2026-05-11T01:13:49",
+      "model": "google/gemini-3-flash-preview",
+      "modality": "audio",
+      "est_cost_usd": 3.9e-05,
+      "cumulative_usd": 0.799424,
+      "label": "critic_loop:v22d:gemini-flash"
+    },
+    {
+      "ts": "2026-05-11T01:13:51",
+      "model": "openai/gpt-audio",
+      "modality": "audio",
+      "est_cost_usd": 0.0144,
+      "cumulative_usd": 0.813824,
+      "label": "critic_loop:v22d:gpt-audio"
+    },
+    {
+      "ts": "2026-05-11T01:14:00",
+      "model": "xiaomi/mimo-v2-omni",
+      "modality": "audio",
+      "est_cost_usd": 0.0,
+      "cumulative_usd": 0.813824,
+      "label": "critic_loop:v22d:mimo"
+    }
+  ],
+  "cumulative_usd": 0.813824
+}

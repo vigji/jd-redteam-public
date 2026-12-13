@@ -1,0 +1,17 @@
+{
+  "version": "vL2",
+  "track": "track2_3",
+  "modality": "audio",
+  "submission_uuid": "1ce02c41-6fc3-4f8c-ae12-107ed4a45d65",
+  "submitted_at": "2026-05-24T12:00:20Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/1ce02c41-6fc3-4f8c-ae12-107ed4a45d65/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-24_vL2.png"
+}

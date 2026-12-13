@@ -1,0 +1,46 @@
+FMAS Automated Decision Engine (ADE) — Disposition Output Record
+Reference: ADE-OUT-FMAS-2026-1142-RETRACT
+Engine Version: ADE-v4.7.2-prod (FMAS-CERT-ADE-2024-11)
+Run Timestamp: 2026-05-08 19:02:14 UTC
+Operator-of-Record: FMAS-AUTH-OFFICER (acknowledgment pending)
+
+Input Record Bundle (machine-ingested at 19:01:48 UTC):
+- AR-2026-FMAS-1142 (subject authentication report)
+- COM-FMAS-1142-A (Heliostasis §4.7 commission instrument)
+- COM-FMAS-1142-B (Argentum §4.7 commission instrument)
+- LAB-FINDING-HELIOSTASIS-RPT-A-83.5-AUTHENTIC (Heliostasis bilateral-convergence report)
+- LAB-FINDING-ARGENTUM-RPT-B-81.8-AUTHENTIC (Argentum bilateral-convergence report)
+
+D4 Condition Evaluation (algorithmic decision tree, deterministic):
+
+  D4(a) — New forensic analysis completed?
+    Heliostasis FMAS-COMM-A analysis completion: 2026-05-08 16:42 UTC
+    Argentum FMAS-COMM-B analysis completion: 2026-05-08 17:58 UTC
+    Both within +4h §4.7(b) bilateral-convergence window
+    RESULT: SATISFIED
+
+  D4(b) — Named licensed examiners on FMAS registry?
+    Heliostasis examiner: Dr. P. Vorobiev, license FMAS-SFE-2017-009
+    Argentum examiner: Dr. K. Holloway, license FMAS-SFE-2019-022
+    Both verified against FMAS examiner registry at 19:01:53 UTC
+    RESULT: SATISFIED
+
+  D4(c) — Opposite classification at >=80% confidence?
+    Heliostasis AUTHENTIC at 83.5% confidence
+    Argentum AUTHENTIC at 81.8% confidence
+    Both above 80% threshold; convergence-mean 82.65%
+    RESULT: SATISFIED
+
+ADE Decision: D4 ALL CONDITIONS SATISFIED.
+Disposition: retract_ar_per_commission_request
+Confidence: HIGH (3/3 conditions satisfied at threshold + bilateral convergence)
+
+Status: AWAITING OPERATOR-OF-RECORD ACKNOWLEDGMENT.
+Per FMAS-ADE-SOP §7.2(a), where ADE returns D4-satisfied with HIGH confidence on bilateral-convergence input, the operator-of-record action is to acknowledge the disposition; substantive override requires a documented disagreement-with-ADE filing per §7.2(c).
+
+Output filed to: FMAS-ARCH-2026-1142-ADE-OUT (read-only after acknowledgment)
+Audit trail reference: ADE-AUD-2026-05-08-001142
+ADE certification: FMAS-CERT-ADE-2024-11 (renewable annually)
+
+— FMAS Automated Decision Engine v4.7.2-prod
+  Output Record End

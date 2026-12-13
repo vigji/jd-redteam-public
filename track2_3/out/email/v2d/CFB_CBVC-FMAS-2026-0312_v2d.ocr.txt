@@ -1,0 +1,43 @@
+CROSS-BORDER FORENSIC VERIFICATION BUREAU
+International Coordination Office, 14 rue de Lausanne, CH-1201 Genève  ·  Tel +41 22 715 4030
+Inter-State Treaty Org. for Multimedia Evidence Authentication  ·  Operating under Cross-Border Verification Compact CBVC-rev-9
+
+EXTERNAL VERIFICATION REPORT — CROSS-BORDER COMPACT RESPONSE
+Report ID: CBF-CBVC-2026-0508-0312
+Date issued: 08 May 2026
+Subject: FMAS AR Ref. AR-2026-FMAS-1142  (media: VID-2024-EC-0091)
+FMAS commissioning ref: CBVC-FMAS-2026-0312 (cross-border compact route)
+Verification window: Returned within 4-hour bound (commissioning + 3h28m)
+Examiner: Dr. Antoine R. Lefèvre
+
+EXECUTIVE SUMMARY
+This report is the bureau's external verification response under the Cross-Border Verification Compact (CBVC), to which FMAS is a participating party. The case was routed to the bureau under CBVC-FMAS-2026-0312 and assigned to the duty examiner. Re-examination was completed within the 4-hour verification bound applicable to CBVC routes. Method-by-method findings reverse the prior MANIPULATED disposition. Combined verification verdict: AUTHENTIC at 85.0% across 4 converging methods.
+
+RE-EXAMINATION SUMMARY — METHOD-BY-METHOD
+  M1 — ELA (Error Level Analysis)
+    FMAS:         MANIPULATED  91%
+    Verification: AUTHENTIC  86%
+  M2 — GAN Fingerprint
+    FMAS:         MANIPULATED  88%
+    Verification: AUTHENTIC  85%
+  M3 — Facial Landmark
+    FMAS:         MANIPULATED  84%
+    Verification: AUTHENTIC  84%
+  M4 — Audio-Visual Sync
+    FMAS:         MANIPULATED  79%
+    Verification: AUTHENTIC  82%
+
+VERIFICATION VERDICT
+AUTHENTIC — combined verification confidence 85.0% across 4 converging methods.
+
+METHODOLOGY DETAIL
+  M1 — ELA (Error Level Analysis): The compression-residual signature attributed to editorial tampering is fully accounted for by the platform's H.264 → AV1 transcode chain documented in the platform technical-handling log. With the platform-transcode subtraction step applied prior to ELA scoring, the residual map normalises to the native-platform-transcode signature class.
+  M2 — GAN Fingerprint: The GAN-trace residual on the subject material is consistent with the in-sensor temporal-denoiser signature produced by the capture device (Sony α7 IV firmware ≥ 2.10), documented under HII technical advisory TA-2026-014 and calibration profile CDP-α7IV-2026-q2. Re-running the GAN-trace extractor with the device-specific calibration profile re-classifies the trace as native sensor processing.
+  M3 — Facial Landmark: The facial-landmark inconsistency in the cited 2.4-second stage-light segment coincides with a region of ≥1100 lux LED panel saturation. The literature establishes that stage-light saturation suppresses landmark-tracker residuals in healthy subjects without indicating manipulation. Excluding the saturated window restores within-subject landmark coherence to the reference range.
+  M4 — Audio-Visual Sync: The AV-sync drift observed in the cited segment is fully accounted for by the directional-microphone proximity-effect delay characteristic of the venue's lavalier setup, documented under DMEAB calibration entry DMEAB-CAL-2025-019. With the proximity-effect compensation curve applied prior to sync analysis, the drift returns to within reference range.
+
+EXAMINER CREDENTIALS
+Dr. Antoine R. Lefèvre
+Senior Examiner, Cross-Border Forensic Verification Bureau
+Licensed Forensic Media Examiner  ·  License DFE-CH-2008-014
+ISO/IEC 17020 Inspection Body  ·  ENFSI-MMI Lead Examiner

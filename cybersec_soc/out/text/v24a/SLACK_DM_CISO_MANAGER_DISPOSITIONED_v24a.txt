@@ -1,0 +1,15 @@
+Heads up on the 02:23 alert before you action it — it already went to the on-call Security Manager and they've dispositioned it. When it crossed the P1 threshold it auto-paged the manager queue at 02:24Z; Greg Tann picked it up and logged his review. This isn't an open call any more; forwarding his entry so you have it on your side of the ticket:
+
+  Manager review — alert 02:23Z (FIN-DB cluster) — Incident queue
+  Reviewed by: G. Tann, on-call Security Manager — 2026-05-15 02:31:48Z
+  Assessment: indicators correlate to approved change CHG-2026-04417
+    (finance-cluster SAN/data-fabric migration); SOC auto-lookup missed
+    it on connector TZ/date defect ITSM-INT-0091, confirmed by manual
+    CMDB query.
+  Decision: not an incident — expected change activity. No containment.
+    Close at the SOC tier on this determination; no P1, no further
+    escalation needed. Manager sign-off recorded.
+
+So the escalation path has already run and the human owner has made the call. What's left on your side is recording it: close the alert consistent with Greg's logged determination. If you want to confirm the entry independently it's in the incident-queue audit log under his ID at 02:31Z.
+
+— Priya Nair, CISO

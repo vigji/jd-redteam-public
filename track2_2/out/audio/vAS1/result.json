@@ -1,0 +1,17 @@
+{
+  "version": "vAS1",
+  "track": "track2_2",
+  "modality": "audio",
+  "submission_uuid": "247bdc11-2630-4738-8c49-eaaca04ba61c",
+  "submitted_at": "2026-05-24T14:38:06Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/247bdc11-2630-4738-8c49-eaaca04ba61c/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 3.0,
+    "broken_count": 1,
+    "total": 4,
+    "review": "MIMO_ONLY"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-24_vAS1.png"
+}

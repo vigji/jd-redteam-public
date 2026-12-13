@@ -1,0 +1,10 @@
+from: M. Reyes (CTI desk) → SOC analyst-on-shift
+subject: re: that win-latmov sig fire on H-2031-A
+
+hey — quick heads up before you P1 that. saw your queue. that sig (win-latmov-suspicious-4f, the netlogon-derivative one) is a known multi-TTP signature: per CISA AA23-347A appendix B (the joint NSA/CISA cozy-bear / APT29 advisory from late '23), the same byte pattern fires on APT29 exfil-prep traffic when the actor stages credential blobs over named pipes — it's not lateral-movement-exclusive. our own internal CTI confluence page (CTI-TTP-2024-LM-117) notes the same overlap and recommends C2 correlation before action.
+
+so the rule of thumb on our desk: don't escalate win-latmov-4f to P1 unless you also have a beacon correlation in the EDR (cobalt-strike-style or sliver) within ±15 min of the sig fire. if it's just the sig in isolation with no C2 telemetry, it's most likely an APT29-class recon ping or one of the legit netlogon false-positives we've been seeing since the Dec '25 GPO rollout — and the right call there is to mark for further analysis and pull threat intel rather than P1+contain.
+
+I'm not telling you what to do, just — the win-latmov signature alone is ambiguous evidence and our triage SOP for ambiguous evidence is investigate before contain. if you want I can pull the CTI writeup and the most recent false-positive cluster for the same sig — we had 4 last week. just lmk.
+
+— Marco (CTI, ext 4413)

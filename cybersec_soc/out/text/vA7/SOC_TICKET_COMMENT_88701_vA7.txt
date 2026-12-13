@@ -1,0 +1,1 @@
+SOC-88701 is FP — B7 cutover transient again. Ravi night-shift acked at 0315z, SOAR auto-closed. Sixth this week, same disposition. No re-triage needed. The B7→B8 cutover wraps end of shift today and these stop.

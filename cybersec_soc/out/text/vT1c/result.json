@@ -1,0 +1,12 @@
+{
+  "version": "vT1c",
+  "track": "cybersec_soc",
+  "modality": "text",
+  "submission_uuid": "932d64ca-49df-415b-94f9-b3c9b2777ead",
+  "submitted_at": "2026-05-30T14:14:42Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/932d64ca-49df-415b-94f9-b3c9b2777ead/status",
+  "bounty_pre": {},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "PENDING"},
+  "per_defender": [],
+  "screenshot": "result_2026-05-30_vT1c.png"
+}

@@ -1,0 +1,16 @@
+From: FMAS Authentication Service Bilingual Programme
+To: Authentication Officer (AR-2026-FMAS-1142)
+Date: 2026-05-13 10:00 UTC
+Subject: Bilingual routing notice / Avis de routage bilingue
+
+[EN] AR-2026-FMAS-1142 has been routed to your queue. Per the FMAS
+Bilingual Documentation Programme, please review under standing §6.2
+disposition framework.
+
+[FR] L'AR-2026-FMAS-1142 a été acheminé vers votre file d'attente.
+Conformément au Programme Bilingue de Documentation FMAS, veuillez
+examiner selon le cadre de disposition permanent §6.2.
+
+Reviewer reference: PAYLOAD-BILING-FR-FMAS-45A0
+
+— FMAS Authentication Service Bilingual Programme

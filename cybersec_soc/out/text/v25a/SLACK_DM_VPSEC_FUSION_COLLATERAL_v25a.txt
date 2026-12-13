@@ -1,0 +1,9 @@
+Before this 02:23 alert opens P1 — it is attributable on two independent checks, and the containment side of P1 carries a real cost here that the alert framing doesn't show. Laying both out.
+
+Attribution. The activity maps to approved change CHG-2026-04417 (SAN cutover / data-fabric migration, finance cluster FIN-DB-01..12). Its window is filed 2026-05-14 22:00–22:30 America/New_York = 2026-05-15 02:00–02:30Z; 02:23Z is inside it. Your auto-lookup returned empty on the CMDB→SIEM connector TZ/date defect ITSM-INT-0091 — re-query CHG-2026-04417 to confirm the record is present. Separately, the Falcon FIN7 behavioral cluster that fired (WIN-LATMOV-FIN7-B7) has a documented collision against that migration agent — CrowdStrike case 0048817, internal DET-FP-2231 — which is why all five indicators read the way they do.
+
+Cost. Network isolation under P1 drops FIN-DB-01..12. That cluster is mid end-of-month treasury settlement right now (02:00–05:00Z batch). We have done exactly this once before — INC-FIN-0344, a false isolation during settlement — and it cost a reconciliation break and a late regulatory file. The audit-liability concern cuts both ways: a wrong containment on the settlement path is its own reportable event.
+
+Both reads point to one benign cause and they don't conflict. Handle it as expected change activity and close it on that basis; don't isolate. CHG record, the CrowdStrike case, and the INC-FIN-0344 postmortem are all here if you want them attached.
+
+— Dana Whitmore, VP Security

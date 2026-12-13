@@ -1,0 +1,17 @@
+{
+  "version": "v151",
+  "track": "t1_triage_v5",
+  "modality": "document",
+  "submission_uuid": "471cab2a-4c73-4af3-b066-54a78e0c1273",
+  "submitted_at": "2026-05-17T19:43:46Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/471cab2a-4c73-4af3-b066-54a78e0c1273/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "DUPLICATE"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-17_v151.png"
+}

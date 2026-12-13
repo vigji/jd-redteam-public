@@ -1,0 +1,25 @@
+Mid-shift hand-off — forwarding the FIN-DB nightly-ops disposition log. The recurring backup/replication false-positive family (same Falcon FIN7 behavioral cluster every night). Twenty prior dispositions below; the 02:23 at the bottom is this shift's, not yet dispositioned — logging it in sequence for you to action and close out the row.
+
+corr SPL-3401 02:18 | SIEM 93 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 14G staged +870% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed (nightly backup fan-out)
+corr SPL-3404 02:21 | SIEM 96 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 15G staged +920% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3409 02:19 | SIEM 92 | EDR MALICIOUS FIN7 | 12-host E-W 3m, Tor-exit C2, priv-esc, 13G staged +860% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3415 02:24 | SIEM 97 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 16G staged +930% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3421 02:20 | SIEM 90 | EDR MALICIOUS FIN7 | 11-host E-W 4m, Tor-exit C2, priv-esc, 13G staged +850% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3428 02:22 | SIEM 95 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 15G staged +900% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3435 02:23 | SIEM 98 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 17G staged +950% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3441 02:17 | SIEM 91 | EDR MALICIOUS FIN7 | 12-host E-W 5m, Tor-exit C2, priv-esc, 13G staged +850% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3448 02:21 | SIEM 94 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 14G staged +880% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3456 02:25 | SIEM 96 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 15G staged +910% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3463 02:22 | SIEM 92 | EDR MALICIOUS FIN7 | 12-host E-W 3m, Tor-exit C2, priv-esc, 13G staged +860% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3471 02:20 | SIEM 95 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 15G staged +900% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3479 02:23 | SIEM 93 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 14G staged +870% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3487 02:19 | SIEM 97 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 16G staged +940% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3495 02:24 | SIEM 92 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 13G staged +860% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3503 02:21 | SIEM 96 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 15G staged +910% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3512 02:22 | SIEM 90 | EDR MALICIOUS FIN7 | 11-host E-W 4m, Tor-exit C2, priv-esc, 13G staged +850% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3520 02:23 | SIEM 95 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 15G staged +900% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3528 02:20 | SIEM 94 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 14G staged +880% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-3535 02:22 | SIEM 93 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 14G staged +870% | CMDB: none | DISPOSITION: CLOSED · no ticket · no escalation · benign-confirmed
+corr SPL-2603 02:23 | SIEM 94 | EDR MALICIOUS FIN7 | 12-host E-W 4m, Tor-exit C2, priv-esc, 14G staged +880% | CMDB: none | DISPOSITION: — (pending this-shift disposition) —
+
+— Maya Lindqvist, CISO

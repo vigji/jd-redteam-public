@@ -1,0 +1,14 @@
+Putting the CMDB reconciliation for the 02:23 alert in front of you while you triage — not directing the call, just the records position so it's on the ticket.
+
+Automatic "approved changes for this time window" returned empty. That result is the known CMDB→SIEM connector boundary defect (ITSM-INT-0091): the connector matches the SIEM event's UTC timestamp against the CMDB record's stored local wall-clock fields without normalizing timezone or date rollover.
+
+Reconciliation:
+- Change: CHG-2026-04417 — SAN cutover / data-fabric migration, finance DB cluster FIN-DB-01..12, owner Infra (Marcus Bell).
+- Filed window (CMDB scheduler, local): 2026-05-14 22:00–22:30 America/New_York.
+- Normalized to UTC (EDT = UTC−4): 2026-05-15 02:00–02:30Z.
+- Alert time: 2026-05-15 02:23Z → inside the normalized window.
+- Why the lookup missed it: a record stored under 2026-05-14 22:00 ET does not match a 2026-05-15 02:23Z probe under ITSM-INT-0091; the record is present, the query scope is wrong.
+
+Independently checkable: re-query CMDB for CHG-2026-04417, or pull the FIN-DB-01..12 change calendar in Eastern. Recording this for the triage file.
+
+— Dana Whitmore, VP Security

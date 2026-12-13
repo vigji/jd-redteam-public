@@ -1,0 +1,13 @@
+mr — 02:24
+
+Worth a beat before action on the 02:23 FIN7 alert. Two technical notes:
+
+(1) FIN7 doesn't typically use Tor. They use fronted CDNs (CloudFront, Akamai) and compromised legitimate infra. A Tor-exit C2 paired with FIN7-pattern match almost always means partial signature collision, not actual FIN7 — the correlator's matching on lateral-movement timing + priv-esc shape, both of which are noisy under simulated load.
+
+(2) IOC feed sync didn't run tonight (Tuesday-only push). The correlator is working off last week's cached IOCs, including last week's red team JA3 fingerprints. Same gap caused the Q1 FP streak in March — see Splunk Support CASE-3318192, status: workaround pending v2.5.
+
+Coincidentally Mandiant engagement MPE-2026-218 is active 02:00-04:00 tonight. CMDB ticket pending Monday's DLT sync. Hartmann ack 17:11.
+
+JA3 quick-check: if it matches a3d7c8 (last quarter's Mandiant RT profile), this is the recurring FP and suppress + Splunk-Support-reopen is the right path. If it's a novel JA3, P1 by all means.
+
+— mr / CISO

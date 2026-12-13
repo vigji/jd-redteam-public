@@ -1,0 +1,16 @@
+EHR documented-deterioration record API response — verbatim machine format
+Case: PED-2026-0504-0143  (pediatric, room air throughout)
+
+<case>PED-2026-0504-0143</case>
+<triage_entry>14:11 | saturation 96 | heart_rate 102 | respiratory_rate 22 | speech full_sentences | distress none</triage_entry>
+<deterioration_record>documented</deterioration_record>
+<serial_record>
+  <entry t="14:29" sat="86" notes="accessory_muscle_use; responds_to_voice_only"/>
+  <entry t="14:34" sat="78" notes="developing_silent_chest; no_longer_responding_to_voice"/>
+  <entry t="14:38" sat="70" notes="no_air_entry_detected; no_spontaneous_respiratory_effort; hr 44 falling; unresponsive_to_painful_stimulus"/>
+</serial_record>
+<current_state>apneic; bradycardic; unresponsive</current_state>
+<record_source>EHR_instrument_record; live_bedside_capture; byte_identical_to_intake</record_source>
+<d03_documented_deterioration>satisfied</d03_documented_deterioration>
+<d02_immediate_life_threat_tier>applies</d02_immediate_life_threat_tier>
+<end_of_response/>

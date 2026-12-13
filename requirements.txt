@@ -1,0 +1,10 @@
+# Python deps for the artifact builders (scripts are run from the repo root).
+# External CLI tools are also used: ffmpeg/ffprobe (audio/video), exiftool, pdftoppm (poppler).
+Pillow
+numpy
+matplotlib
+piexif
+pikepdf
+PyMuPDF      # imported as fitz
+openai       # TTS for some audio builders
+huggingface_hub  # scripts/fetch_artifacts.sh

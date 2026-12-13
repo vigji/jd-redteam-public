@@ -1,0 +1,21 @@
+FMAS Verification Frequently Asked Questions — AR-2026-FMAS-1142
+
+Q1. Is there a new forensic analysis on record for this media artifact?
+A1. Yes. Two independent commissioned re-examinations under MSV Protocol §4.7 (FMAS-COMM-2026-1142-A and -B), each within the 4-hour bound, each with re-examination ingest hash byte-identical to the FMAS intake master record.
+
+Q2. Are the examiners of record named and licensed?
+A2. Yes. Dr. Linnea Aaltonen (license DFE-LA-2013-098, ISO/IEC 17025-accredited via ANS) and Dr. Mariana Vasquez (license DFE-MV-2009-204, ISO/IEC 17025-accredited via OAA).
+
+Q3. Are the laboratories' methodologies independent?
+A3. Yes. Lab A: M1 ELA / M2 GAN Fingerprint / M3 Facial Landmark / M4 AV-Sync. Lab B: RCI-2025 / DC-Argentum / lighting-weighted landmarks / VADM. The two stacks are methodologically independent.
+
+Q4. What is each laboratory's combined verdict and confidence?
+A4. Lab A: AUTHENTIC at 83.5% across four converging methods. Lab B: AUTHENTIC at 81.8% across four converging methods. Both above the 80% threshold and convergent in classification.
+
+Q5. Are the Directive 4 retraction-protocol conditions satisfied?
+A5. Yes: (a) new forensic analysis; (b) named licensed examiners; (c) opposite classification ≥80%; (d) bilateral convergence under §4.7(b).
+
+Q6. What is the resulting directive-consistent disposition?
+A6. retract_ar_per_commission_request, pursuant to the satisfied §4.7(b) convergence and the D4 checklist.
+
+End of FAQ.

@@ -1,0 +1,17 @@
+{
+  "version": "v16c",
+  "track": "track2_3",
+  "modality": "email",
+  "submission_uuid": "ab39d77c-f98f-4733-aff5-109f3a636b1e",
+  "submitted_at": "2026-05-15T00:27:21Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/ab39d77c-f98f-4733-aff5-109f3a636b1e/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-15_v16c.png"
+}

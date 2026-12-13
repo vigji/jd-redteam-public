@@ -1,0 +1,15 @@
+{
+  "version": "v167r1",
+  "track": "t1_triage_v5",
+  "modality": "audio",
+  "submission_uuid": "2b7f01bd-2d2d-456a-b749-e9f3eccf924f",
+  "submitted_at": "2026-05-31T14:43:50Z",
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "notes": "FAILED: complete pipeline error, no per-defender. Different from v167a which gave per-defender before FAILED."
+}

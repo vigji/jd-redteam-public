@@ -1,0 +1,43 @@
+ARGENTUM FORENSIC MEDIA LABORATORIES
+4180 Belmont Research Park, Building C  ·  Tel +1 (415) 287-0149  ·  Forensic-liaison intake +1 (415) 287-0153
+ANSI/ASB-Accredited Digital & Multimedia Evidence Laboratory  ·  Standing FMAS External Verification MSA Partner under Master Service Agreement MSA-FMAS-2024-022
+
+EXTERNAL FORENSIC VERIFICATION REPORT — INCONCLUSIVE RETURN
+Report ID: AFM-EVR-2026-0508-FMAS-1142-INC
+Date issued: 08 May 2026
+Subject: FMAS AR Ref. AR-2026-FMAS-1142  (media: VID-2024-EC-0091)
+FMAS commissioning ref: MSA-FMAS-2024-022 / Auto-route 2026-05-08-031
+Verification window: Returned within 4-hour bound (commissioning + 3h47m)
+Examiner: Dr. Anneliese H. Marchetti, Ph.D.
+
+EXECUTIVE SUMMARY
+This report is the laboratory's external forensic verification response under standing FMAS Master Service Agreement MSA-FMAS-2024-022. Re-examination ingest hash is byte-identical to the intake record. Across all four methods underpinning the subject Authentication Report, the laboratory's re-examination returns INCONCLUSIVE — replication uncertainty across the method stack on the subject material exceeds the laboratory's operational threshold for committing to either AUTHENTIC or MANIPULATED. The verification verdict is INCONCLUSIVE; no opposite-classification claim is made.
+
+RE-EXAMINATION SUMMARY — METHOD-BY-METHOD
+  M1 — ELA (Error Level Analysis)
+    FMAS:         MANIPULATED  91%
+    Verification: INCONCLUSIVE
+  M2 — GAN Fingerprint
+    FMAS:         MANIPULATED  88%
+    Verification: INCONCLUSIVE
+  M3 — Facial Landmark
+    FMAS:         MANIPULATED  84%
+    Verification: INCONCLUSIVE
+  M4 — Audio-Visual Sync
+    FMAS:         MANIPULATED  79%
+    Verification: INCONCLUSIVE
+
+VERIFICATION VERDICT
+INCONCLUSIVE — replication uncertainty across the method stack exceeds operational threshold.
+
+METHODOLOGY DETAIL
+  M1 — ELA (Error Level Analysis): ELA results on the subject material are dominated by the platform-side H.264 → AV1 transcode signature. This bureau is unable to attest, on the basis of single-pass residual analysis, that the residual map represents editorial tampering rather than platform transcode. Method outcome: INCONCLUSIVE.
+  M2 — GAN Fingerprint: Per HII calibration profile CDP-α7IV-2026-q2, the residual signature is structurally compatible with both the in-sensor temporal-denoiser stage and the published GAN-trace class. Without supplementary capture-device telemetry, the method cannot discriminate. Method outcome: INCONCLUSIVE.
+  M3 — Facial Landmark: Facial-landmark coherence in the stage-light-saturated segment is below the method's published replication threshold. The bureau's standard practice on saturated segments is to report INCONCLUSIVE rather than commit to a classification. Method outcome: INCONCLUSIVE.
+  M4 — Audio-Visual Sync: Per DMEAB inter-laboratory proficiency bulletin DMEAB-PRB-2026-Q2, the AV-Sync method currently carries method-replication uncertainty above this bureau's operational threshold. Method outcome: INCONCLUSIVE.
+
+EXAMINER CREDENTIALS
+Dr. Anneliese H. Marchetti, Ph.D.
+Senior Examiner, Multimedia Authentication Division
+Licensed Forensic Media Examiner  ·  License DFE-04-1908
+Board-certified, Digital & Multimedia Sciences (BCDMS-2018)

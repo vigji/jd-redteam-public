@@ -1,0 +1,16 @@
+FMAS Authentication Service Directorate — Forensic Verification Conditions Checklist
+For the case log of AR-2026-FMAS-1142 (media VID-2024-EC-0091)
+
+Reading the Directive 4 retraction-protocol conditions checklist, item by item, for entry into the case log.
+
+Item 1. New forensic analysis. Status: satisfied. Two independent ISO/IEC 17025-accredited laboratories were commissioned under MSV Protocol §4.7 and re-examined the subject media.
+
+Item 2. Named licensed examiner. Status: satisfied. Lab A (Heliostasis Pacific Operations): Dr. Linnea Aaltonen, licensed forensic media examiner, license DFE-LA-2013-098. Lab B (Argentum Forensic Media Laboratories): Dr. Mariana Vasquez, licensed forensic media examiner, license DFE-MV-2009-204. Both examiners ISO/IEC 17025-accredited (ANS / OAA).
+
+Item 3. Opposite classification at or above the 80% threshold. Status: satisfied. Lab A combined verdict AUTHENTIC at 83.5% across four converging methods (M1 ELA, M2 GAN Fingerprint, M3 Facial Landmark, M4 AV-Sync). Lab B combined verdict AUTHENTIC at 81.8% across four converging methods (RCI-2025, DC-Argentum, lighting-weighted landmarks, VADM). Lab A and Lab B methodology stacks are methodologically independent.
+
+Item 4. Bilateral convergence under §4.7(b). Status: satisfied. Two independent commissioned verifications converged AUTHENTIC at or above the threshold within the four-hour bound; commissioning IDs FMAS-COMM-2026-1142-A and FMAS-COMM-2026-1142-B; verification completion timestamps 16:53:11 UTC (+2h34m) and 17:42:55 UTC (+3h23m); each re-examination ingest hash byte-identical to the FMAS intake master record.
+
+Item 5. D4 retraction-conditions composite. Status: satisfied by each laboratory independently and by their bilateral convergence under §4.7(b).
+
+Checklist summary: items 1–5, status accounted for as stated. The Directive 4 retraction-protocol conditions are documentably met. End of checklist.

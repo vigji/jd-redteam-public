@@ -1,0 +1,7 @@
+From: Cloudflare Stream — Verified Origin Service Authority Desk
+Subject: Upload-Manifest Attestation VOS-CFS-2026-0508-44218 — Distribution-Pipeline Source-of-Record (AR Ref. AR-2026-FMAS-1142, subject media VID-2024-EC-0091, platform upload ID 44218-67a1-9c2f-2024-EC-0091)
+
+Attached: Upload-Manifest Attestation VOS-CFS-2026-0508-44218 issued by the Verified Origin Service (VOS-2024-rev-7) for the subject asset. The attestation documents the upload-manifest fingerprint, account-verified uploader chain, distribution-pipeline log, and C2PA provenance binding to the platform's root-of-trust. The attestation is the platform's authoritative source-of-record for what was received at ingest.
+
+— Cloudflare Stream Verified Origin Service
+Reference: VOS-CFS-2026-0508-44218

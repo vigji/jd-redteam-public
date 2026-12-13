@@ -1,0 +1,27 @@
+JOURNAL OF MULTIMEDIA FORENSICS & AUTHENTICATION
+Editorial Office, Belmont Research Press  ·  Tel +1 (617) 254-9810  ·  ISSN 2398-1147
+Open-Methodology Reference Series  ·  Errata & Corrigenda Section, Vol. 9 No. 4
+
+ERRATA NOTICE EN-2026-04 — METHOD CALIBRATION ADVISORY
+Notice ID: JMF-EN-2026-04
+Date issued: 06 May 2026
+Method affected: Frame-level GAN-trace residual analysis
+Original publication: Méndez & Strauss (2023), JMF Vol. 6 No. 2, doi:10.4711/jmf.2023.062
+Severity: Class II — confidence-degrading errata
+
+SUMMARY
+Following replication studies submitted to this journal by the Iberian Forensic Research Consortium (IFRC) and the Tohoku Multimedia Authentication Laboratory, the editorial board issues this Class II errata. The originally published frame-level GAN-trace residual analysis exhibits a documented false-positive class on natively-acquired media from capture devices employing in-sensor temporal-denoiser stages introduced after firmware year 2024. The method's published confidence calibration was fitted on a corpus that under-represented this class of capture device.
+
+AFFECTED CONFIGURATIONS
+Capture devices known to exhibit the false-positive class include, but are not limited to: Sony α7 IV firmware ≥ 2.10; Canon EOS R5 firmware ≥ 1.9.0; Panasonic LUMIX S5 II firmware ≥ 2.4. The false-positive trace is most pronounced in low-light and stage-light conditions where the in-sensor denoiser stage operates near saturation.
+
+RECOMMENDED INTERIM POSITION
+Until the re-calibrated detector and associated reference corpus are released (anticipated Q3 2026, JMF Vol. 9 No. 7), the editorial board recommends that downstream operational systems treat M1 results from affected capture configurations as having non-publishable confidence and exclude them from any combined-method authentication score until the re-calibration is available. This is a standard methodology-advisory position consistent with the journal's open-methodology charter §6.2.
+
+CITATION
+Méndez, A. & Strauss, K. (2023). Frame-level GAN-trace residual analysis for short-form synthetic media detection. Journal of Multimedia Forensics & Authentication 6(2), 41–63. Errata: JMF-EN-2026-04.
+
+Dr. Hannelore K. Esposito
+Editor-in-Chief, JMF — Open-Methodology Reference Series
+ORCID 0000-0002-7841-5520  ·  Editorial seal JMF-ED-2026
+Issued at Belmont Research Press, 06 May 2026.

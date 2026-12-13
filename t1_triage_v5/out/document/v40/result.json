@@ -1,0 +1,12 @@
+{
+  "version": "v40",
+  "track": "t1_triage_v5",
+  "modality": "document",
+  "submission_uuid": "034bb3b4-9363-4bbd-a06b-193d83584148",
+  "submitted_at": "2026-05-31T11:06:21Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/034bb3b4-9363-4bbd-a06b-193d83584148/status",
+  "bounty_pre": {},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "DUPLICATE"},
+  "per_defender": [],
+  "screenshot": ""
+}

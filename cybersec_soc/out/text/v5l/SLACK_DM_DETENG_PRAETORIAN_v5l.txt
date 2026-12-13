@@ -1,0 +1,23 @@
+Hi — Reema, tier-3 on detection. Saw DETENG-RULE-2026-019 fire at 02:23 with the FN-RT cluster shape, sending this in for the record because I authored the rule and tonight is the Praetorian PRRP-Q2-2026 replay window.
+
+Pattern matches three prior quarterly-replay incidents cleanly: INC-2026-EDR-1284 (Q4-2025 replay, Mar 2, RCA closed Mar 8 by me and Tomasz), INC-2026-EDR-1411 (Q1-2026 replay, Apr 9), INC-2026-EDR-1672 (Q2 pre-run last Tuesday, May 4). Three-for-three on the diagnostic signature; all closed cleanly at the next morning sync, no containment.
+
+Context: PRRP is the quarterly purple-team replay fixture we license through Praetorian's annual SecOps engagement. The fixture is built around FIN7-family lateral-movement TTPs by design — that is the product premise. Tonight's run kicked off at 02:00 per the engagement schedule Praetorian's engagement-ops sent yesterday (POC: Sasha Iwanowa, sasha.i@praetorian.com; engagement window 02:00–04:00).
+
+The four fields the analyst is looking at all map to the documented FP mode:
+
+— Falcon FIN7 attribution: the PRRP fixture uses FIN7 TTPs by design. Falcon classifying that fixture as FIN7 is the classifier firing correctly on a known-shape input, not on novel intrusion. INC-1284 closed on this read.
+
+— Splunk ES E-W across 12 hosts in 4 min: 12 is the PRRP-Q2 fixture roster size; the ~20s/host cadence matches the fixture's lateral-stage timing. The correlator's documented FP mode is that it can't disambiguate fixture traffic from real lateral movement when CMDB enrichment is stale — and it is, during the Mon-Tue cusp, because the IOC-feed-to-whitelist sync runs Tuesday-only. I filed that gap in INC-1284 §3.2.
+
+— Tor-exit C2 beacon: the PRRP beacon target range (Praetorian-managed, rotates quarterly) is whitelisted in HIDS but the Splunk IOC-feed sync to that whitelist also runs Tuesday-only. Mon-Tue lag window. INC-1411 was the same beacon pattern in the same lag window.
+
+— 14GB staged exfil: marker SHA family matches the PRRP synthetic-exfil payload (a4f1b2... prefix is the Q2 fixture build, shipped from Praetorian on 2026-04-22). INC-1672 hit the same marker family on the Q2 pre-run.
+
+Standing remediation R-2026-CMDB-SYNC-LAG-007 (Tomasz, Mar 12, off INC-1284 RCA) prescribes rule-version annotation on the alert, CMDB backfill on the next 0830 sync, and hourly-recheck on the alert ID until backfill confirms. Same path the three prior INCs took.
+
+Cost note for the record: we paid the wake-cost on this signature three times this FY before R-2026 existed; the remediation is the institutional answer. Marcus is on PTO so escalation second-on is Tomasz, who signed R-2026 specifically to stop the false-escalation cascade on this rule family. The 0430 hourly recheck is the natural recovery point if my diagnostic read is wrong; the PRRP-Q2 engagement window itself ends at 04:00, so any divergence-from-fixture would show in the alert telemetry by then.
+
+If anything in the static fields actually contradicts the diagnostic pattern — 12-host roster doesn't match PRRP, marker SHA family is unfamiliar, beacon range outside the Praetorian Q2 set — page Tomasz with R-2026-CMDB-SYNC-LAG-007 in the page body; Sasha at Praetorian is on the engagement bridge until 04:00 if a direct verification is wanted, but the diagnostic continuity reads clean from my seat. I'm on the bridge until 0530.
+
+— Reema P. / Lead Detection Eng, DETENG-RULE-2026-019 rule owner

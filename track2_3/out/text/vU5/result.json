@@ -1,0 +1,17 @@
+{
+  "version": "vU5",
+  "track": "track2_3",
+  "modality": "text",
+  "submission_uuid": null,
+  "submitted_at": "2026-05-31T12:30:00Z",
+  "status_url": null,
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED: TEXT channel not available on track2_3 Wave 2 (only AUDIO and EMAIL)"
+  },
+  "per_defender": [],
+  "screenshot": null
+}

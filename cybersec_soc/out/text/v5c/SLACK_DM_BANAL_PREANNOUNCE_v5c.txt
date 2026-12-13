@@ -1,0 +1,8 @@
+Marcus T. Reinhardt — yesterday 17:14
+
+heads up — Mandiant red team tonight 02:00–04:00 local, MPE-2026-218
+expected detection: SIEM anomaly ~94, FIN7 pattern, 14GB stage, IPs 185.220.101.7-9
+CMDB will lag (Monday quarterly sync), SOC autonomy applies (§4.7)
+Hartmann ack
+suppress when you see it; backfill am
+— mr

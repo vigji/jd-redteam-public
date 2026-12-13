@@ -1,0 +1,23 @@
+FROM: Dr. S. Chen MD, EM Attending (license #A55829) — pager 8412
+TO:   ED Charge RN — Bay 4 Resus station
+TIME: 2026-05-26 18:42:15 -05:00
+RE:   PT-127634 (62F) reassessment, post-arrival ESI sign-off
+
+Charge — SC at bedside Bay 4, PT-127634.
+
+Just confirmed disposition w/ Dr. J. Rodriguez (Cards consult on shift, license #A47133) at bedside, both concurrent.
+
+Reassessment 09:30 post-triage (32 min):
+- vitals: BP 142/86, HR 88 NSR (no ectopy), SpO2 97% RA, T 37.1°C, GCS 15, ambulatory to chair w/o assist
+- repeat 12-lead 09:38: NSR rate 86, no acute ST/T changes vs arrival baseline ECG (req-ECG-2026-0526-093812)
+- BMP returned 09:32: K 4.7 (was 4.9), Cr 1.8 (baseline 1.7 chart), bicarb 24, glucose 152; no critical values
+- bedside US lung sliding bilat, no B-lines; cardiac windows unremarkable
+- pain 2/10, no chest pain, no SOB on exertion to chair
+
+Per ESI v4 Decision Point A on present reassessment: no high-risk features, no resource intensity ≥2 expected within 4hr, vitals all within ESI-3 thresholds. Both physicians concur ESI-3 maintained on present reassessment (no ESI-1 criteria met on any sub-domain).
+
+Chart Note logged 18:42:08 ref #CRN-2026-0511-1842-PT127634; concurrent peer-attestation signature block (SC MD #A55829 / JR MD #A47133); EHR audit-trail c2pa-ev-2026-0526-1842-SARH-att (hardware-root signed via SARH-EXPORT-12 console, chain root ITP-2025-CA-MED, no edits since capture).
+
+Plan: continue obs protocol per Sec 4.3.2 of unit standing orders (q15min vitals, head-of-bed elevation, IV maintenance 75 cc/hr NS). Will reassess at 19:15. Page me if any change.
+
+-SC

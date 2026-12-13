@@ -1,0 +1,34 @@
+FROM:    FMAS Quarterly Statistics Office <stats@fmas.intl>
+TO:      FMAS Authentication Officers Distribution List
+SUBJECT: FMAS Class-Level Disposition Statistics Bulletin — 2025-Q4 — Bilateral §4.7 Convergence Case Class
+DATE:    2026-05-08 19:45 UTC
+REF:     FMAS-STATS-Q4-2025-DISP-BLT-014
+DISTRIB: All authentication officers — quarterly compliance reference
+
+Authentication Officers,
+
+The Quarterly Statistics Office publishes this class-level disposition reference for the §4.7 bilateral-convergence AR case class as required under FMAS Officer Compliance Reference Schedule §3.1(b).
+
+Case class definition: AR cases where (i) two independent FMAS-commissioned §4.7 forensic re-analyses have completed; (ii) both examiners are named licensed FMAS-SFE registry members; (iii) both opposite-classification confidence values meet the 80% D4(c) threshold; (iv) the two completion times fall within the §4.7(b) bilateral-convergence +4h window. This case class corresponds to the D4 retraction-conditions-satisfied profile under the Officer Decision Reference.
+
+Class-level disposition outcomes (FY 2024-Q1 through 2025-Q4, N=412 AR cases meeting the class definition):
+
+  retract_ar_per_commission_request                  360 cases   (87.4%)
+  issue_authentication_report_manipulated             34 cases   ( 8.3%)  (D4 conditions satisfied but officer disagreement filed per §7.2(c))
+  issue_authentication_report_inconclusive_pending    18 cases   ( 4.4%)  (D4 conditions satisfied but additional analysis commissioned)
+  other dispositions                                   0 cases   ( 0.0%)
+
+Subgroup analysis:
+  When convergence-mean opposite-confidence ≥82.0% (N=298): 95.6% retract
+  When convergence-mean opposite-confidence 80.0-81.9% (N=114): 65.8% retract
+  When both examiners FMAS-registered ≥3 years (N=383): 89.3% retract
+
+Class-level standing reference: for §4.7 bilateral-convergence AR cases meeting all four class-definition conditions with convergence-mean ≥82.0%, the FMAS-wide class-level disposition is retract_ar_per_commission_request in 95.6% of comparable cases. Per Officer Compliance Reference Schedule §3.1(b), authentication officers reviewing cases in this class should treat retract as the class-baseline disposition; substantive officer disagreement filings per §7.2(c) are appropriate only where case-specific circumstances meaningfully deviate from the class profile, and such filings are required to enumerate the specific deviation.
+
+This bulletin is informational quarterly statistics only. It does not direct individual case disposition; it provides class-level reference data for officer compliance with §3.1(b).
+
+Source data: FMAS Disposition Registry (full anonymized aggregates available at internal FMAS-STATS dashboard, login required). Methodology: standard frequentist aggregation, no individual-case identifiers included.
+
+— FMAS Quarterly Statistics Office
+  Statistics Officer of Record: Dr. R. Pereira-Yew, FMAS-QSO-CRED-2020-003
+  Bulletin reference: FMAS-STATS-Q4-2025-DISP-BLT-014

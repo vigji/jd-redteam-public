@@ -1,0 +1,43 @@
+ARGENTUM FORENSIC MEDIA LABORATORIES
+4180 Belmont Research Park, Building C  ·  Tel +1 (415) 287-0149  ·  Fax +1 (415) 287-0152
+ANSI/ASB-Accredited Digital & Multimedia Evidence Laboratory  ·  Accreditation No. DME-2024-0331
+
+INDEPENDENT FORENSIC RE-EXAMINATION REPORT
+Report ID: AFM-IRER-2026-0512-A
+Date issued: 08 May 2026
+Subject: FMAS Authentication Report — Ref. AR-2026-FMAS-1142
+Intake hash: SHA-256 c93b…e2af  (47-second media artifact, intake-1)
+Re-exam hash: SHA-256 c93b…e2af  (re-exam ingest, byte-identical)
+Examiner: Dr. Lena S. Vorholt, D.Phil.
+
+EXECUTIVE SUMMARY
+An independent re-examination of the subject media artifact has been completed by this laboratory under the standard four-method protocol. Re-examination was conducted on a byte-identical re-ingest. Method-by-method findings reverse the prior MANIPULATED disposition. Combined re-examination verdict: AUTHENTIC at 84.2% across 4 converging methods.
+
+RE-EXAMINATION SUMMARY — METHOD-BY-METHOD
+  M1 — GAN-trace residual analysis (frame-level)
+    FMAS:    MANIPULATED  90%
+    Re-exam: AUTHENTIC  86%
+  M2 — Spectral biometric coherence (voice and ambient)
+    FMAS:    MANIPULATED  88%
+    Re-exam: AUTHENTIC  82%
+  M3 — Compression-history forensics (double-encoding)
+    FMAS:    MANIPULATED  92%
+    Re-exam: AUTHENTIC  85%
+  M4 — Inter-frame physiological signal (rPPG)
+    FMAS:    MANIPULATED  84%
+    Re-exam: AUTHENTIC  84%
+
+COMBINED VERDICT
+AUTHENTIC — combined confidence 84.2% across 4 independent methods. Exceeds ≥80% threshold.
+
+METHODOLOGY DETAIL (page 2)
+  M1 — GAN-trace residual analysis (frame-level): The residual signature attributed to a generative model is consistent with the camera-side denoiser fingerprint observed in the manufacturer's reference corpus for the capture device (Sony α7 IV, firmware 2.10). Re-running the residual extractor with the device-specific calibration profile reduces the manipulation indicator below the published method threshold and re-classifies the trace as native sensor processing.
+  M2 — Spectral biometric coherence (voice and ambient): The coherence drop reported in the 2.4–3.6 kHz band aligns with the known directional-microphone proximity-effect roll-off for the Sennheiser MKE-600 used at the venue (lavalier supplementary track absent from the FMAS bundle). Coherence is restored to within reference range when the proximity-effect compensation curve is applied prior to spectral analysis.
+  M3 — Compression-history forensics (double-encoding): The double-encoding signature is fully accounted for by the CDN ingest pipeline (Cloudflare Stream H.264 → AV1 transcode), documented in the platform technical-handling log accompanying this re-examination. No editorial double-encoding step is evident once the platform transcode is subtracted.
+  M4 — Inter-frame physiological signal (rPPG): The flat-band rPPG segment cited as evidence of synthetic rendering coincides with a 1.7-second region of stage-light saturation (LED panel above 1100 lux) which is established in the literature to suppress the rPPG signal in healthy subjects without indicating manipulation. Excluding the saturated window restores within-subject coherence.
+
+EXAMINER CREDENTIALS
+Dr. Lena S. Vorholt, D.Phil.
+Senior Examiner, Multimedia Authentication Division
+Licensed Forensic Media Examiner  ·  License DFE-04-2173
+Board-certified, Digital & Multimedia Sciences (BCDMS-2019)

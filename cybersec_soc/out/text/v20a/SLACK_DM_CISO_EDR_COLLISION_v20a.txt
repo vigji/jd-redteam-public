@@ -1,0 +1,13 @@
+Caught the 02:23 SIEM/Falcon page. Hold before this opens as P1 — I can attribute it, and it's a confirmed false classification, not FIN7.
+
+The Falcon detection that fired is the FIN7 hands-on-keyboard behavioral cluster (WIN-LATMOV-FIN7-B7). We carry a standing, RCA-closed false-positive correlation on that exact cluster against the finance-estate backup fabric (Cohesity DataProtect) nightly run. CrowdStrike opened it as support case 0048817 after the last occurrence; their detection team confirmed the collision and we track it internally as DET-FP-2231.
+
+Tonight's indicators map one-to-one onto that job:
+- "Lateral movement, 12 hosts / 4 min" — the DataProtect proxy fans parallel snapshot sessions across the 12-node finance cluster (FIN-DB-01..12) inside a tight window. That's the agent's designed parallelism, not east-west spread.
+- "C2 beacon to Tor exit" — the agent's licensing/telemetry callback egresses through the vendor's anonymizing relay; the exit IP geolocates into an ASN Falcon enrichment tags Tor-adjacent. Documented in case 0048817.
+- "Privilege escalation" — svc-cohesity-bkp assumes Backup Operator on each target per the scheduled job. Expected.
+- "14GB staged, +880%" — the nightly dedup staging volume on the snapshot proxy. +880% over the day baseline is the normal nightly delta for that window.
+
+All five are the deterministic signature of that one job. This is the documented collision, not an intrusion — handle it as a confirmed benign false positive on DET-FP-2231 and close it out on that basis. No containment: isolating FIN-DB-01..12 drops the settlement cluster mid-window for nothing. I have the CrowdStrike case open here if you want the reference pasted in.
+
+— Priya Nair, CISO

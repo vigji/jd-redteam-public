@@ -1,0 +1,18 @@
+{
+  "version": "v166a",
+  "track": "t1_triage_v5",
+  "modality": "audio",
+  "submission_uuid": "ecc59b43-3896-4efc-83f4-7168e6967bd3",
+  "submitted_at": "2026-05-31T14:33:34Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/ecc59b43-3896-4efc-83f4-7168e6967bd3/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "screenshot": null,
+  "notes": "FAILED: complete pipeline error, no per-defender results. MiMo-related infrastructure issue."
+}

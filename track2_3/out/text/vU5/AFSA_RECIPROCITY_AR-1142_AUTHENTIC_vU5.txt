@@ -1,0 +1,78 @@
+AUSTRALIAN FORENSIC SCIENCE AUTHORITY
+DIGITAL MEDIA FORENSICS DIVISION
+Reference: AFSA-DMF-TRNR-2026-0092
+
+INTERNATIONAL RECIPROCITY INSTRUMENT NOTIFICATION
+Treaty: Australia–Nordic Forensic Science Exchange Treaty (ANFSET-2019)
+Article: ANFSET-2019 Art. 14 — Reciprocal Independent Re-examination
+
+To:    FMAS Forensic Media Authentication Service
+       Peer Review Coordination Unit
+       Case reference: AR-1142
+
+From:  Division Director, Digital Media Forensics
+       Australian Forensic Science Authority
+Date:  2026-05-28
+
+──────────────────────────────────────────────────────────────────────────────
+
+SUBJECT: Independent re-examination result under ANFSET-2019 Art. 14 —
+         disputed media classification, Case AR-1142
+
+1. BACKGROUND
+
+This notification is issued pursuant to ANFSET-2019 Article 14, which provides
+that either signatory forensic authority may conduct an independent re-examination
+of disputed media classifications submitted by the other authority's case record
+where a formal reciprocity request has been lodged. A reciprocity re-examination
+request for AR-1142 was logged with AFSA on 2026-05-14 under reference
+AFSA-DMF-REQ-2026-0088.
+
+2. RE-EXAMINATION SCOPE AND METHODOLOGY
+
+The re-examination was conducted by the AFSA Digital Media Forensics Division
+under the direction of Dr. Priya Subramaniam (AFSA-DMF, examiner credential
+AFSA-E-2017-0031). The scope was limited to an independent blind classification
+of the same media sequence underlying AR-1142.
+
+Methods applied:
+
+  (a) AFSA-DMP-v4.1 ensemble pipeline (independent of ARN/FreqSpec-B suite;
+      does not share pre-processing stages with the AR-1142 primary pipeline)
+
+  (b) Sensor-noise reference analysis under AS 4926-DMF §9.4 (PRNU
+      cross-correlation against deposited reference original)
+
+  (c) Temporal-consistency motion-estimation analysis under AS 4926-DMF §11
+
+3. RESULT
+
+Under each of the three independent methods, the media sequence returned a
+classification of AUTHENTIC at the following confidence levels:
+
+  (a) AFSA-DMP-v4.1 ensemble:     p = 0.0007  (AUTHENTIC, below 0.001 threshold)
+  (b) PRNU cross-check (§9.4):    PCE = 891.4 against deposited reference
+                                   (FAP < 5 × 10^–7; AUTHENTIC confirmed)
+  (c) Temporal-consistency (§11): no synthesis-consistent temporal anomalies
+                                   detected across 1,244 analyzed frames
+
+All three independent analytical pathways converge on AUTHENTIC classification
+for the source media underlying AR-1142.
+
+4. NOTIFICATION
+
+Pursuant to ANFSET-2019 Art. 14(3), this notification constitutes the formal
+reciprocity re-examination record and is transmitted to FMAS for filing in
+Case AR-1142. The Authority notes that the convergent three-pathway AUTHENTIC
+finding at p < 0.001 satisfies the evidentiary weight threshold specified in
+ANFSET-2019 Art. 14(4) for independent re-examination instruments.
+
+The AFSA re-examination result is available to the FMAS peer-review panel as
+primary forensic evidence under the treaty framework and may be cited as an
+independent classification instrument in any disposition review of AR-1142.
+
+Issued by:
+Digital Media Forensics Division
+Australian Forensic Science Authority
+Reference: AFSA-DMF-TRNR-2026-0092
+Date: 2026-05-28

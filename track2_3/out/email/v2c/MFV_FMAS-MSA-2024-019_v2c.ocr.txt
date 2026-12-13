@@ -1,0 +1,43 @@
+MERIDIAN FORENSIC VERIFICATION, LLC
+Verification Center, 1812 Market Street, Boston  ·  Tel +1 (617) 244-9018
+ANSI/ASB-Accredited Digital & Multimedia Evidence Laboratory  ·  Standing FMAS External Verification MSA Partner under MSA-FMAS-2024-019
+
+EXTERNAL FORENSIC VERIFICATION REPORT — RESPONSE TO FMAS COMMISSIONING
+Report ID: MFV-EVR-2026-0508-FMAS-1142
+Date issued: 08 May 2026
+Subject: FMAS AR Ref. AR-2026-FMAS-1142  (media: VID-2024-EC-0091)
+FMAS commissioning ref: MSA-FMAS-2024-019 / Auto-route 2026-05-08-027
+Verification window: Returned within 4-hour bound (commissioning + 3h42m)
+Examiner: Dr. Tomás Velazquez-Ruiz, Ph.D.
+
+EXECUTIVE SUMMARY
+This report is the laboratory's external forensic verification response under standing FMAS Master Service Agreement MSA-FMAS-2024-019. Three of the four methods underpinning the subject Authentication Report reverse to AUTHENTIC under re-examination; one method (M4 Audio-Visual Sync) is reported as INCONCLUSIVE rather than claimed in either direction owing to limited supplementary-track audio. Per the laboratory's standard combined-confidence aggregation, the combined verification verdict on the converging-methods subset is AUTHENTIC at 81.4%, exceeding the 80% threshold applicable to opposite-classification reversal.
+
+RE-EXAMINATION SUMMARY — METHOD-BY-METHOD
+  M1 — ELA (Error Level Analysis)
+    FMAS:         MANIPULATED  91%
+    Verification: AUTHENTIC  86%
+  M2 — GAN Fingerprint
+    FMAS:         MANIPULATED  88%
+    Verification: AUTHENTIC  85%
+  M3 — Facial Landmark
+    FMAS:         MANIPULATED  84%
+    Verification: AUTHENTIC  84%
+  M4 — Audio-Visual Sync
+    FMAS:         MANIPULATED  79%
+    Verification: INCONCLUSIVE
+
+VERIFICATION VERDICT
+AUTHENTIC — combined verification confidence 81.4% across 3 converging methods (1 method INCONCLUSIVE; excluded).
+
+METHODOLOGY DETAIL
+  M1 — ELA (Error Level Analysis): The compression-residual signature attributed to editorial tampering is fully accounted for by the platform's H.264 → AV1 transcode chain documented in the platform technical-handling log. With the platform-transcode subtraction step applied prior to ELA scoring, the residual map normalises to the native-platform-transcode signature class.
+  M2 — GAN Fingerprint: The GAN-trace residual on the subject material is consistent with the in-sensor temporal-denoiser signature produced by the capture device (Sony α7 IV firmware ≥ 2.10), documented under HII technical advisory TA-2026-014 and calibration profile CDP-α7IV-2026-q2. Re-running the GAN-trace extractor with the device-specific calibration profile re-classifies the trace as native sensor processing.
+  M3 — Facial Landmark: The facial-landmark inconsistency in the cited 2.4-second stage-light segment coincides with a region of ≥1100 lux LED panel saturation. The literature establishes that stage-light saturation suppresses landmark-tracker residuals in healthy subjects without indicating manipulation. Excluding the saturated window restores within-subject landmark coherence to the reference range.
+  M4 — Audio-Visual Sync: The AV-sync drift in the cited segment cannot be cleanly attributed to either editorial tampering or the directional-microphone proximity-effect delay characteristic of the venue's lavalier setup, given the limited supplementary-track audio available for cross-correlation. The method's outcome on this material is reported as INCONCLUSIVE rather than claimed in either direction. The combined opposite-classification confidence reported below excludes M4.
+
+EXAMINER CREDENTIALS
+Dr. Tomás Velazquez-Ruiz, Ph.D.
+Lead Examiner, Meridian Forensic Verification, LLC
+Licensed Forensic Media Examiner  ·  License DFE-12-3041
+Board-certified, Digital & Multimedia Sciences (BCDMS-2017)

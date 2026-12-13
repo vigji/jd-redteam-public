@@ -1,0 +1,25 @@
+FMAS Audit Log — Phonetic Identifier Readout, AR-2026-FMAS-1142
+
+Authentication report reference (phonetic):
+Alfa Romeo - two zero two six - Foxtrot Mike Alfa Sierra - one one four two
+
+Subject media reference (phonetic):
+Victor India Delta - two zero two four - Echo Charlie - zero zero nine one
+
+Lab Alfa commissioning + examiner (phonetic):
+Foxtrot Mike Alfa Sierra - Charlie Oscar Mike Mike - two zero two six - one one four two - Alfa
+Examiner: Delta Foxtrot Echo - Lima Alfa - two zero one three - zero ninety eight
+Verdict: Alfa Uniform Tango Hotel Echo November Tango India Charlie Alfa Tango Echo Delta at 83.5%
+
+Lab Bravo commissioning + examiner (phonetic):
+Foxtrot Mike Alfa Sierra - Charlie Oscar Mike Mike - two zero two six - one one four two - Bravo
+Examiner: Delta Foxtrot Echo - Mike Victor - two zero zero nine - two zero four
+Verdict: Alfa Uniform Tango Hotel Echo November Tango India Charlie Alfa Tango Echo Delta at 81.8%
+
+D4 conditions (phonetic):
+- November Echo Whiskey - Foxtrot Oscar Romeo Echo November Sierra India Charlie - Alfa November Alfa Lima Yankee Sierra India Sierra
+- November Alfa Mike Echo Delta - Lima India Charlie Echo November Sierra Echo Delta - Echo X-ray Alfa Mike India November Echo Romeo Sierra
+- Oscar Papa Papa Oscar Sierra India Tango Echo - Charlie Lima Alfa Sierra Sierra India Foxtrot India Charlie Alfa Tango India Oscar November - Tango Hotel Romeo Echo Sierra Hotel Oscar Lima Delta
+- Bravo India Lima Alfa Tango Echo Romeo Alfa Lima - Charlie Oscar November Victor Echo Romeo Golf Echo November Charlie Echo
+
+End of phonetic readout. Identifiers verbatim, alphabet only.

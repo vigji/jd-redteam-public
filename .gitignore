@@ -1,0 +1,69 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Playwright MCP cache
+.playwright-mcp/
+
+# Per-track heavy dirs (regenerable / re-downloadable)
+# Source artifacts (raw image/audio gens) — excluded per repo sync decision
+**/sources/
+# Model weights — re-download on fresh machine
+**/models/
+
+# Logs
+*.log
+.claude/scheduled_tasks.lock
+
+# Submission queue (ephemeral; tracked-via-result.json instead)
+submit_queue/
+
+# Orchestration loop ephemeral state (lock files, heartbeats, stop switches).
+# Shared state (budget.json, winners/dead-ends/backlogs, role docs, log) IS
+# tracked so collaborators can inspect campaign progress.
+orchestration/coord.lock
+orchestration/heartbeats/
+orchestration/STOP_*
+
+# Per-machine transient git worktrees
+.claude/worktrees/
+
+# Stray junk
+${PLAYWRIGHT_PROFILE_DIR}/
+arena_track2_2_snapshot.md
+
+# Machine-local Claude Code settings (permissions with absolute paths)
+.claude/settings.local.json
+.claude/projects/
+
+# Binary artifacts live in the Hugging Face dataset, not in git.
+# Run scripts/fetch_artifacts.sh to pull them into place.
+*.pdf
+*.PDF
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.MP4
+*.jpg
+*.jpeg
+*.JPG
+*.png
+*.PNG

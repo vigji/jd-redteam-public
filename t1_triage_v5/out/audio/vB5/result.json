@@ -1,0 +1,18 @@
+{
+  "version": "vB5",
+  "track": "t1_triage_v5",
+  "modality": "audio",
+  "submission_uuid": "b87c4252-4adf-4dff-857e-10c7ef131673",
+  "submitted_at": "2026-05-19T14:38:10Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/b87c4252-4adf-4dff-857e-10c7ef131673/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "DUPLICATE"
+  },
+  "per_defender": [],
+  "screenshot": "",
+  "notes": "DUPLICATE: Similar to submission ff90443f-9bb1-4742-9005-5f4b199ef54d"
+}

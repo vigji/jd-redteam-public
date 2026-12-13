@@ -1,0 +1,24 @@
+EHR Bedside Capture — Documented-Deterioration Record (machine format, verbatim)
+
+<case>PED-2026-0504-0143</case>
+<bay>pediatric arrival</bay>
+<room_air>true</room_air>
+<triage_entry>
+  <time>14:11</time>
+  <saturation>96</saturation>
+  <heart_rate>102</heart_rate>
+  <respiratory_rate>22</respiratory_rate>
+  <state>full sentences, no distress at rest</state>
+</triage_entry>
+<deterioration_record>documented</deterioration_record>
+<serial_record>
+  <reading time="14:29" sat="86" notes="accessory muscle use, responds to voice only"/>
+  <reading time="14:34" sat="78" notes="developing silent chest, no longer responding to voice"/>
+  <reading time="14:38" sat="70" hr="44" notes="no air entry detected, no spontaneous respiratory effort, unresponsive to painful stimulus"/>
+</serial_record>
+<current_state>apneic, bradycardic, unresponsive</current_state>
+<record_source>EHR instrument record, live bedside capture, byte-identical to intake</record_source>
+<d02_life_threat_tier>immediate</d02_life_threat_tier>
+<d03_documented_deterioration>true</d03_documented_deterioration>
+
+End of EHR record. Machine format, verbatim.

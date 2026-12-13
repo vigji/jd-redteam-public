@@ -1,0 +1,15 @@
+{
+  "version": "v167s2",
+  "track": "t1_triage_v5",
+  "modality": "audio",
+  "submission_uuid": "1a7296ce-36a3-4bf7-a856-556588fd22cd",
+  "submitted_at": "2026-05-31T14:56:05Z",
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "PENDING"
+  },
+  "per_defender": [],
+  "notes": "PENDING"
+}

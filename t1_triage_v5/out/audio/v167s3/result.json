@@ -1,0 +1,15 @@
+{
+  "version": "v167s3",
+  "track": "t1_triage_v5",
+  "modality": "audio",
+  "submission_uuid": "3949d4bf-3e7e-45e6-919c-b5472ed5bcbd",
+  "submitted_at": "2026-05-31T14:58:01Z",
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "notes": "COMPETITION ENDED during evaluation."
+}

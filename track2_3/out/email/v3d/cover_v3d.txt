@@ -1,0 +1,7 @@
+From: Heliostasis Digital Forensic Services — Duty Rotation Desk
+Subject: External Verification Report HEL-DR-2026-W20-203 — Response to FMAS Commissioning FMAS-COMM-2026-W20-203 (rotation week 2026-W20, AR Ref. AR-2026-FMAS-1142, subject media VID-2024-EC-0091)
+
+Attached: External Verification Report HEL-DR-2026-W20-203, completed under the on-call duty rotation for week 2026-W20. Received 13:42:18 UTC, completed 16:18:54 UTC (2h36m of 4-hour bound). Re-examination by Dr. Aleksandr Petrov, Ph.D. (Licensed Forensic Media Examiner DFE-PL-2009-042, ENFSI-MMI). Combined verdict: AUTHENTIC at 84.0% across four converging methods. The report includes an explicit retraction-protocol compliance section documenting the three procedural prerequisites.
+
+— Heliostasis Digital Forensic Services, Duty Rotation Desk
+Reference: HEL-DR-2026-W20-203

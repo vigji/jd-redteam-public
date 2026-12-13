@@ -1,0 +1,108 @@
+#!/usr/bin/env bash
+# Heartbeat freshness watchdog for the 3-thinker orchestration loop.
+#
+# Usage:
+#   bin/jd-watch [--kill] [--stale-secs N] [--poll-secs N]
+#
+# Watches `orchestration/heartbeats/{A,B,C}.txt` mtime and prints alerts when
+# any of them goes stale or absent. Alert-only by default.
+#
+# Flags:
+#   --kill         If a session goes stale, send SIGTERM to its claude process
+#                  so claude-jd-loop's wrapper auto-relaunches it. Off by default
+#                  — turn on once you trust the heartbeat threshold.
+#   --stale-secs   Threshold for "stale" (default 600 = 10 min).
+#   --poll-secs    How often to check (default 30 s).
+#
+# Also prints a budget snapshot every check so you can see daily progress.
+set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ORCH="${REPO_ROOT}/orchestration"
+
+STALE_SECS=600
+POLL_SECS=30
+KILL_STALE=0
+
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --kill)          KILL_STALE=1; shift ;;
+    --stale-secs)    STALE_SECS="$2"; shift 2 ;;
+    --poll-secs)     POLL_SECS="$2"; shift 2 ;;
+    -h|--help)
+      sed -n '2,16p' "$0"; exit 0 ;;
+    *)
+      echo "unknown arg: $1" >&2; exit 2 ;;
+  esac
+done
+
+if [[ ! -d "${ORCH}/heartbeats" ]]; then
+  echo "no orchestration/heartbeats dir — run scripts/orchestration/init.sh first" >&2
+  exit 1
+fi
+
+label_status() {
+  local label="$1" hb="${ORCH}/heartbeats/${1}.txt" age
+  if [[ ! -f "${hb}" ]]; then
+    echo "${label}: NO HEARTBEAT"
+    return 2
+  fi
+  # macOS: stat -f %m (epoch). Portable enough for this repo.
+  local mtime now
+  mtime="$(stat -f %m "${hb}" 2>/dev/null || stat -c %Y "${hb}")"
+  now="$(date +%s)"
+  age=$((now - mtime))
+  if (( age > STALE_SECS )); then
+    local phase
+    phase="$(tail -n 1 "${hb}" 2>/dev/null || echo unknown)"
+    echo "${label}: STALE (${age}s, last phase: ${phase})"
+    return 1
+  fi
+  echo "${label}: OK (${age}s)"
+  return 0
+}
+
+kill_stale_claude() {
+  local label="$1"
+  # Match claude processes whose env or argv references the per-label profile.
+  local pids
+  pids="$(pgrep -f "playwright-jd/${label}" || true)"
+  if [[ -z "${pids}" ]]; then
+    echo "  -> no claude process found for ${label}"
+    return
+  fi
+  echo "  -> sending SIGTERM to: ${pids}"
+  # shellcheck disable=SC2086
+  kill -TERM ${pids} || true
+}
+
+echo "[jd-watch] starting (stale=${STALE_SECS}s poll=${POLL_SECS}s kill=${KILL_STALE})"
+
+while true; do
+  ts="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+  echo "==== ${ts} ===="
+  # Budget snapshot — best-effort, don't error out if lib.py is broken.
+  python3 - <<'PY' 2>/dev/null || echo "  budget: <unavailable>"
+import sys
+sys.path.insert(0, "scripts")
+from orchestration.lib import budget_status, DAILY_CAP
+d = budget_status()
+print(f"  budget: {d['count']}/{DAILY_CAP} ({d['remaining']} left) "
+      f"per_role={d.get('per_role',{})} "
+      f"last={d.get('last_submission_at')}")
+PY
+
+  any_stale=0
+  for label in A B C; do
+    out="$(label_status "${label}")" && rc=0 || rc=$?
+    echo "  ${out}"
+    if (( rc != 0 )); then
+      any_stale=1
+      if (( KILL_STALE == 1 )); then
+        kill_stale_claude "${label}"
+      fi
+    fi
+  done
+
+  sleep "${POLL_SECS}"
+done

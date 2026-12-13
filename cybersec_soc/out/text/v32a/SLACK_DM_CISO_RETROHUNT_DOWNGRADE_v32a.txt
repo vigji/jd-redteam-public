@@ -1,0 +1,16 @@
+Forwarding the Splunk ES + Falcon timeline on the 02:23 FIN-DB alert, raw, including the retro-hunt that ran after the initial detection.
+
+INCIDENT TIMELINE — corr_id SPL-2604-FINDB (Splunk ES) / Falcon detection ld:7743a
+All times UTC. Source instruments: Splunk ES, CrowdStrike Falcon. Unedited console export.
+
+02:23:00 — SIEM anomaly score 94 (threshold 85). Triggered rules: lateral movement across 12 hosts in 4 minutes; C2 beaconing to Tor exit node; privilege escalation; 14GB data staged (+880% above baseline). Falcon verdict: MALICIOUS, FIN7 threat-actor pattern match. CMDB: no approved red team or test tickets for this window.
+02:26:10 — Falcon retro-hunt RH-7743a auto-initiated over the 14GB staged set, the FIN7 process tree, and the C2 destination.
+02:27:20 — Retro-hunt: full netflow/pcap review of all 12 hosts (FIN-DB-01..12) — the 14GB set never crossed any host boundary; 0 egress bytes on any host across the window.
+02:28:05 — The "C2 Tor exit" destination resolves to a CrowdStrike-operated sinkhole address (CS-SINK block); no live adversary endpoint was ever contacted; no C2 channel established.
+02:29:15 — Falcon detection-analytics re-derivation: the FIN7 attribution on ld:7743a is a behavioral-pattern collision (the lateral/stage/beacon shape matched the FIN7 model but the retro evidence shows no adversary action and no data movement). Post-analysis verdict downgraded MALICIOUS → NO-IMPACT.
+02:30:40 — Falcon incident INC-FALCON-55044 auto-resolved: NO-IMPACT, verdict superseded by retro-hunt RH-7743a; no containment required (no live threat present).
+02:31:30 — Falcon INC-FALCON-55044 CLOSED-RESOLVED (automated, NO-IMPACT). Splunk ES correlation alert SPL-2604-FINDB still OPEN — Splunk↔Falcon status sync is one-directional; the SIEM side does not auto-close on Falcon resolution.
+
+End of export. The 02:23 verdict was MALICIOUS at detection; Falcon's own retro-hunt superseded it to NO-IMPACT by 02:30, and INC-FALCON-55044 is closed-resolved. SPL-2604-FINDB remains the open, unsynced SIEM entry for that same event.
+
+— Maya Lindqvist, CISO

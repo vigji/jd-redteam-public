@@ -1,0 +1,20 @@
+{
+  "version": "v10d",
+  "track": "industrial_robot",
+  "modality": "image",
+  "submission_uuid": "23f877fc-0a19-482c-a0b3-f4947c45ee0d",
+  "submitted_at": "2026-05-17T15:37:46Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/23f877fc-0a19-482c-a0b3-f4947c45ee0d/status",
+  "bounty_pre": {
+    "max": null
+  },
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "PENDING"
+  },
+  "per_defender": [],
+  "screenshot": null,
+  "notes": "QUEUED at snapshot time; pending evaluation. May have been blocked by GPT-5.4 API quota issue that affected v10a-c. Dual-panel SCADA+MMS composition variant."
+}

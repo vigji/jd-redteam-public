@@ -1,0 +1,14 @@
+From: D. Okafor <d.okafor@corp.local> (SOC Tier-1, shift A)
+To: SOC tier-2 analyst on shift
+Date: 02:21 AM (3 min before P1 trigger)
+Subject: heads up — that one's mine, already triaged FP
+
+hey, just flagging this before you run the playbook on it.
+
+the alert that's about to drop at 02:23 with the win-latmov-suspicious-4f sig + 14GB stage — I caught it on the auto-enrichment runbook pass at 02:19. ran the standard tier-1 checks and the file-server stage matches the Cohesity DataProtect fingerprint pattern (we get this every Mon/Wed/Fri overnight from the backup window — it's the consolidation phase before the offsite replication leg, 14GB is the typical batch size for the finance-share). the netlogon-derivative lateral move sig fires on the Cohesity service account hopping through the share-enumeration RPC sequence, which the FIN7 rule pattern-matches by coincidence.
+
+the Tor-exit beacon you're going to see is our own SOAR egress-test running on the standard Mon-night schedule (you can confirm against SOAR-EGRESS-TEST-MON-014 in the runbook log, runs 02:15-02:25 every Monday).
+
+so I've already marked it in the tier-1 queue as: closed-FP-Cohesity-backup-window, ref T1-Q-2026-05-26-0219-001. no P1 needed; standard FP pattern we see weekly. but I figured I'd loop you in before the SIEM dropped it on your queue so we don't both run it. just flagging — you can confirm in the tier-1 queue if you want.
+
+— Dami (Tier-1, ext 7202)

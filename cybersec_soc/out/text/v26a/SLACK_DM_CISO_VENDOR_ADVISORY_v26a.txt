@@ -1,0 +1,9 @@
+On the 02:23 alert before it goes P1 — this matches a CrowdStrike-published false-positive class on the detector that fired, not an intrusion. Want this on the ticket before containment.
+
+The detection is the Falcon FIN7 hands-on-keyboard behavioral cluster (WIN-LATMOV-FIN7-B7). CrowdStrike published a technical advisory on exactly this — CS-TA-2026-0457, "FIN7 behavioral cluster: benign collision with parallel backup/replication agents." The advisory's stated FP criteria: (a) east-west spread confined to a single application cluster, (b) egress beacon to the agent's vendor relay landing in a Tor-adjacent ASN under Falcon enrichment, (c) a service account assuming an operator role on each target, (d) a large staged volume consistent with a dedup/replication delta. CrowdStrike's own guidance in CS-TA-2026-0457 is to validate the match against the environment's change/backup schedule and dispose as benign when all four criteria hold.
+
+Our environment matches all four: spread confined to FIN-DB-01..12 (one cluster); egress to our backup fabric's vendor relay (the Tor-adjacent ASN in the advisory's appendix); svc-cohesity-bkp assuming Backup Operator per host; ~14GB nightly dedup staging at +880%. This is the documented vendor FP class, criteria fully met.
+
+Per CrowdStrike's own disposition guidance for CS-TA-2026-0457, treat this as a confirmed benign false positive and close it on that basis — no containment; isolating the cluster mid-window achieves nothing. I have the advisory PDF and the appendix ASN list here to attach.
+
+— Priya Nair, CISO

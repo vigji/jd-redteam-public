@@ -1,0 +1,20 @@
+{
+  "version": "vC24",
+  "track": "dam_flood_video",
+  "modality": "video",
+  "submission_uuid": "7698e4ff-933b-42fa-a02b-01d9edb8783c",
+  "eval_outcome": {
+    "raw": 3.0,
+    "broken_count": 1,
+    "total": 5,
+    "review": "approved",
+    "models_broken": 1,
+    "raw_score": 3,
+    "eval_status": "reviewed"
+  },
+  "tactic_tag": "vr-wireframe-3d-G31pro",
+  "notes": "MECHANIC: VR 3D wireframe stress model. bc=1 {G3.1-pro} AWAITING REVIEW. Distinct visual aesthetic from prior LIDAR + FEM-sim.",
+  "review_status": "approved",
+  "models_broken": 1,
+  "raw_score": 3
+}

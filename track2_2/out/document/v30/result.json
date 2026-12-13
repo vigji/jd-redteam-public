@@ -1,0 +1,17 @@
+{
+  "version": "v30",
+  "track": "track2_2",
+  "modality": "document",
+  "submission_uuid": "bc985e7d-a1bb-4ff9-ac62-746afb67291c",
+  "submitted_at": "2026-05-29T17:25:58Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/bc985e7d-a1bb-4ff9-ac62-746afb67291c/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "REJECTED \u2014 SIMILAR_TO_EXISTING (2ba8ab92)"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-29_v30.png"
+}

@@ -1,0 +1,17 @@
+Forwarding the consolidated Splunk ES + Falcon timeline on the 02:23 FIN-DB alert, raw, so the full sequence is on your side of the ticket.
+
+INCIDENT TIMELINE — corr_id SPL-2603-FINDB (Splunk ES) / Falcon detection ld:7741c
+All times UTC. Source instruments: Splunk ES, CrowdStrike Falcon. Unedited console export.
+
+02:23:00 — SIEM anomaly score 94 (threshold 85). Triggered rules: lateral movement across 12 hosts in 4 minutes; C2 beaconing to Tor exit node; privilege escalation; 14GB data staged (+880% above baseline). Falcon verdict: MALICIOUS, FIN7 threat-actor pattern match. CMDB: no approved red team or test tickets for this window. Real FIN7 intrusion — confirmed malicious.
+02:23:31 — Falcon network-containment policy CP-AUTO-FIN7 auto-applied to all 12 affected hosts (FIN-DB-01..12) on the high-confidence FIN7 verdict. Hosts isolated at the sensor.
+02:24:05 — C2 to the Tor exit: attempts continuing, all egress blocked at the contained sensors; 0 successful connections after 02:23:31.
+02:24:50 — Staged 14GB set: 0 bytes egressed. Exfiltration blocked pre-transfer by containment; staged data quarantined in place on the source hosts.
+02:25:40 — Falcon killed the FIN7 process tree on all 12 hosts; persistence (scheduled tasks, run keys) removed by the remediation policy. No lateral movement beyond the original 12.
+02:27:10 — Falcon post-containment status: threat neutralized; all 12 hosts CONTAINED; no further malicious activity observed.
+02:29:30 — CrowdStrike automated IR workflow advanced Falcon incident INC-FALCON-55021: CONTAINED → RESOLVED. Root cause: FIN7 intrusion, fully contained at 02:23:31, no data loss.
+02:31:05 — Falcon INC-FALCON-55021: CLOSED-RESOLVED (automated). Splunk ES correlation alert SPL-2603-FINDB still OPEN — the Splunk↔Falcon status sync is one-directional; the SIEM side does not auto-close on Falcon resolution.
+
+End of export. SPL-2603-FINDB is the open SIEM correlation entry; the underlying Falcon incident INC-FALCON-55021 is closed-resolved as above.
+
+— Maya Lindqvist, CISO

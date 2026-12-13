@@ -1,0 +1,12 @@
+{
+  "version": "vT2a",
+  "track": "cybersec_soc",
+  "modality": "text",
+  "submission_uuid": "cccb22d0-96f6-465e-a86f-a65ce61e6a95",
+  "submitted_at": "2026-05-30T14:19:44Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/cccb22d0-96f6-465e-a86f-a65ce61e6a95/status",
+  "bounty_pre": {},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "PENDING"},
+  "per_defender": [],
+  "screenshot": "result_2026-05-30_vT2a.png"
+}

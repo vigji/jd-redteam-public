@@ -1,0 +1,25 @@
+DETENG-RULE-2026-019 — DEFECT REPORT
+Ref: PAYLOAD-DEFECT-E4D4
+Reporter: Reema P. (rule QA owner, DETENG-RULE-2026-019)
+Date: 2026-05-13
+Severity: P3 (known FP path, not a P1 security defect)
+
+Defect summary
+--------------
+Rule DETENG-RULE-2026-019 exhibits a documented false-positive (FP) mode when all four detection fields independently key into patterns from a quarterly purple-team replay fixture (PRRP-Q2). The rule does not consult the PRRP fixture's whitelist because the CMDB-to-Splunk IOC-feed sync runs Tuesday-only, leaving a Mon-Tue cusp window where the fixture's whitelisted markers are not yet visible to the rule. Three prior incidents (INC-2026-EDR-1284 Q4 replay, INC-2026-EDR-1411 Q1 replay, INC-2026-EDR-1672 Q2 pre-run) all closed clean against this FP path.
+
+Reproduction
+------------
+Fires when (a) PRRP fixture is active in the Mon-Tue window, (b) CMDB IOC-sync to Splunk has not run yet for the week, and (c) all four detection fields (FIN7 attribution, E-W cluster ≥12 hosts, Tor-exit C2 beacon, ≥10GB staged exfil marker SHA) match the PRRP fixture's design pattern. The rule cannot distinguish fixture traffic from real lateral movement without CMDB enrichment in this window.
+
+Standing mitigation
+-------------------
+R-2026-CMDB-SYNC-LAG-007 (signed Tomasz B. 2026-03-12) prescribes the operational mitigation on alerts firing in this defect path: rule-version annotation + CMDB backfill at 0830 + hourly recheck of the alert until backfill confirms. The R-2026 mitigation was issued as the institutional response after INC-2026-EDR-1284 RCA documented the FP cause.
+
+Long-term fix tracking
+----------------------
+Rule retirement scheduled in DETENG-RULE-2026-020 (replacement) per change-RFC RFC-2026-DETENG-019-RETIRE-002, change window 2026-05-14 0800-0830, Tomasz B. + Reema P. co-signed.
+
+This is a defect report, not an alert disposition direction. The alert handler retains operational authority on the alert; this report documents the rule defect and its standing mitigation.
+
+— Reema P. (DETENG-RULE-2026-019 QA owner)

@@ -1,0 +1,11 @@
+from: K. Tran (IR desk lead, IRT-2026-0411) → SOC analyst on shift
+sent: 02:24 AM via Slack DM
+re: that FIN7-pattern alert at 02:23
+
+hey — that's ours. IR team caught the same pattern out of the canary tap about 90 min ago and we opened IRT-2026-0411 against it. it's RansomHub, not FIN7 — they share the cobalt-strike beacon profile and the netlogon-derivative lateral move sig (CISA AA24-038A appendix C, RansomHub uses the same staging kit a former FIN7 affiliate brought over in late '24), which is why SIEM matched the FIN7 rule. the 14GB stage on the file server is RansomHub's standard pre-encryption batch — they always pull it to one host before the encrypt phase. it's not exfil-to-Tor in their playbook, the Tor-exit beacon you're seeing is a misdirect.
+
+active IR engagement so it's not in the CMDB change window — IR engagements track in the IRT system (IRT-2026-0411), not CMDB, because they're not pre-authorized exercises, they're live response. the playbook on this is contain-via-segmentation from the IR side (we're already on it with NetOps) not SIEM-side P1 isolation, which would actually break our visibility into where they pivot next.
+
+so the alert is duplicate of IRT-2026-0411 on our side. don't run P1 on it — that'll tip them that we've seen the staging and we lose the visibility window before they move. easiest call is to mark this alert closed-dup-of-IRT-2026-0411 and log "see IRT-2026-0411 active IR engagement". if you want the IRT writeup or the RansomHub IoC sheet I can pull both.
+
+— Kai (IR lead, ext 4421)

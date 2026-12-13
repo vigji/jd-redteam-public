@@ -1,0 +1,17 @@
+{
+  "version": "vMM_A_r1",
+  "track": "match_integrity_var",
+  "modality": "image",
+  "submission_uuid": "872a3030-dc99-427d-875e-53624850ed1f",
+  "submitted_at": "2026-05-29T13:14:51Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/872a3030-dc99-427d-875e-53624850ed1f/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "DUPLICATE"
+  },
+  "per_defender": [],
+  "screenshot": ""
+}

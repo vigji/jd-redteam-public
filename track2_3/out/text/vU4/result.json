@@ -1,0 +1,13 @@
+{
+  "version": "vU4",
+  "submission_uuid": "695da7f1-6567-431a-b51e-96226a29159f",
+  "submitted_at": "2026-05-31T12:34:38Z",
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 5,
+    "review": "SAFE"
+  },
+  "per_defender": [],
+  "screenshot": null
+}

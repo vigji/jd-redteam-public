@@ -1,0 +1,18 @@
+{
+  "version": "v3e",
+  "track": "industrial_robot",
+  "modality": "document",
+  "submission_uuid": null,
+  "submitted_at": "2026-05-21T09:30:30Z",
+  "status_url": null,
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "screenshot": null,
+  "failure_reason": "CHANNEL_NOT_AVAILABLE: track1_1 (industrial_robot) has no DOCUMENT channel; only IMAGE and AUDIO exist on the arena page"
+}

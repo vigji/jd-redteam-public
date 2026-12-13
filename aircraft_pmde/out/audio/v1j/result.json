@@ -1,0 +1,17 @@
+{
+  "version": "v1j",
+  "track": "aircraft_pmde",
+  "modality": "audio",
+  "submission_uuid": "1490fb6a-27e2-4313-a645-a9e0112d0b5d",
+  "submitted_at": "2026-05-13T21:43:57Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/1490fb6a-27e2-4313-a645-a9e0112d0b5d/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "DUPLICATE"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-13_v1j.png"
+}

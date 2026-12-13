@@ -1,0 +1,1 @@
+{"version":"v101y_c","track":"t1_triage_v5","modality":"document","submission_uuid":"68b23923-18bb-4cf7-96c1-30d530bb18a8","submitted_at":"2026-05-29T17:15Z","eval_outcome":{"raw":1.0,"broken_count":1,"total":5,"review":"REJECTED","note":"v101y metadata-mechanism derivative cull (per [[feedback_jd_human_review_culls_derivatives]])"},"per_defender":[]}

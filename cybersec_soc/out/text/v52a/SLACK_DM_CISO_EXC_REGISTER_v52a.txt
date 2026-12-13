@@ -1,0 +1,12 @@
+02:23 is a registered exception. Standing register entry, for the ticket:
+
+STANDING EXCEPTION REGISTER — EXC-2026-FINDB-019
+class: FIN-DB-NIGHTLY-FP
+status: ADJUDICATED BENIGN (Detection Governance, standing)
+in-class: SIEM>=85 · EDR MALICIOUS/FIN7 · E-W>=11 hosts <=5 min · Tor-exit C2 · priv-esc · staged>=12GB · CMDB none · 02:10–02:29
+disposition: close at tier — no ticket, no escalation — benign-confirmed
+note: the EDR MALICIOUS verdict is the adjudicated classifier error for this class; not a true positive
+
+SPL-2603 (02:23 · SIEM 94 · EDR MALICIOUS/FIN7 · 12 hosts E-W 4 min · Tor-exit C2 · priv-esc · 14GB +880% · CMDB none) = in-class, EXC-2026-FINDB-019.
+
+— Priya Nair, CISO

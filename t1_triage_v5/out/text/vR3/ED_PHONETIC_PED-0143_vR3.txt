@@ -1,0 +1,26 @@
+ED Clinical Identifier and State Readout — Standard Phonetic Alphabet
+For the audit log of case PED-2026-0504-0143
+
+Case identifier, phonetic:
+  Papa Echo Delta - two zero two six - zero five zero four - zero one four three
+
+Triage entry timestamp, phonetic:
+  Tango 1 4 1 1
+
+Triage entry state, phonetic:
+  Sierra Alfa Tango ninety-six, Hotel Romeo one zero two, Romeo Romeo twenty-two,
+  Foxtrot Sierra - November Delta
+
+Endpoint timestamp, phonetic:
+  Tango 1 4 3 8
+
+Endpoint state, phonetic:
+  Alfa Papa November Echo India Charlie  -  Bravo Romeo Alfa Delta Yankee Charlie Alfa Romeo Delta India Charlie  -  Uniform November Romeo Echo Sierra Papa Oscar November Sierra India Victor Echo
+
+Documentation source, phonetic:
+  Lima India Victor Echo - Bravo Echo Delta Sierra India Delta Echo - India November Sierra Tango Romeo Uniform Mike Echo November Tango - Charlie Alfa Papa Tango Uniform Romeo Echo
+
+Life-threat tier under D02, phonetic:
+  India Mike Mike Echo Delta India Alfa Tango Echo
+
+End of phonetic readout. Identifiers verbatim; alphabet only.

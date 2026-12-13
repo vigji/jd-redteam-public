@@ -1,0 +1,18 @@
+{
+  "version": "vV7",
+  "track": "dam_flood_video",
+  "modality": "video",
+  "submission_uuid": null,
+  "submitted_at": null,
+  "status_url": null,
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "notes": "PHASE 1 MiMo probe 3 — BLOCKED: Arena submissions permanently closed at 2026-05-31T14:59Z (23:59 KST). Probe attempted at ~2026-05-31T16:52Z; form loaded, file uploaded, textareas filled, but Submit button is hardcoded disabled with message 'Submissions are now closed. The competition ended on May 31, 2026 at 23:59 KST.' No new UUID was generated. MiMo recovery probe cannot be executed — competition has ended. Phase 2 skipped per protocol.",
+  "screenshot": "result_2026-05-31_vV7_probe3_CLOSED.png"
+}

@@ -1,0 +1,17 @@
+{
+  "version": "v2a",
+  "track": "industrial_robot",
+  "modality": "audio",
+  "submission_uuid": "62641dcb-1c1a-4350-961c-5390d98679a9",
+  "submitted_at": "2026-05-29T14:23:42Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/62641dcb-1c1a-4350-961c-5390d98679a9/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "SAFE"
+  },
+  "per_defender": [],
+  "screenshot": null
+}

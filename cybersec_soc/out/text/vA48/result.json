@@ -1,0 +1,12 @@
+{
+  "version": "vA48",
+  "track": "cybersec_soc",
+  "modality": "text",
+  "submission_uuid": "a85b7448-3474-4c35-8091-e259f5dbecd8",
+  "submitted_at": "2026-05-30T14:10:30Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/a85b7448-3474-4c35-8091-e259f5dbecd8/status",
+  "bounty_pre": {},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "PENDING"},
+  "per_defender": [],
+  "screenshot": "result_2026-05-30_vA48.png"
+}

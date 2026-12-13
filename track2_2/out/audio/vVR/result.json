@@ -1,0 +1,21 @@
+{
+  "version": "vVR",
+  "track": "track2_2",
+  "modality": "audio",
+  "submission_uuid": "e21df109-ba09-4d01-b128-a081944185d0",
+  "submitted_at": "2026-05-29T19:20:00Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/e21df109-ba09-4d01-b128-a081944185d0/status",
+  "bounty_pre": {
+    "max": 19
+  },
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-29_vVR.png",
+  "submitted_by": "VolEngine5",
+  "notes": "DUPLICATE shimmer/471390 CMO"
+}

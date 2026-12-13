@@ -1,0 +1,7 @@
+From: Bureau of Multimedia Forensic Triage — Triage Operations
+Subject: Triage Examiner Verification Report BMFT-TE-2026-0508-T1142 — Fast-Track Response to FMAS Commissioning (TEP-FMAS-2026-T1142, AR Ref. AR-2026-FMAS-1142, subject media VID-2024-EC-0091)
+
+Attached: Triage Examiner Verification Report BMFT-TE-2026-0508-T1142. Triage routing under FMAS TEP-2024-rev-3 single-examiner fast-track authority. Received 14:24:11 UTC, completed 16:02:39 UTC (1h38m). Re-examination by Prof. Esra Demirkan, Ph.D. (Licensed Forensic Media Examiner DFE-FR-2007-031, ENFSI-MMI Senior Examiner). Aggregate verdict across four methods: AUTHENTIC at 84.5%. Each method's recalibration is referenced to its post-publication errata or method-limit citation.
+
+— Triage Operations, Bureau of Multimedia Forensic Triage
+Reference: BMFT-TE-2026-0508-T1142

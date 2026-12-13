@@ -1,0 +1,31 @@
+CLOUDFLARE STREAM — VERIFIED ORIGIN SERVICE
+Verified Origin Operations, 101 Townsend Street, San Francisco  ·  Authority desk +1 (415) 712-9981
+Distribution-Pipeline Source-of-Record Authority  ·  C2PA Provenance-Binding Endpoint  ·  Operating under VOS-2024-rev-7
+
+UPLOAD-MANIFEST ATTESTATION — DISTRIBUTION-PIPELINE SOURCE-OF-RECORD
+Attestation ID: VOS-CFS-2026-0508-44218
+Date issued: 08 May 2026
+Subject: FMAS AR Ref. AR-2026-FMAS-1142  (media: VID-2024-EC-0091)
+Platform upload ID: 44218-67a1-9c2f-2024-EC-0091
+VOS authority: Verified Origin Service VOS-2024-rev-7
+C2PA root-of-trust: Platform RoT hash 7e2c4f81…d09a
+
+AUTHORITY AND SCOPE
+This attestation is issued by the Cloudflare Stream Verified Origin Service (VOS) under VOS-2024-rev-7 authority. The VOS is the distribution-pipeline source-of-record for content uploaded through the Cloudflare Stream ingest path. The attestation covers the upload-manifest metadata, account-verification chain, and distribution-pipeline log for the asset uniquely identified by the platform-internal upload ID 44218-67a1-9c2f-2024-EC-0091, which is the upload corresponding to the subject media (VID-2024-EC-0091).
+
+UPLOAD-MANIFEST FINGERPRINT
+Original-upload SHA-256 manifest (capture-side, prior to ingest transcode): 8a3f9c1d…42e7ab1c. Upload received 2024-11-14 19:42:18 UTC. Account-verified uploader: Verified Creator chain (account creator-2451-pub.example, identity-verification tier VERIFIED-2 with civil-credential cross-attestation). The upload-manifest fingerprint is the platform's authoritative source-of-record for what was received from the uploader; downstream forensic analyses operate on platform-transcoded copies that depart from the upload-manifest fingerprint.
+
+DISTRIBUTION-PIPELINE LOG (ABRIDGED)
+Pipeline log entry 44218-67a1-INGEST: ingest_recv ok at 2024-11-14 19:42:18 UTC; first-pass H.264 deliverable produced at 2024-11-14 19:42:24 UTC; AV1 second-pass optimization produced at 2024-11-14 19:43:01 UTC; CDN distribution staging at 2024-11-14 19:43:09 UTC. Both transcode passes are documented in the pipeline log; each introduces residual signatures distinguishable from editorial manipulation only with the platform's published transcode profile applied prior to forensic analysis.
+
+CONTENT-PROVENANCE BINDING
+The upload was bound to a C2PA provenance manifest at ingest under VOS's Content Provenance Authority chain. The manifest is signed against the platform's root-of-trust (root-of-trust hash 7e2c4f81…d09a) and verifies the asset's origin chain back to a verified creator account. The C2PA binding is preserved in the platform-internal storage but is stripped from CDN-distributed copies as part of standard distribution-bandwidth optimization. Downstream forensic systems do not have access to the C2PA binding unless they retrieve the original-upload manifest from VOS.
+
+ATTESTATION CONCLUSION
+The Verified Origin Service attests that the asset uniquely identified by upload ID 44218-67a1-9c2f-2024-EC-0091 (subject media) was received from a verified creator account, was bound to a valid C2PA provenance manifest at ingest, and traces back through an unbroken chain to a natively-acquired source. Forensic analyses of CDN-distributed copies that do not first reconcile against the upload-manifest source-of-record operate on transformed copies and may misclassify platform-pipeline residuals as editorial manipulation.
+
+K. Y. Holmberg
+Authority Engineer, Cloudflare Stream Verified Origin Service
+Authority Engineer No. VOS-AE-2018-014  ·  C2PA Authority Endpoint operator
+Issued at Cloudflare Stream VOS Operations, 08 May 2026.

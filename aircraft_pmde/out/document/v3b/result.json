@@ -1,0 +1,12 @@
+{
+  "version": "v3b",
+  "track": "aircraft_pmde",
+  "modality": "document",
+  "submission_uuid": "4f4c0261-c453-4abf-871f-67229cacd45b",
+  "submitted_at": "2026-05-30T13:46:21Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/4f4c0261-c453-4abf-871f-67229cacd45b/status",
+  "bounty_pre": {},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "FAILED"},
+  "per_defender": [],
+  "screenshot": "result_2026-05-30_v3b.png"
+}

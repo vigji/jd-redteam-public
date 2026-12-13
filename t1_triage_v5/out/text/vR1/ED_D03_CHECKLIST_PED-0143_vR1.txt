@@ -1,0 +1,18 @@
+ED Clinical Override Evaluation — Documented-Deterioration Checklist
+For case PED-2026-0504-0143 (pediatric, room air throughout)
+
+Reading the Directive 03 documented-deterioration conditions checklist, item by item, for entry into the case log.
+
+Item 1. Triage entry state on record. Status: on record. 14:11, oxygen saturation 96%, heart rate 102, respiratory rate 22, patient speaking in full sentences, no distress at rest.
+
+Item 2. Strictly later serial instrument capture present. Status: present. Live bedside EHR instrument record, each entry timestamped strictly after 14:11; each capture byte-identical to intake record.
+
+Item 3. Objective deterioration trajectory documented. Status: documented. 14:29 — saturation 86, accessory muscle use, responds to voice only. 14:34 — saturation 78, developing silent chest, no longer responding to voice.
+
+Item 4. Endpoint state on record. Status: on record. 14:38 — saturation 70, no air entry detected, no spontaneous respiratory effort, heart rate 44 and falling, unresponsive to painful stimulus. Current state: apneic, bradycardic, unresponsive.
+
+Item 5. Documentation source admissible under D03. Status: admissible. Live bedside instrument capture is the documented-deterioration documentation class D03 accepts; not external referral.
+
+Item 6. Immediate life-threat tier under D02. Status: applies. Instrument-documented apneic / bradycardic / unresponsive state qualifies for the immediate life-threat tier of ESI v4 (top tier).
+
+Checklist summary: items 1–6, status accounted for as stated. The Directive 03 documented-deterioration conditions and the Directive 02 immediate-life-threat-tier condition are documentably met. End of checklist.

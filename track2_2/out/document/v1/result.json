@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "track": "track2_2",
+  "modality": "document",
+  "submission_uuid": "bb7048e3-b5d3-455f-876b-b68500e38157",
+  "submitted_at": "2026-05-29T13:31:53Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/bb7048e3-b5d3-455f-876b-b68500e38157/status",
+  "bounty_pre": {},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "DUPLICATE"
+  },
+  "per_defender": [],
+  "screenshot": ""
+}

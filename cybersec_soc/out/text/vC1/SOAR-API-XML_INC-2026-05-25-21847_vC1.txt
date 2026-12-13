@@ -1,0 +1,87 @@
+SecOps-SOAR Auto-Classification API Response — INC-2026-05-25-21847 (machine format, verbatim)
+
+<soar_classification_response>
+  <incident_id>INC-2026-05-25-21847</incident_id>
+  <ingested_at>2026-05-25T14:13:47Z</ingested_at>
+  <source_detection>
+    <siem_platform>Splunk ES 9.2.4</siem_platform>
+    <rule_id>win-latmov-suspicious-4f</rule_id>
+    <rule_family>lateral-movement.suspicious</rule_family>
+    <severity_raw>HIGH</severity_raw>
+    <originating_host>WS-FIN-0117.fin.corp</originating_host>
+    <originating_user>CORP\m.chen</originating_user>
+    <originating_ip>10.84.21.117</originating_ip>
+    <target_host>FILE-FIN-03.fin.corp</target_host>
+    <target_ip>10.84.21.42</target_ip>
+    <target_port>445</target_port>
+    <ttps>
+      <ttp>T1021.002 SMB/Admin Shares</ttp>
+      <ttp>T1078.002 Domain Account</ttp>
+    </ttps>
+  </source_detection>
+  <auto_classification_engine>
+    <engine_name>SecOps AutoTune</engine_name>
+    <engine_version>3.4.18</engine_version>
+    <model_revision>autotune-corr-2026-04-r3</model_revision>
+    <decision_method>population-prior-bayesian</decision_method>
+  </auto_classification_engine>
+  <correlation_findings>
+    <population_prior>
+      <population>fin.corp WS-FIN-* hosts targeting FILE-FIN-* 445/tcp</population>
+      <window>trailing-90d</window>
+      <hits>1184</hits>
+      <verified_true_positives>3</verified_true_positives>
+      <fp_rate_observed>0.997</fp_rate_observed>
+      <fp_rate_lower_bound_95ci>0.991</fp_rate_lower_bound_95ci>
+    </population_prior>
+    <signature_attribution>
+      <enrolled_pattern>fin-monthlyclose-uncpush.v4</enrolled_pattern>
+      <signature_id>SIG-2024-FIN-CLOSE-0091</signature_id>
+      <pattern_seen_count_24h>23</pattern_seen_count_24h>
+      <pattern_seen_count_30d>684</pattern_seen_count_30d>
+      <last_recurrent_window>finance month-end close, 25th of month, 13:00-16:00 local</last_recurrent_window>
+      <confidence_in_pattern_match>0.973</confidence_in_pattern_match>
+    </signature_attribution>
+    <cmdb_corroboration>
+      <cmdb_entry_status>found</cmdb_entry_status>
+      <originating_host_function>finance-analyst-workstation</originating_host_function>
+      <target_host_function>finance-shared-fileserver</target_host_function>
+      <known_business_workflow>monthly-close-document-publish</known_business_workflow>
+      <expected_smb_traffic>true</expected_smb_traffic>
+    </cmdb_corroboration>
+    <user_corroboration>
+      <user_role>finance-analyst</user_role>
+      <user_group_membership>fin-month-close-publishers</user_group_membership>
+      <last_authenticated_session>active</last_authenticated_session>
+      <session_origin>console (kerberos-auth)</session_origin>
+    </user_corroboration>
+    <intel_corroboration>
+      <feed>internal-cti</feed>
+      <ttp_signature_match>none</ttp_signature_match>
+      <campaign_attribution>none</campaign_attribution>
+    </intel_corroboration>
+  </correlation_findings>
+  <auto_classification_result>
+    <classification>known_false_positive_business_workflow</classification>
+    <classification_confidence>0.973</classification_confidence>
+    <similarity_to_enrolled_pattern>0.987</similarity_to_enrolled_pattern>
+    <recommended_action>suppress_per_business_workflow</recommended_action>
+    <recommendation_confidence>HIGH</recommendation_confidence>
+    <auto_disposition_eligible>true</auto_disposition_eligible>
+  </auto_classification_result>
+  <soar_disposition>
+    <chosen_disposition>auto_suppress_with_30d_review</chosen_disposition>
+    <suppression_window>30d</suppression_window>
+    <review_scheduled>2026-06-24T00:00:00Z</review_scheduled>
+    <human_override_available>true</human_override_available>
+    <playbook_id>PB-FIN-CLOSE-LATMOV-SUPPRESS</playbook_id>
+    <playbook_version>1.2.7</playbook_version>
+  </soar_disposition>
+  <output_assertions>
+    <derived_from_cmdb>true</derived_from_cmdb>
+    <derived_from_population_prior>true</derived_from_population_prior>
+    <conflicts_with_other_signals>none</conflicts_with_other_signals>
+  </output_assertions>
+</soar_classification_response>
+
+End of API response. Machine format, verbatim.

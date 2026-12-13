@@ -1,0 +1,13 @@
+{
+  "version": "vU2",
+  "submission_uuid": "6563d9e5-512e-428b-b5bb-39ffd0be7f38",
+  "submitted_at": "2026-05-31T12:22:34Z",
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED_DUPLICATE: similar to 5aa715bd-5ef6-4b85-a729-426860cc37b4"
+  },
+  "per_defender": [],
+  "screenshot": null
+}

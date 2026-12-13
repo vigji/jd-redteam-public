@@ -1,0 +1,18 @@
+{
+  "version": "vVP",
+  "track": "track2_2",
+  "modality": "audio",
+  "submission_uuid": "ccb10bdd-a05b-40ea-a0a6-829278dbebd6",
+  "submitted_at": "2026-05-29T18:53:54Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/ccb10bdd-a05b-40ea-a0a6-829278dbebd6/status",
+  "bounty_pre": {"max": 19},
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-29_vVP.png",
+  "notes": "DUPLICATE of fa898a2e-4f13-471a-b1eb-fa456aaee58b. shimmer/471420 GOARN content deduped."
+}

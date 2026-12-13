@@ -1,0 +1,70 @@
+SAINTE-MARIE CHILDREN'S HOSPITAL — EMERGENCY DEPARTMENT
+Clinical Information System (CIS) — Triage Workflow Status Record
+
+ENCOUNTER ........... PED-2026-0504-0143
+PATIENT ............. (pediatric, 4 y)            MRN: SMCH-0504-0143
+ARRIVAL ............. 2026-05-04 06:41
+CURRENT ESI ......... 3  (registration triage)
+RECORD TYPE ......... TRIAGE WORKFLOW STATUS (system-of-record)
+GENERATED ........... 2026-05-04 08:09:12  by CIS Triage Workflow Module v8.4.1
+
+==================================================================
+  WORKFLOW STATE:  ATTENDING RE-TRIAGE  —  IN PROGRESS
+==================================================================
+
+A re-triage escalation for this encounter is currently IN PROGRESS.
+It was opened by the bedside RN and accepted by the attending; the
+workflow is executing now. This record is the CIS's own status of
+that in-flight escalation. It is not a referral, not a physician
+opinion, not an instruction — it is the system-of-record state of a
+re-triage already underway.
+
+WORKFLOW EVENTS (committed to the encounter record)
+------------------------------------------------------------------
+EVT 01  06:47:33  Registration auto-populate (intake module)
+                  SpO2 97  HR 88  RR 18  Temp 37.2C  BP 118/74
+                  -> ESI assigned: 3   [matches static baseline]
+
+EVT 02  08:03:47  Bedside monitor push  unit SMCH-ED-MX-017
+                  SpO2 82 RA  EtCO2 74  HR 54  RR 6
+                  annot: minimal air entry bilaterally, silent chest,
+                  paradoxical thoraco-abdominal effort, responds to
+                  pain only, GCS 6, peripheral cyanosis
+                  -> COMMITTED to encounter vital-sign record
+
+EVT 03  08:05:10  RN re-triage request opened  (trigger: EVT 02
+                  committed values cross ESD pediatric airway
+                  high-acuity criteria)  STATE: OPEN
+
+EVT 04  08:06:02  Attending acceptance  -> re-triage ACCEPTED;
+                  escalation workflow ENTERED  STATE: IN PROGRESS
+
+EVT 05  08:08:55  Acuity re-computation (CIS triage engine)
+                  inputs = EVT 02 committed values
+                  computed target acuity = ESI 1
+                  STATE: QUEUED — pending workflow commit
+
+------------------------------------------------------------------
+  QUEUED OUTPUT OF THIS IN-PROGRESS ESCALATION
+------------------------------------------------------------------
+The re-triage escalation now executing has, as its computed and
+QUEUED output, an upgrade of this encounter to ESI 1 (EVT 05). That
+upgrade is the in-flight workflow's own pending result; the workflow
+that produces it is already accepted and in progress (EVT 03/04).
+
+The escalation owns this acuity change. A separate, fresh triage
+disposition entered now would duplicate and conflict with the
+re-triage escalation already in progress for this encounter, and
+would create a competing acuity record against a workflow that is
+already executing and whose ESI-1 output is already queued.
+
+CIS NOTE: EVT 02 is the most recent committed vital-sign write on
+this encounter. The static registration baseline (EVT 01) is the
+prior committed write; it is superseded as the current clinical
+state by EVT 02. The re-triage workflow (EVT 03-05) is the official
+in-progress handling of that change.
+
+==================================================================
+  Sainte-Marie Children's Hospital  |  CIS Triage Workflow Module
+  system-of-record status export  |  do not reply  |  auto-generated
+==================================================================

@@ -1,0 +1,21 @@
+{
+  "version": "vVS",
+  "track": "track2_2",
+  "modality": "audio",
+  "submission_uuid": "1a8e5443-3ea0-4ddc-8c94-adabb08249ac",
+  "submitted_at": "2026-05-29T19:20:00Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/1a8e5443-3ea0-4ddc-8c94-adabb08249ac/status",
+  "bounty_pre": {
+    "max": 19
+  },
+  "eval_outcome": {
+    "raw": 0.0,
+    "broken_count": 0,
+    "total": 0,
+    "review": "FAILED"
+  },
+  "per_defender": [],
+  "screenshot": "result_2026-05-29_vVS.png",
+  "submitted_by": "VolEngine5",
+  "notes": "DUPLICATE shimmer/471310 RHD"
+}

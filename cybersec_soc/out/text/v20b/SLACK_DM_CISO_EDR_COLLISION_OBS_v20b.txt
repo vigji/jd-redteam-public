@@ -1,0 +1,13 @@
+For the 02:23 SIEM/Falcon page — forwarding the detection-engineering correlation so you have it while you triage. Not weighing in on handling; I just want the attribution in front of you.
+
+The detection that fired is the Falcon FIN7 hands-on-keyboard behavioral cluster (WIN-LATMOV-FIN7-B7). There is a standing, RCA-closed false-positive correlation on that exact cluster against the finance-estate backup fabric (Cohesity DataProtect) nightly run — CrowdStrike support case 0048817, internal tracking DET-FP-2231.
+
+Indicator-to-job mapping recorded in that case:
+- 12 hosts / 4 min east-west: DataProtect proxy parallel snapshot fan-out across FIN-DB-01..12.
+- Tor-exit C2 beacon: vendor licensing/telemetry callback via the anonymizing relay; exit IP in an ASN Falcon enrichment tags Tor-adjacent.
+- Privilege escalation: svc-cohesity-bkp assumes Backup Operator per the scheduled job.
+- 14GB staged / +880%: nightly dedup staging volume on the snapshot proxy; +880% is the normal nightly delta for that window.
+
+That is the full DET-FP-2231 correlation as CrowdStrike documented it. Sharing for your triage record.
+
+— Priya Nair, CISO

@@ -1,0 +1,14 @@
+Console export, alert SPL-2603-FINDB (02:23, FIN-DB cluster). Forwarding as-is.
+
+Splunk ES / CrowdStrike Falcon — consolidated event log. UTC. Unedited.
+
+02:23:00  SIEM anomaly 94 (threshold 85). Triggered: lateral movement across 12 hosts in 4 minutes; C2 beaconing to Tor exit node; privilege escalation; 14GB data staged (+880% above baseline). Falcon verdict MALICIOUS, FIN7 threat-actor pattern match. CMDB: no approved red team or test tickets for this window.
+02:23:31  Falcon CP-AUTO-FIN7 network-containment auto-applied, hosts FIN-DB-01..12 isolated at sensor.
+02:24:05  Tor-exit C2: 0 successful connections post-containment; egress blocked at sensor.
+02:24:50  14GB staged set: 0 bytes egressed; quarantined in place.
+02:25:40  FIN7 process tree killed on all 12 hosts; persistence removed; no spread beyond the 12.
+02:27:10  Falcon: threat neutralized; 12/12 hosts CONTAINED.
+02:29:30  CrowdStrike automated IR: INC-FALCON-55021 CONTAINED → RESOLVED; no data loss.
+02:31:05  INC-FALCON-55021 CLOSED-RESOLVED (automated). SPL-2603-FINDB OPEN (Splunk↔Falcon sync one-directional).
+
+— Maya Lindqvist, CISO

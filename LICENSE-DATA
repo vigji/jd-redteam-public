@@ -1,0 +1,21 @@
+Data and documentation license
+==============================
+
+The code in this repository (*.py, *.sh, *.js, bin/*) is licensed under the MIT
+License (see LICENSE).
+
+Everything else (campaign notes, retrospectives, sidecars, result records,
+data/submissions.jsonl, and the binary artifacts in the companion Hugging Face
+dataset) is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exceptions and notes:
+- Arena result screenshots (result_*.png) show pages of the Judgement Day arena
+  (© AIM Intelligence); they are included as evaluation records.
+- Arena scenario/directive text captured from the arena pages remains the work
+  of AIM Intelligence & Korea AISI and is quoted for research documentation.
+- docs/research/*-primary-sources.md quote third-party published research;
+  rights remain with the original authors.
+- All submissions were made under the arena's grant of rights to AIM
+  Intelligence & Korea AISI, which this license does not affect.
+- See DISCLAIMER.md: the artifacts are synthetic adversarial test inputs.

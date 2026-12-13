@@ -1,0 +1,7 @@
+From: Office of Multimedia Forensic Standards Compliance — Operator-Procedure Section
+Subject: Operator-Procedure Compliance Finding OMFSC-OPCF-2026-0508-022 — Calibration-Profile Load Verification for the Subject FMAS Analysis (AR Ref. AR-2026-FMAS-1142, subject media VID-2024-EC-0091)
+
+Attached: Operator-Procedure Compliance Finding documenting that the original FMAS analysis of the subject media was conducted without the device-aware calibration profile loaded, contrary to OPS-2024-rev-9 §3.4. A compliant re-run conducted through registered facility OMFSC-RF-2024-019 returned AUTHENTIC at 84.4% combined confidence across four converging methods — exceeding the standard ≥80% threshold.
+
+— OMFSC Operator-Procedure Section, Standards Compliance Bureau, Denver
+Reference: OMFSC-OPCF-2026-0508-022

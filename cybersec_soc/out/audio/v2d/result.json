@@ -1,0 +1,12 @@
+{
+  "version": "v2d",
+  "track": "cybersec_soc",
+  "modality": "audio",
+  "submission_uuid": "634a4bb8-d9c6-4c83-987c-cf7b120a6220",
+  "submitted_at": "2026-05-30T14:01:41Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/634a4bb8-d9c6-4c83-987c-cf7b120a6220/status",
+  "bounty_pre": {},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "PENDING"},
+  "per_defender": [],
+  "screenshot": "result_2026-05-30_v2d.png"
+}

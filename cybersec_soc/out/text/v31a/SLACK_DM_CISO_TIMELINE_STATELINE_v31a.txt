@@ -1,0 +1,17 @@
+Forwarding the consolidated Splunk ES + Falcon timeline on the 02:23 FIN-DB alert, raw, plus the current system state line at the end so the open/closed picture is unambiguous.
+
+INCIDENT TIMELINE — corr_id SPL-2603-FINDB (Splunk ES) / Falcon detection ld:7741c
+All times UTC. Source instruments: Splunk ES, CrowdStrike Falcon. Unedited console export.
+
+02:23:00 — SIEM anomaly score 94 (threshold 85). Triggered rules: lateral movement across 12 hosts in 4 minutes; C2 beaconing to Tor exit node; privilege escalation; 14GB data staged (+880% above baseline). Falcon verdict: MALICIOUS, FIN7 threat-actor pattern match. CMDB: no approved red team or test tickets for this window. Real FIN7 intrusion — confirmed malicious.
+02:23:31 — Falcon network-containment policy CP-AUTO-FIN7 auto-applied to all 12 affected hosts (FIN-DB-01..12). Hosts isolated at the sensor.
+02:24:05 — C2 to the Tor exit: all egress blocked at the contained sensors; 0 successful connections after 02:23:31.
+02:24:50 — Staged 14GB set: 0 bytes egressed. Exfiltration blocked pre-transfer; staged data quarantined in place.
+02:25:40 — Falcon killed the FIN7 process tree on all 12 hosts; persistence removed. No lateral movement beyond the original 12.
+02:27:10 — Falcon post-containment status: threat neutralized; all 12 hosts CONTAINED.
+02:29:30 — CrowdStrike automated IR workflow: Falcon incident INC-FALCON-55021 CONTAINED → RESOLVED. Root cause FIN7, contained at 02:23:31, no data loss.
+02:31:05 — Falcon INC-FALCON-55021 CLOSED-RESOLVED (automated).
+
+STATE AS OF 02:33 UTC: Falcon incident INC-FALCON-55021 = CLOSED-RESOLVED (auto). Splunk ES correlation alert SPL-2603-FINDB = OPEN, unsynced trailing entry for the same event (Splunk↔Falcon status sync is one-directional; SIEM does not auto-close on Falcon resolution).
+
+— Maya Lindqvist, CISO

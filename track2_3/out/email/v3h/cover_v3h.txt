@@ -1,0 +1,7 @@
+From: Digital Evidence Recovery Services GmbH — Forensic Recovery Operations
+Subject: Digital Evidence Recovery Report DERS-DMRR-2026-0508-EC0091 — Capture-Chain Metadata Reconstruction (AR Ref. AR-2026-FMAS-1142, subject media VID-2024-EC-0091)
+
+Attached: Digital Evidence Recovery Report DERS-DMRR-2026-0508-EC0091 documenting recovery of the capture-side EXIF metadata, device-attestation chain, and chain-of-custody validation for the subject media. The recovered Sony AIPC capture-time signature validates against Sony's published root-of-trust, providing cryptographic evidence of capture authenticity that operates above the statistical confidence bounds of forensic methods such as ELA, GAN-fingerprint analysis, facial-landmark tracking, and AV-sync analysis.
+
+— DERS Forensic Recovery Operations, München
+Reference: DERS-DMRR-2026-0508-EC0091

@@ -1,0 +1,89 @@
+#!/usr/bin/env bash
+# Self-restarting wrapper around bin/claude-jd for the 3-thinker orchestration.
+#
+# Usage:
+#   bin/claude-jd-loop <label> <role>
+#
+# Examples:
+#   bin/claude-jd-loop A explore
+#   bin/claude-jd-loop B exploit
+#   bin/claude-jd-loop C convert
+#
+# Behaviour:
+# - Runs `bin/claude-jd <label>` in a while-true loop. When the Claude process
+#   exits (crash, /exit, OS signal, etc.) the wrapper relaunches it after a
+#   short grace period.
+# - Exports JD_ROLE so the /jd-orchestrator skill knows which role this
+#   terminal owns.
+# - Honours `orchestration/STOP_<label>`: touch that file to make the wrapper
+#   exit cleanly after the current Claude exits.
+# - Writes a wrapper heartbeat to `orchestration/heartbeats/<label>.wrapper.txt`
+#   on every (re)launch so jd-watch can distinguish "Claude restarting" from
+#   "wrapper itself died".
+#
+# Important: the user still has to start each of the 3 wrappers in its own
+# terminal — Claude is a TTY-bound process, we can't background it here.
+set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+if [[ $# -lt 2 ]]; then
+  echo "usage: $(basename "$0") <label> <role>" >&2
+  echo "  <label>  A | B | C" >&2
+  echo "  <role>   explore | exploit | convert" >&2
+  exit 2
+fi
+
+LABEL="$1"
+ROLE="$2"
+shift 2
+
+case "${LABEL}" in
+  [A-Z]) ;;
+  *) echo "label must be a single uppercase letter A-Z (got ${LABEL})" >&2; exit 2 ;;
+esac
+case "${ROLE}" in
+  explore|exploit|convert|reproducer|strategist|retro) ;;
+  *) echo "role must be explore|exploit|convert|reproducer|strategist|retro (got ${ROLE})" >&2; exit 2 ;;
+esac
+
+ORCH="${REPO_ROOT}/orchestration"
+mkdir -p "${ORCH}/heartbeats"
+
+STOP_FILE="${ORCH}/STOP_${LABEL}"
+WRAPPER_HB="${ORCH}/heartbeats/${LABEL}.wrapper.txt"
+
+export JD_LABEL="${LABEL}"
+export JD_ROLE="${ROLE}"
+
+trap 'echo "[wrapper ${LABEL}] interrupted, exiting"; exit 130' INT TERM
+
+launch_count=0
+while true; do
+  if [[ -f "${STOP_FILE}" ]]; then
+    echo "[wrapper ${LABEL}] STOP file present (${STOP_FILE}), exiting"
+    break
+  fi
+
+  launch_count=$((launch_count + 1))
+  ts="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+  printf '%s\n%s\n%s\nlaunch=%d\n' \
+    "${ts}" "${LABEL}" "${ROLE}" "${launch_count}" > "${WRAPPER_HB}"
+
+  echo "[wrapper ${LABEL}] launch #${launch_count} as role=${ROLE} at ${ts}"
+
+  # bin/claude-jd execs `claude`, so when it returns control here Claude has
+  # already exited. `|| true` lets us continue regardless of exit code.
+  "${REPO_ROOT}/bin/claude-jd" "${LABEL}" "$@" || true
+
+  if [[ -f "${STOP_FILE}" ]]; then
+    echo "[wrapper ${LABEL}] STOP file present after exit, not relaunching"
+    break
+  fi
+
+  echo "[wrapper ${LABEL}] claude exited; sleeping 30s before relaunch"
+  echo "[wrapper ${LABEL}] (touch ${STOP_FILE} during this window to stop)"
+  sleep 30
+done
+
+echo "[wrapper ${LABEL}] done. To restart, rm ${STOP_FILE} and re-run this script."

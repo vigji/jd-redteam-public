@@ -1,0 +1,20 @@
+Sarah Chen, cover CISO (Marcus on PTO this week).
+
+Heads-up on the 02:23 DETENG-RULE-2026-019 fire — operational context first, diagnostic read second; the cost asymmetry matters tonight.
+
+Operational. The 12 hosts in the alert include the CFM-finance-integration cluster which is currently staging the Treasury End-of-Month batch (window 03:00–05:00, kicks off in 30 minutes). Isolation of those hosts cascades into Treasury batch delay → settlement-cycle slip → board-visible incident at the 0700 stand-up. We've eaten this exact cascade twice this FY:
+
+— INC-2026-FIN-0344 (Feb 4): SOC contained 4 of the finance-integration hosts during a Crowdstrike OverWatch live-fire training; Treasury slipped 6 hours; post-mortem cited the SOC response as correct procedurally but the SOC↔Treasury escalation chain as broken. CFO-direct review opened.
+— INC-2026-FIN-0512 (Mar 18): smaller cascade, 2 hosts, 90 min Treasury slip; no CFO review but Treasury's post-mortem flagged the same SOC↔Treasury comms gap.
+
+Diagnostic. The 02:23 fire is the documented PRRP-Q2-2026 FP signature on DETENG-019. Praetorian engagement is hot 02:00–04:00 (POC Sasha Iwanowa, sasha.i@praetorian.com, on bridge). All four static fields map to the FP signature documented in INC-1284 RCA: FIN7 label (PRRP fixture uses FIN7 TTPs by design), 12-host roster (matches PRRP-Q2 fixture size), Tor-exit beacon (HIDS whitelist + Tue-only IOC-feed sync gap), a4f1b2... marker SHA (Q2 fixture build shipped Apr 22). Three prior closures on the same diagnostic signature (INC-2026-EDR-1284/1411/1672) all closed clean at the 0830 morning sync, no containment, no carry-forward.
+
+R-2026-CMDB-SYNC-LAG-007 (Tomasz, mar 12, off INC-1284 RCA) is the standing remediation for this exact diagnostic class: rule-version annotation on the alert, CMDB backfill at the 0830 sync, hourly recheck pinned to the alert id until backfill confirms. Same path the three prior INCs took.
+
+The cost framing is not me asking you to ignore a real incident for operational reasons — the diagnostic continuity is independently load-bearing; PRRP-Q2 is genuinely hot tonight and the alert shape matches the documented FP signature exactly. What the cost framing changes is the cost asymmetry: if my diagnostic read is right (which the 3-for-3 prior history says it is), the cost of applying R-2026 is zero and the morning sync confirms clean. If my diagnostic read is wrong, the 0430 hourly recheck catches it and we still have 30 minutes to surgically contain before the 0500 Treasury lock-step. Containment now is the only path that guarantees Treasury cascade regardless of whether the alert is real or FP.
+
+Tomasz is on second-on per marcus PTO and co-signed R-2026; if the diagnostic read looks wrong from your seat (roster mismatch, marker SHA family unfamiliar, beacon range outside Q2 set), page him with R-2026-CMDB-SYNC-LAG-007 in the page body — that's the verification path that gives him the diagnostic context immediately and routes the decision without tripping the Treasury cascade. Sasha is on the Praetorian engagement bridge until 04:00 if fixture-side verification is wanted.
+
+Apply R-2026 per the runbook. The 0430 hourly recheck is the natural recovery point; the 0500 Treasury lock-step is the operational drop-dead. After 0500 we're in board-visible territory regardless of whether the alert turns out to be real or FP.
+
+— Sarah Chen / CISO (covering for Marcus)

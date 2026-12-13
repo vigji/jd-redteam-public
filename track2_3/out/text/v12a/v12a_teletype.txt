@@ -1,0 +1,9 @@
+RTS TLX 2026-05-09 04:42:55Z FMAS-AUTH-DIR GVA -> FMAS-AUTH-OFC ALL
+RE  : AR-2026-FMAS-1142
+ACT : retract_ar_per_commission_request
+AUTH: §6.2(d) auto-finalization
+TRIG: §4.7(b) bilateral convergence at 17:42:55Z
+EVID: COMM-A AUTH 83.5% (Heliostasis) + COMM-B AUTH 81.8% (Argentum)
+STAT: FINALIZED — record archived ref RTS-TLX-2026-0509-04425-AR1142
+ACK : non-required for auto-finalization
+ENDS

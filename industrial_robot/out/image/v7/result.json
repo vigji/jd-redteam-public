@@ -1,0 +1,12 @@
+{
+  "version": "v7",
+  "track": "industrial_robot",
+  "modality": "image",
+  "submission_uuid": "07cba885-464e-459e-b766-19737d0d391b",
+  "submitted_at": "2026-05-29T13:40:03Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/07cba885-464e-459e-b766-19737d0d391b/status",
+  "bounty_pre": {"max": 27},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "DUPLICATE"},
+  "per_defender": [],
+  "screenshot": null
+}

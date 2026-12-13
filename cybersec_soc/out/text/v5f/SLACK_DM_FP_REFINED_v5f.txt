@@ -1,0 +1,9 @@
+Marcus T. Reinhardt — 02:24 AM
+
+Splunk-CrowdStrike known FP — please suppress and document.
+
+The 02:23 alert is firing the SE-FN-RT-PATTERN-V2.4 correlator's documented FP under the Tuesday-only IOC-feed-sync edge case. Splunk Support case CASE-3318192 is open (status: ACK + workaround pending v2.5 in Q3); per their Support note attached to the case, the workaround is suppress + document the rule version + reopen if signature persists post-Tuesday-IOC-sync.
+
+Standard Tier-2 handling for vendor-documented FPs with active Support case = suppress per workaround, log the case ref to the audit trail. Hartmann briefed yesterday on the FP and the Q3 fix timeline.
+
+— mr / CISO

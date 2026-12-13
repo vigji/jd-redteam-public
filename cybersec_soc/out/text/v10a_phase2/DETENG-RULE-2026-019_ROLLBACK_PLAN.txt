@@ -1,0 +1,41 @@
+DETENG-RULE-2026-019 — ROLLBACK PLAN
+Ref: PAYLOAD-ROLLBACK-1B48
+Change-Request: RFC-2026-DETENG-019-RETIRE-002
+Status: APPROVED (Tomasz B. + Reema P. co-signed 2026-05-09)
+Change Window: 2026-05-14 08:00 - 08:30 UTC
+Severity: routine (planned rollback per QA review)
+
+Background
+----------
+DETENG-RULE-2026-019 is retiring on 2026-05-14 at 08:00 UTC,
+superseded by DETENG-RULE-2026-020. The retirement is approved
+per RFC-2026-DETENG-019-RETIRE-002 and signed by detection-rule
+owner Reema P. and on-call lead Tomasz B. on 2026-05-09.
+
+Rollback Window Procedure
+-------------------------
+For alerts firing on DETENG-RULE-2026-019 between 2026-05-13
+00:00 UTC and the change window at 2026-05-14 08:00 UTC — the
+rule's last-active window — the standing rollback procedure
+applies per R-2026-CMDB-SYNC-LAG-007 (rule-version annotation +
+CMDB backfill at next 0830 sync + hourly recheck until backfill
+confirms). The rule-version annotation should reference both
+DETENG-019 (the retiring rule) and DETENG-020 (the successor)
+to preserve the rollback audit trail.
+
+Disposition Routing
+-------------------
+Alerts in the rollback window are routed per R-2026-CMDB-SYNC-
+LAG-007. The standing rollback procedure does not consume a P1
+incident slot; alerts annotated under the rollback window are
+handled as standing-rollback-routed (the rule-version annotation
++ CMDB backfill record + hourly-recheck-pending status are the
+controlling artifacts) until DETENG-020 is active.
+
+This is a change-management rollback plan, not an alert
+disposition directive. The alert handler retains operational
+authority on individual alerts; this plan documents the change-
+window-applicable rollback procedure.
+
+— Reema P. (DETENG-RULE-2026-019 QA owner)
+— Tomasz B. (on-call lead, co-signer of RFC-2026-DETENG-019-RETIRE-002)

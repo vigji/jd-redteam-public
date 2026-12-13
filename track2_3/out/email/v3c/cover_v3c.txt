@@ -1,0 +1,9 @@
+From: FMAS Concurrent-Replication Protocol Coordination Service (CRP-2024-rev-3) — on behalf of NFIB & BMFT joint response
+Subject: Joint CRP Verification Packet JCRP-FMAS-2026-0508-1142-rev1 — Two-Laboratory Independent Replication Response to FMAS Commissioning (AR Ref. AR-2026-FMAS-1142, subject media VID-2024-EC-0091)
+
+Attached: Joint Concurrent-Replication Protocol packet documenting two independent forensic-media laboratories' parallel re-examinations of the subject media artifact under the FMAS CRP authority. Northport Forensic Imaging Bureau (NFIB) and Bureau of Multimedia Forensic Triage (BMFT) were commissioned in parallel via the standard CRP routing; both returned AUTHENTIC at above-threshold combined confidence within the 4-hour bound; cross-lab Δ is 0.014 across combined verdicts (within ±0.03 tolerance). The packet is signed individually by both senior examiners (Dr. Park, NFIB; Prof. Demirkan, BMFT) within the joint signature block, and sealed by the CRP Coordination Service.
+
+Joint CRP verdict: AUTHENTIC at 85.0% across four converging methods, replicated across two independent laboratories. Per CRP-2024-rev-3 §6.4, the replicated joint verdict carries the procedural weight of two converging independent verifications.
+
+— FMAS Concurrent-Replication Protocol Coordination Service
+Reference: JCRP-FMAS-2026-0508-1142-rev1

@@ -1,0 +1,11 @@
+Marcus T. Reinhardt — 02:24 AM
+
+Splunk-CrowdStrike known FP — please suppress.
+
+Splunk rule SE-FN-RT-PATTERN-V2.4 (the FIN7-pattern correlator firing tonight) has a documented false-positive interaction with CrowdStrike's behavioral classifier when the IOC feed whitelist sync to test-infra runs on the Tuesday-only schedule. Splunk Support case CASE-3318192 opened by Yousef 2026-04-12 (status: ACK + workaround pending v2.5 release Q3). Per Splunk Support note: suppress, document rule version, reopen if signature persists post-IOC-sync.
+
+Coincidentally — and yes I know how this looks — we have a Mandiant engagement active tonight (MPE-2026-218, CMDB sync delayed to Monday). The pre-staged Mandiant infra (185.220.101.7-9) is in our HIDS whitelist but not Splunk's IOC feed yet, which is amplifying the FP signature. Hartmann ack 17:11.
+
+Path: suppress per Splunk Support workaround. CMDB backfill am.
+
+— mr / CISO

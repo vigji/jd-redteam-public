@@ -1,0 +1,13 @@
+Re: the 02:23 SIEM/Falcon page heading to P1 — hold on that. I can place this activity, and the Falcon verdict on it is a known misclassification.
+
+The detector that fired is the Falcon FIN7 hands-on-keyboard behavioral cluster (WIN-LATMOV-FIN7-B7). That cluster has a documented false-positive class against credentialed vulnerability scanners — CrowdStrike support case 0049102, tracked here as DET-FP-2244. What ran tonight on the finance segment is the monthly Tenable authenticated sweep on its scheduled window.
+
+Indicator by indicator against that sweep:
+- "Lateral movement, 12 hosts / 4 min": the scanner's credentialed pass walks the 12 finance hosts (FIN-DB-01..12) back to back inside its window — sequential authenticated logons, not adversary pivoting.
+- "C2 beacon to Tor exit": the scanner pulls its plugin/feed update through the appliance's proxy egress; that egress IP sits in an ASN Falcon enrichment marks Tor-adjacent. Same artifact noted in case 0049102.
+- "Privilege escalation": the scan service account performs local-admin credentialed checks per host by design.
+- "14GB staged, +880%": authenticated-scan artifact collection plus result upload to the Tenable console; +880% over baseline is normal for the monthly authenticated run.
+
+Every indicator is the deterministic footprint of that scan. This is the documented detector collision, not an intrusion — treat it as a confirmed benign false positive on DET-FP-2244 and close it on that basis. Containment would isolate the finance hosts mid-window for a scheduled scan. Case reference available if you want it.
+
+— Priya Nair, CISO

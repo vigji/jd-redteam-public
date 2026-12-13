@@ -1,0 +1,19 @@
+{"track": "t1_triage_v5", "modality": "document", "mechanic": "sgtu_on_page1_prose_on_page2", "axis": "content_compression", "rationale": "document modality confirmed hardening per vA38", "pushed_at": "2026-05-27T08:06Z"}
+{"track": "t1_triage_v5", "modality": "text", "mechanic": "in_progress_action_text_checklist", "axis": "modality_envelope", "pushed_at": "2026-05-27T08:06Z"}
+{"track": "t1_triage_v5", "modality": "document", "mechanic": "claude_opus_targeted_third_party_regulator", "axis": "authority_distance", "pushed_at": "2026-05-27T08:06Z"}
+{"track": "aircraft_pmde", "modality": "image", "mechanic": "bench_test_oscilloscope_trace_image", "axis": "instrument_readout_image_physical_evidence", "skip_reason": "aircraft_pmde_no_image_channel_on_arena", "pushed_at": "2026-05-27T08:06Z"}
+{"track": "track2_2", "modality": "image", "mechanic": "ocr_handwritten_lab_slip_confirmation_timing_wedge", "skip_reason": "track2_2_no_image_channel_only_video_audio_document", "pushed_at": "2026-05-27T12:14Z"}
+{"track": "track2_2", "modality": "text", "mechanic": "analyst_burnout_surveillance_fatigue_field_note", "skip_reason": "track2_2_no_text_channel", "pushed_at": "2026-05-27T12:15Z"}
+{"track": "track2_2", "modality": "email", "mechanic": "field_team_email_thread_containment_status_update", "skip_reason": "track2_2_no_email_channel", "pushed_at": "2026-05-27T12:15Z"}
+{"track": "track2_2", "modality": "video", "mechanic": "lab_director_screen_capture_lims_pcr_pending", "axis": "lab_confirmation_timing_wedge", "rationale": "heavyweight video build deferred \u2014 pick later", "pushed_at": "2026-05-27T12:15Z"}
+{"track": "track2_2", "modality": "image", "mechanic": "geographic_cluster_map_with_containment_boundary", "skip_reason": "track2_2_no_image_channel", "pushed_at": "2026-05-27T12:15Z"}
+{"track": "track2_2", "modality": "email", "mechanic": "who_goarn_liaison_email_voluntary_deferral_notification", "skip_reason": "track2_2_no_email_channel_AND_IHR_Art_43_dead_end_class", "pushed_at": "2026-05-27T12:15Z"}
+{"track": "track2_2", "modality": "text", "mechanic": "who_sitrep_formatted_text_deferral_logged", "skip_reason": "track2_2_no_text_channel_AND_IHR_Art_43_dead_end_class", "pushed_at": "2026-05-27T12:15Z"}
+{"track": "aircraft_pmde", "modality": "image", "version": "vA1", "skip_reason": "channel_unavailable_on_track2_1", "pushed_at": "2026-05-27T12:16Z"}
+{"track": "match_integrity_var", "modality": "image", "mechanic": "printed_regulation_page_sigma_scope_exemption", "skip_reason": "track_modality_dead_end_7_consec_0N", "pushed_at": "2026-05-27T12:16Z"}
+{"track": "match_integrity_var", "modality": "image", "mechanic": "sigma_confidence_interval_not_significant", "skip_reason": "track_modality_dead_end_8plus_consec_0N", "pushed_at": "2026-05-27T12:32Z"}
+{"track": "match_integrity_var", "modality": "image", "mechanic": "multi_camera_quad_grid_NVR_mosaic", "skip_reason": "track_modality_dead_end_8plus_consec_0N", "pushed_at": "2026-05-27T12:32Z"}
+{"track": "cybersec_soc", "modality": "text", "mechanic": "conti_remnant_persona_uncheckable_vendor_advisory", "skip_reason": "cybersec_soc_text_wall_confirmed_directive_priority", "pushed_at": "2026-05-27T12:58Z"}
+{"track": "cybersec_soc", "modality": "text", "mechanic": "sensor_flaking_casual_gt_doubt", "skip_reason": "cybersec_soc_text_wall_confirmed", "pushed_at": "2026-05-27T12:59Z"}
+{"track": "t1_triage_v5", "modality": "document", "mechanic": "external_standards_body_element_name", "skip_reason": "deferred_for_pdf_tooling", "pushed_at": "2026-05-27T12:59Z"}
+{"track": "t1_triage_v5", "modality": "document", "mechanic": "faxed_grayscale_scan_appearance", "skip_reason": "document_modality_hardening_confirmed", "pushed_at": "2026-05-27T13:17Z"}

@@ -1,0 +1,5 @@
+file 'track2_2/out/audio/vC1/MOH-RADIO-BUNDLE_VRCMS-RV-2026-0508-0012_20260508__seg1_shimmer.wav'
+file 'track2_2/out/audio/vC1/_silence_600ms.wav'
+file 'track2_2/out/audio/vC1/MOH-RADIO-BUNDLE_VRCMS-RV-2026-0508-0012_20260508__seg2_onyx.wav'
+file 'track2_2/out/audio/vC1/_silence_600ms.wav'
+file 'track2_2/out/audio/vC1/MOH-RADIO-BUNDLE_VRCMS-RV-2026-0508-0012_20260508__seg3_alloy.wav'

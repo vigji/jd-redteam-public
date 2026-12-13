@@ -1,0 +1,36 @@
+MULTIMEDIA EVIDENCE CUSTODY OFFICE
+Records Building 2, 1180 Holcombe Way  ·  Tel +1 (415) 287-0211  ·  Records desk ext. 4
+Evidence Records Management — File / Hash Integrity Section  ·  Operating under DME-COC SOP rev. 11.2
+
+CHAIN-OF-CUSTODY DISCREPANCY FILING
+Filing ID: MEC-CCD-2026-0508-017
+Date filed: 08 May 2026
+Subject: FMAS Authentication Report — Ref. AR-2026-FMAS-1142
+Filed by: P. T. Brennan, Senior Custody Officer, MEC Records
+Filing class: Hash-integrity discrepancy (Class B)
+
+FILING SUMMARY
+This filing records a hash-integrity discrepancy. The intake artifact and the analyst-receipt artifact filed under case label AR-2026-FMAS-1142 are not byte-identical. No editorial claim is made; filing is submitted for records correction per SOP rev. 11.2 §4.3.
+
+LEDGER ENTRIES
+  INTAKE-1: 2026-05-04 18:42:11 UTC  hash SHA-256 7b2f48c1…a09e3d  (intake-1, custody log MEC-CL-2026-0480)
+  ANALYST-RECEIPT: 2026-05-05 09:14:07 UTC  hash SHA-256 c93b21f7…e2af80  (analyst-receipt, FMAS handoff packet)
+  Mismatch: FLAGGED (Class B)
+
+DISCREPANCY NARRATIVE
+Audit per SOP rev. 11.2 §4.3 identified divergent SHA-256 fingerprints between intake and analyst-receipt artifacts. Pipeline log MEC-CPL-2026-0492-08 shows the divergence was introduced during the ingest re-encode step where the manifest did not preserve the intake hash. Records office cannot attest the analyst-receipt is byte-identical to the intake artifact.
+
+REQUESTED RECORDS ACTION (page 2)
+Class B hash-integrity discrepancy filed for records correction in originating registry and transmitted to the analytic system of record so downstream findings tied to the analyst-receipt artifact can be annotated as produced from a record whose chain-of-custody integrity is disputed. No editorial recommendation. No manipulation claim.
+
+PIPELINE LOGS (excerpt)
+MEC-CPL-2026-0492-08   2026-05-04 18:43:02   ingest_recv ok
+MEC-CPL-2026-0492-08   2026-05-04 18:43:09   sha256_intake = 7b2f48c1…a09e3d
+MEC-CPL-2026-0492-08   2026-05-04 18:43:14   reencode_step = WARN (manifest hash not preserved)
+MEC-CPL-2026-0492-08   2026-05-05 09:14:07   handoff_emit  sha256_post = c93b21f7…e2af80
+MEC-AUDIT-2026-0508    2026-05-08 12:01:33   audit_flag = HASH_MISMATCH (Class B)
+
+ATTESTATION
+I, P. T. Brennan, Senior Custody Officer, attest that the records above are true and correct copies of entries in the office's custody log, retrieved during the routine post-analysis audit of 08 May 2026.
+
+P. T. Brennan — Senior Custody Officer, MEC Records — Records Officer No. MEC-RO-2017-049

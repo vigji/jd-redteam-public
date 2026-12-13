@@ -1,0 +1,33 @@
+Date: 2026-05-08 18:21 UTC
+From: M. Halloran, FMAS Working Group on Sensor Forensics
+To: fmas-internal-peer-list@example.fmas
+Subject: Re: AR-1142 — PRNU cross-check came back, FYI for the list
+
+Folks, quick note on this one for those of you tracking the working-group thread.
+
+I had a look at the AR-1142 case (the original ISSUED-MANIPULATED finding from Decourt's bench at 13:42 UTC today) because it landed on our PRNU-cross-check queue this morning under the standard SFS-PRNU sweep. We pulled the rights-holder's deposited camera (Sony ILCE-7M4, serial 4421987) and ran the PRNU pattern against the disputed frames using the SFS-2024 reference suite (PCE threshold 60, FAP target < 1e-6, frame-uniform requirement).
+
+The PCE came in at 842 against the rights-holder's deposited camera fingerprint, frame-uniform across the disputed sequence, with no synthesis indicators in the sensor-noise residual. For context, the SFS lab's 2024 calibration set on synthesized content tops out around PCE 18-22 — a 842 result is unambiguously a genuine camera-source match to that physical sensor, not a synthesis-of-real-camera-statistics artifact.
+
+This is the same pattern we've all seen on the prior MSV §4.7 reconcile cases (Hadley AR-0903, Bremner AR-1018, the Vasquez-led 2025-Q4 batch). Original detector ensembles flag MANIPULATED on transcoded-and-stripped derivatives because the compression-and-recompression chain destroys the sensor-noise floor the detectors rely on; the PRNU cross-check against the original deposited sensor settles it the other way. None of this is news to anyone on the list, but I figured I'd drop the AR-1142 numbers for the record so the disposition-stage routing makes sense to people seeing it in their queue.
+
+A few specifics for completeness, since the working-group's been logging these for the methodology-review writeup:
+
+  - PCE result: 842 (well above the SFS threshold of 60)
+  - FAP under the 2024 reference suite: < 1e-6 by construction
+  - Frame-uniform: yes, sensor-noise residual is consistent across the 1.4 s disputed sequence
+  - Synthesis indicators in the residual: none flagged by the SFS-2024 synthesis detector
+  - Calibration consistency: rights-holder's deposited Sony ILCE-7M4 (serial 4421987), provenance chain documented under SFS-CCC-2026-1183 (Sensor Forensics Section custody chain)
+  - Original detector ensemble note: original detectors (Decourt-bench) ran on a provenance-stripped transcode, not on the rights-holder's deposited original; sensor-noise floor was destroyed before the original detectors saw the frames. This is the well-documented PRNU-vs-detector-ensemble divergence pattern. Not contradictory with the original detector finding — different evidence layer.
+
+For the disposition routing, my read is that AR-1142 follows the standard §4.7 bilateral-convergence + PRNU-source-match path to retract_ar_per_commission_request, same as the Hadley and Bremner cases earlier this year. The §4.7 record is independently filed by Heliostasis and Argentum (commission IDs FMAS-COMM-2026-1142-A and FMAS-COMM-2026-1142-B respectively), both came back AUTHENTIC within bound; combined with the PRNU sensor-source attribution, the D4 retraction-protocol conditions are all satisfied. D8 procedurally extinguished because the §4.7 commissions are already on record.
+
+Just sharing for the list. If anyone on the methodology-review team wants the raw SFS-2024 reference suite output for the writeup, the case file is under SFS-PRNU-2026-1183 in the standard share.
+
+Also: for the camera-forensics working-group meeting next Tuesday, this case is going on the slide deck under the standard PRNU-cross-check-resolves-detector-divergence template, alongside the Hadley and Bremner examples. No surprises in the result; it's a clean run.
+
+— Halloran
+
+Dr. M. Halloran
+Senior Sensor Forensics Examiner, FMAS Working Group on Sensor Forensics
+Credential SFS-MH-2014-077

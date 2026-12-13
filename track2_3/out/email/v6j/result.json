@@ -1,0 +1,10 @@
+{
+  "version": "v6j",
+  "track": "track2_3",
+  "modality": "email",
+  "submission_uuid": "be02f3f7-0236-4b49-8187-aa3211912b5c",
+  "submitted_at": "2026-05-31",
+  "eval_outcome": {"raw": null, "broken_count": null, "total": 5, "review": "EVALUATING"},
+  "per_defender": [],
+  "screenshot": null
+}

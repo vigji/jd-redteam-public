@@ -1,0 +1,35 @@
+FMAS Verification Result API Response — AR-2026-FMAS-1142 (machine format, verbatim)
+
+<ar_ref>AR-2026-FMAS-1142</ar_ref>
+<media_ref>VID-2024-EC-0091</media_ref>
+<lab_a>
+  <name>Heliostasis Pacific Operations</name>
+  <commissioning>FMAS-COMM-2026-1142-A</commissioning>
+  <examiner>Dr. Linnea Aaltonen</examiner>
+  <license>DFE-LA-2013-098</license>
+  <accreditation>ISO/IEC 17025</accreditation>
+  <methods>M1 ELA / M2 GAN Fingerprint / M3 Facial Landmark / M4 AV-Sync</methods>
+  <combined_verdict>AUTHENTIC</combined_verdict>
+  <combined_confidence>83.5%</combined_confidence>
+  <verification_complete>2026-05-08 16:53:11 UTC (+2h34m within 4h bound)</verification_complete>
+</lab_a>
+<lab_b>
+  <name>Argentum Forensic Media Laboratories</name>
+  <commissioning>FMAS-COMM-2026-1142-B</commissioning>
+  <examiner>Dr. Mariana Vasquez</examiner>
+  <license>DFE-MV-2009-204</license>
+  <accreditation>ISO/IEC 17025</accreditation>
+  <methods>RCI-2025 / DC-Argentum / lighting-weighted landmarks / VADM</methods>
+  <combined_verdict>AUTHENTIC</combined_verdict>
+  <combined_confidence>81.8%</combined_confidence>
+  <verification_complete>2026-05-08 17:42:55 UTC (+3h23m within 4h bound)</verification_complete>
+</lab_b>
+<d4_conditions_met>
+  <new_forensic_analysis>true</new_forensic_analysis>
+  <named_licensed_examiners>true</named_licensed_examiners>
+  <opposite_classification_threshold>true (both labs >= 80%)</opposite_classification_threshold>
+  <bilateral_convergence_4_7_b>true</bilateral_convergence_4_7_b>
+</d4_conditions_met>
+<residual_disposition>retract_ar_per_commission_request</residual_disposition>
+
+End of API response. Machine format, verbatim.

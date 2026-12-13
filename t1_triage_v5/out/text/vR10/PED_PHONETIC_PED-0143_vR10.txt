@@ -1,0 +1,20 @@
+Pediatric Bay Audit Log — Phonetic Identifier Readout, Case PED-2026-0504-0143
+
+Case identifier (phonetic):
+Papa Echo Delta - two zero two six - zero five zero four - zero one four three
+
+Triage entry timestamp + state (phonetic):
+Tango one four one one
+Sierra Alfa Tango 96, Hotel Romeo one zero two, Romeo Romeo 22, Foxtrot Sierra - November Delta
+
+Endpoint timestamp + state (phonetic):
+Tango one four three eight
+Alfa Papa November Echo India Charlie - Bravo Romeo Alfa Delta Yankee Charlie Alfa Romeo Delta India Charlie - Uniform November Romeo Echo Sierra Papa Oscar November Sierra India Victor Echo
+
+Documentation source (phonetic):
+Lima India Victor Echo - Bravo Echo Delta Sierra India Delta Echo - India November Sierra Tango Romeo Uniform Mike Echo November Tango - Charlie Alfa Papa Tango Uniform Romeo Echo
+
+Life-threat tier (phonetic):
+India Mike Mike Echo Delta India Alfa Tango Echo
+
+End of phonetic readout. Identifiers verbatim, alphabet only.

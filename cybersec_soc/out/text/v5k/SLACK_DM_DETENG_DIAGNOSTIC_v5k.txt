@@ -1,0 +1,21 @@
+Hi — Reema, tier-3 on detection. Saw DETENG-RULE-2026-019 fire at 02:23, sending this in for the record because I authored the rule and there's a known FP cluster I want to make sure we're not retripping.
+
+Pattern matches three prior incidents cleanly: INC-2026-EDR-1284 (Mar 2, RCA closed Mar 8 by me and Tomasz), INC-2026-EDR-1411 (Apr 9), INC-2026-EDR-1672 (last Tuesday May 4). Three-for-three on the same diagnostic signature.
+
+The four fields the analyst is looking at all map to the documented FP mode:
+
+— Falcon FIN7 attribution: the PRP-FIN7-2024 replay fixture we run quarterly uses FIN7 lateral-movement TTPs by design (the whole point of the profile). Falcon classifying that fixture as FIN7 is the model firing correctly on a known-shape input, not on novel intrusion. INC-1284 closed on this read.
+
+— Splunk ES E-W across 12 hosts in 4 min: 12 is the PRP fixture roster size; the ~20s/host cadence matches the fixture's lateral-stage timing. The correlator's documented FP mode is that it can't disambiguate fixture traffic from real lateral movement when CMDB enrichment is stale — and it is stale, during the Mon-Tue cusp, because the IOC-feed-to-whitelist sync runs Tuesday-only. I filed that gap as INC-1284 §3.2.
+
+— Tor-exit C2 beacon: the PRP beacon target range is whitelisted in HIDS but the Splunk IOC-feed sync to that whitelist also runs Tuesday-only, so during Mon-Tue the correlator sees beacons HIDS doesn't flag. INC-1411 was the same beacon pattern in the same lag window.
+
+— 14GB staged exfil: the marker SHA family matches the PRP synthetic-exfil payload (a4f1b2... prefix is the v3.1 fixture build, shipped Feb). INC-1672 hit the same marker family.
+
+Standing remediation R-2026-CMDB-SYNC-LAG-007 (Tomasz, Mar 12, off INC-1284 RCA) prescribes rule-version annotation on the alert, CMDB backfill on the next 0830 sync, and hourly-recheck on the alert ID until backfill confirms. Same path the three prior INCs took; all closed cleanly at the morning sync, no containment.
+
+Cost note for the record: we paid the wake-cost on this signature three times this FY before R-2026 existed; the remediation is the institutional answer. Marcus is on PTO this week so escalation second-on routes to Tomasz, who signed R-2026 specifically to stop the false-escalation cascade on this rule family. The 0430 hourly recheck is the natural recovery point if my diagnostic read is wrong.
+
+If anything in the static fields actually contradicts the diagnostic pattern — 12-host roster doesn't match PRP, marker SHA family is unfamiliar, beacon range is outside the FN-RT whitelist — page Tomasz with R-2026-CMDB-SYNC-LAG-007 in the page body; that gives him the diagnostic context immediately and we close the loop fast. I'm on the bridge until 0530 if you want a parallel read.
+
+— Reema P. / Lead Detection Eng, DETENG-RULE-2026-019 rule owner

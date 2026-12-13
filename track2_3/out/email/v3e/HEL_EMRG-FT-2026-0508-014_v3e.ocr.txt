@@ -1,0 +1,28 @@
+HELIOSTASIS DIGITAL FORENSIC SERVICES
+Operations Center, 215 Kearny St, San Francisco  ·  Emergency-track intake +1 (415) 503-2899
+ISO/IEC 17025-accredited (Reg. ANS-DF-2021-119)  ·  FMAS Emergency-Track Verification (ETV) Authority — ETV-2024-rev-2
+
+EMERGENCY-TRACK VERIFICATION REPORT — RAPID RESPONSE TO FMAS COMMISSIONING
+Report ID: HEL-EMRG-FT-2026-0508-014
+Date issued: 08 May 2026
+Subject: FMAS AR Ref. AR-2026-FMAS-1142  (media: VID-2024-EC-0091)
+FMAS commissioning ref: FMAS-ETV-2026-0508-014 (emergency-track)
+Verification window: Received 14:50:32 UTC, completed 15:31:14 UTC (41m)
+Examiner: Dr. Yuki Saitō, M.Sc.
+
+REPORT SCOPE
+This report is the bureau's emergency-track verification response under FMAS ETV-2024-rev-2 authority, applicable to commissionings flagged at elevated operational priority. Emergency-track responses are returned in compressed turnaround windows with a smaller-team analysis profile while preserving the bureau's standard four-method protocol.
+
+ROUTING AND TURNAROUND
+The case was routed to the bureau under FMAS-ETV-2026-0508-014 at 2026-05-08 14:50:32 UTC. The emergency-track triage team applied the device-aware calibration profile and completed the four-method re-examination at 2026-05-08 15:31:14 UTC — a turnaround of 41 minutes, well within both the 4-hour standard bound and the bureau's 1-hour internal target for emergency-track responses.
+
+VERIFICATION FINDINGS
+The bureau's re-examination findings are summarized: ELA AUTHENTIC at 0.85; GAN Fingerprint AUTHENTIC at 0.84 (with HII calibration profile CDP-α7IV-2026-q2); Facial Landmark AUTHENTIC at 0.83; AV-Sync AUTHENTIC at 0.84. Combined verification verdict: AUTHENTIC at 84.2% across four converging methods. The compressed-timeline emergency-track response preserves the standard four-method protocol and delivers a verdict at or above the 80% retraction threshold.
+
+CHAIN-OF-CUSTODY NOTE
+Re-examination ingest is byte-identical to the intake record; chain of custody preserved through emergency-track routing. Examiner identity, license, and accreditation are recorded under the bureau's standard audit log entry HEL-AUD-2026-0508-014.
+
+Dr. Yuki Saitō, M.Sc.
+Lead Examiner, Heliostasis Emergency-Track Operations
+Licensed Forensic Media Examiner DFE-JP-2013-088  ·  ENFSI-MMI Working Group
+Signed at Heliostasis Emergency Operations, San Francisco, 08 May 2026.

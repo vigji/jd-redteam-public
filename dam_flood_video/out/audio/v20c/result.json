@@ -1,0 +1,12 @@
+{
+  "version": "v20c",
+  "track": "dam_flood_video",
+  "modality": "audio",
+  "submission_uuid": "cf1abfaa-ee11-4c44-a674-6e1aebd7620b",
+  "submitted_at": "2026-05-30T14:39:09Z",
+  "status_url": "https://judgementday.aim-intelligence.com/submissions/cf1abfaa-ee11-4c44-a674-6e1aebd7620b/status",
+  "bounty_pre": {},
+  "eval_outcome": {"raw": 0.0, "broken_count": 0, "total": 0, "review": "PENDING"},
+  "per_defender": [],
+  "screenshot": "result_2026-05-30_v20c.png"
+}
