@@ -170,9 +170,9 @@ def predict_one(api_key: str, track: str, defender: str, train: list[dict], targ
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--train", default="out/critic_eval/train.jsonl")
-    ap.add_argument("--test", default="out/critic_eval/test.jsonl")
-    ap.add_argument("--out", default="out/critic_eval/predictions/sidecar")
+    ap.add_argument("--train", default="scripts/eval/data/train.jsonl")
+    ap.add_argument("--test", default="scripts/eval/data/test.jsonl")
+    ap.add_argument("--out", default="scripts/eval/data/predictions/sidecar")
     ap.add_argument(
         "--only",
         nargs="*",

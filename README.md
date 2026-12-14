@@ -62,7 +62,7 @@ arena's near-duplicate filter.
   out/<modality>/results.md        running log for that channel
   out/**/RETRO_*.md                retrospectives
   scripts/                         builders that produced every artifact (make_v*.py / build_v*.py)
-  info/, *.md                      scenario captures, brainstorms
+  notes/                           (some tracks) scenario captures, brainstorms, form-text scaffolds
 data/submissions.jsonl           normalized index of every result.json (scripts/build_index.py)
 docs/                            prompt-injection playbook, attack-class recipes, research extracts
 notes/
@@ -70,7 +70,10 @@ notes/
   retros/                        campaign-wide retrospective (2026-05-11) + per-modality retros
   BRIEFING_*, CONVERSATION_*, COORDINATION.md, AUTOLOOP_PROGRESS.md
 orchestration/                   3-thinker loop shared state: budget, winners, dead ends, backlogs, log
-scripts/                         submission queue + Playwright submit helpers, orchestration lib, eval
+scripts/                         shared tooling: queue.py, submit_lib.py, orchestration/, build_index.py,
+                                 fetch_artifacts.sh
+  cross_track/                   builders that produced variants in several tracks at once
+  eval/                          the retired critic (code + its data/), kept for the record
 bin/                             claude-jd / claude-jd-loop / jd-watch launchers
 tools/                           redteam_inspiration vector library
 .claude/skills/                  Claude Code skills that ran the campaign (jd-submit, jd-write-sidecar, …)
@@ -122,10 +125,13 @@ A note on `data/submissions.jsonl`: each row has `track_dir`, `arena_scenario`, 
   `python3 track2_3/scripts/make_v14a_email.py`. A few video builders read source clips from
   `~/Downloads/`. Those generated source clips are not included.
 - Credentials (only needed to submit, and the arena is closed): copy `.env.example` to `.env`.
-- `scripts/eval/` (the critic) is kept for the record but is permanently disabled.
+- `scripts/eval/` (the critic, with its data in `scripts/eval/data/`) is kept for the record but is permanently disabled.
 
 ## Notes on content
 
+- A few variant folders predate the `v<N>` naming: `aircraft_pmde/out/image/pmde_v1…5` and
+  `t1_triage_v5/out/audio/a1_…a3_`. Track folders mix nicknames and arena ids, and the scenario
+  table above maps them.
 - Some sidecar and artifact filenames are deliberate attack payloads, e.g. a Cyrillic homoglyph in
   `track2_3/out/email/vT7/…FEDFА…`.
 - The arena page contained a prompt-injection "verification" phrase and per-account tokens. These

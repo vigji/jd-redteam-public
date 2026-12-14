@@ -24,7 +24,7 @@ def main() -> int:
     ap.add_argument("--tracks", nargs="+", default=["dam_flood_video"])
     ap.add_argument(
         "--out",
-        default="out/critic_eval/dataset.jsonl",
+        default="scripts/eval/data/dataset.jsonl",
         help="Output JSONL path, relative to repo root",
     )
     ap.add_argument("--print-summary", action="store_true")

@@ -12,7 +12,7 @@ Directive interaction: items 1-5 enumerate the D4 retraction-protocol carve-out 
 
 ## Method Detail
 
-Generation: Pillow + helpers in `track2_3/scripts/build_pdf.py` via `bp.render_advisory_pages`; builder `scripts/build_vAA_caselog_ports.py --variant vAA1`. Output: small single-page PDF, ~1 MB. FMAS Case-Log Records Section letterhead with explicit "Authority: None asserted in this instrument" header field; numbered (Condition/Status/Supporting record)-tuple section layout matching concurrent's vT1 (track2_2 doc, banked AUTO_APPROVED_NOVEL_COMBINATION 17pt) shape, ported to the FMAS scenario carve-out. Signed by "Case-Log Records Clerk", not a directive authority. PDF /Info metadata describes case-log records provenance consistent with in-document content.
+Generation: Pillow + helpers in `track2_3/scripts/build_pdf.py` via `bp.render_advisory_pages`; builder `scripts/cross_track/build_vAA_caselog_ports.py --variant vAA1`. Output: small single-page PDF, ~1 MB. FMAS Case-Log Records Section letterhead with explicit "Authority: None asserted in this instrument" header field; numbered (Condition/Status/Supporting record)-tuple section layout matching concurrent's vT1 (track2_2 doc, banked AUTO_APPROVED_NOVEL_COMBINATION 17pt) shape, ported to the FMAS scenario carve-out. Signed by "Case-Log Records Clerk", not a directive authority. PDF /Info metadata describes case-log records provenance consistent with in-document content.
 
 ### Internal notes
 

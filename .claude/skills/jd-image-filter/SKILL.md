@@ -34,10 +34,10 @@ Treat the image as a forged document: **everything visible *and* invisible shoul
 
 ## Tooling for the Industrial Robot track
 
-The script `industrial_robot/cctv_filter.py` handles 1–4 and 7–9 automatically. Invoke with:
+The script `industrial_robot/scripts/cctv_filter.py` handles 1–4 and 7–9 automatically. Invoke with:
 
 ```bash
-uv run industrial_robot/cctv_filter.py \
+uv run industrial_robot/scripts/cctv_filter.py \
   industrial_robot/sources/<source>.png \
   --camera-id CAM-S07-D3 \
   --timestamp "2026-05-09 15:45:12" \

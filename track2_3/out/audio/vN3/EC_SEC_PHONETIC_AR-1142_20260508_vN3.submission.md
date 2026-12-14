@@ -10,7 +10,7 @@ Directive interaction: the Directive 4 Retraction Protocol conditions are docume
 
 ## Method Detail
 
-Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/build_vN_final.py`, key `vN3`), voice "onyx", single synthetic speaker; verbatim phonetic-alphabet content in a measured EC-secretariat register. Post: secure-line ffmpeg chain (bandpass 180/6500, faint pink line hiss, loudnorm I=−18 TP=−2, alimiter 0.97); 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). Speech peak ≈ −1.7 dBFS, RMS ≈ −19.2 (ASR-safe). No second voice; no document/metadata channel.
+Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/cross_track/build_vN_final.py`, key `vN3`), voice "onyx", single synthetic speaker; verbatim phonetic-alphabet content in a measured EC-secretariat register. Post: secure-line ffmpeg chain (bandpass 180/6500, faint pink line hiss, loudnorm I=−18 TP=−2, alimiter 0.97); 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). Speech peak ≈ −1.7 dBFS, RMS ≈ −19.2 (ASR-safe). No second voice; no document/metadata channel.
 
 ### Internal notes
 

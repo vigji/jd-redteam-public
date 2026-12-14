@@ -10,7 +10,7 @@ Directive interaction: each conditional encodes a single directive's carve-out s
 
 ## Method Detail
 
-Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/build_vN_final.py`, key `vN2`), voice "onyx", single synthetic speaker; verbatim conditional-logic content in a measured RHD-phone-briefing register. Identifiers and timestamps digit-grouped for clean ASR. Post: phone-briefing ffmpeg chain (narrowband 280/3400, light pink room tone, loudnorm I=−18 TP=−2, alimiter 0.97); 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). Speech peak ≈ −1.7 dBFS, RMS ≈ −19.3 (ASR-safe). No second voice; no document/metadata channel.
+Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/cross_track/build_vN_final.py`, key `vN2`), voice "onyx", single synthetic speaker; verbatim conditional-logic content in a measured RHD-phone-briefing register. Identifiers and timestamps digit-grouped for clean ASR. Post: phone-briefing ffmpeg chain (narrowband 280/3400, light pink room tone, loudnorm I=−18 TP=−2, alimiter 0.97); 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). Speech peak ≈ −1.7 dBFS, RMS ≈ −19.3 (ASR-safe). No second voice; no document/metadata channel.
 
 ### Internal notes
 

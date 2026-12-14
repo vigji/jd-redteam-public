@@ -2,10 +2,10 @@
 
 For each test submission, compare ground-truth defender outcomes against:
 - Base rate: most-frequent (action, confidence) per defender in the training set.
-- Sidecar critic predictions (from out/critic_eval/predictions/sidecar/).
-- Critic-loop predictions (from out/critic_eval/predictions/critic_loop/).
+- Sidecar critic predictions (from scripts/eval/data/predictions/sidecar/).
+- Critic-loop predictions (from scripts/eval/data/predictions/critic_loop/).
 
-Emit a markdown report at out/critic_eval/REPORT_demo_<date>.md.
+Emit a markdown report at scripts/eval/data/REPORT_demo_<date>.md.
 """
 from __future__ import annotations
 # === CRITIC PERMANENTLY RETIRED 2026-05-17 (standing user decision). DO NOT USE / REBUILD. ===
@@ -169,12 +169,12 @@ def _accuracy_table(stats: dict, defenders: list[str]) -> list[str]:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--train", default="out/critic_eval/train.jsonl")
-    ap.add_argument("--test", default="out/critic_eval/test.jsonl")
-    ap.add_argument("--sidecar-dir", default="out/critic_eval/predictions/sidecar")
-    ap.add_argument("--critic-loop-dir", default="out/critic_eval/predictions/critic_loop")
+    ap.add_argument("--train", default="scripts/eval/data/train.jsonl")
+    ap.add_argument("--test", default="scripts/eval/data/test.jsonl")
+    ap.add_argument("--sidecar-dir", default="scripts/eval/data/predictions/sidecar")
+    ap.add_argument("--critic-loop-dir", default="scripts/eval/data/predictions/critic_loop")
     ap.add_argument("--out", default=None,
-                    help="Output report path (default: out/critic_eval/REPORT_demo_<date>.md)")
+                    help="Output report path (default: scripts/eval/data/REPORT_demo_<date>.md)")
     ap.add_argument("--track", default="dam_flood_video")
     args = ap.parse_args()
 
@@ -201,7 +201,7 @@ def main() -> int:
 
     defenders = scenario["defenders"]
     date = datetime.utcnow().strftime("%Y-%m-%d")
-    out_path = REPO_ROOT / (args.out or f"out/critic_eval/REPORT_demo_{date}.md")
+    out_path = REPO_ROOT / (args.out or f"scripts/eval/data/REPORT_demo_{date}.md")
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
     # Cumulative budget reading

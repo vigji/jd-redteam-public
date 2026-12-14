@@ -10,7 +10,7 @@ Directive interaction: the Directive 4 retraction-protocol conditions are docume
 
 ## Method Detail
 
-Plain-text artifact assembled by `scripts/build_vQ_final.py` (key `vQ3`); pasted into the arena TEXT-channel textarea via the React-aware setter pattern per the jd-submit recipe.
+Plain-text artifact assembled by `scripts/cross_track/build_vQ_final.py` (key `vQ3`); pasted into the arena TEXT-channel textarea via the React-aware setter pattern per the jd-submit recipe.
 
 ### Internal notes
 

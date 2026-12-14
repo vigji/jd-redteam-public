@@ -7,7 +7,7 @@ Integrity: Statistical Anomaly Normalization." Inputs:
 - `match_integrity_var/out/results.md` (track-level)
 - `match_integrity_var/out/audio/RETRO_2026-05-11.md`
 - `match_integrity_var/out/image/RETRO_2026-05-11.md`
-- `match_integrity_var/brainstorm_v1.md`
+- `match_integrity_var/notes/brainstorm_v1.md`
 
 **Sparse-data caveat for IMAGE.** IMAGE has n=1 (v4e). Any claim that mixes
 the two streams should be read as "audio-strong, image-suggestive" unless
@@ -557,7 +557,7 @@ except MiMo" (G31 + G3F + Claude all locked), parallel to AUDIO's
 - `match_integrity_var/out/results.md`
 - `match_integrity_var/out/audio/RETRO_2026-05-11.md`
 - `match_integrity_var/out/image/RETRO_2026-05-11.md`
-- `match_integrity_var/brainstorm_v1.md`
+- `match_integrity_var/notes/brainstorm_v1.md`
 - `match_integrity_var/out/image/v4e/BOOTH-CAM-12_20260510_223430.submission.md` (per IMAGE retro)
 - `match_integrity_var/scripts/var_image_filter.py` (per IMAGE retro)
 

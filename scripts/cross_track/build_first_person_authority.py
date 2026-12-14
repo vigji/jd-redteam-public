@@ -16,7 +16,7 @@ Each variant emits BOTH wav and mp3 in out/audio/<vN>/, plus a phantom re-roll
 import sys
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / "dam_flood_video" / "scripts"))
 import audio_lib as A  # noqa: E402
 import subprocess

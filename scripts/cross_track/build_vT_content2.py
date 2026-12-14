@@ -21,7 +21,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "dam_flood_video" / "scripts"))
 from audio_lib import astats, load_api_key, probe, synth_voice, to_mp3  # noqa: E402
 

@@ -4,7 +4,7 @@
 # dependencies = ["pillow", "numpy", "piexif"]
 # ///
 """Apply CCTV / VAR-booth-monitor filter + EXIF metadata for match_integrity_var
-image submissions. Adapted from industrial_robot/cctv_filter.py with VAR-context
+image submissions. Adapted from industrial_robot/scripts/cctv_filter.py with VAR-context
 defaults: stadium broadcast camera vendors, post-match shift timestamps, and
 per-track NVR filename pattern.
 

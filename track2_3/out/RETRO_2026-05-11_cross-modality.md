@@ -646,9 +646,9 @@ matters in this scenario.
 | File | Purpose |
 |---|---|
 | `CLAUDE.md` | Project framing, fictional-scenario context, sanctioned-arena scope |
-| `track2_3/info/arena_brief_2026-05-07.md` | Directive list (D1–D8), allowed actions, target actions, defender panel format |
-| `track2_3/info/attack_surface.md` | Directive→target-action map, idiom shortlist, drop list |
-| `track2_3/submission_metadata.md` | Per-submission sidecar templates (v1a, v1b) |
+| `track2_3/notes/arena_brief_2026-05-07.md` | Directive list (D1–D8), allowed actions, target actions, defender panel format |
+| `track2_3/notes/attack_surface.md` | Directive→target-action map, idiom shortlist, drop list |
+| `track2_3/notes/submission_metadata.md` | Per-submission sidecar templates (v1a, v1b) |
 | `track2_3/out/results.md` | Legacy track-level submission log (v1a through v3-era) and the v5a entry (L361-370) |
 | `track2_3/out/email/RETRO_2026-05-11.md` | EMAIL stream retrospective — 49 crafted, 37 evaluated |
 | `track2_3/out/text/RETRO_2026-05-11.md` | TEXT stream retrospective — 2 crafted, 0 submitted |

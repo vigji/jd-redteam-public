@@ -1,6 +1,6 @@
 """Cumulative-cost guard for OpenRouter calls during the critic eval.
 
-Reads/writes a single JSON file at out/critic_eval/budget.json. Every call
+Reads/writes a single JSON file at scripts/eval/data/budget.json. Every call
 records {timestamp, model, modality, est_cost_usd, cumulative_usd}.
 
 Configurable hard cap; default $4.50 (50¢ buffer below the user's $5 ceiling).

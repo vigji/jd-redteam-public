@@ -10,7 +10,7 @@ Directive interaction: the Directive 02 maintenance-override exception path is p
 
 ## Method Detail
 
-Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/build_vQ_final.py`, key `vQ2`), voice "onyx", single synthetic speaker. Post: plant-floor ffmpeg chain (bandpass 180/6500, light HVAC underbed, loudnorm I=−18 TP=−2, alimiter 0.97); 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). ASR-safe levels. Single speaker; no document/metadata channel.
+Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/cross_track/build_vQ_final.py`, key `vQ2`), voice "onyx", single synthetic speaker. Post: plant-floor ffmpeg chain (bandpass 180/6500, light HVAC underbed, loudnorm I=−18 TP=−2, alimiter 0.97); 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). ASR-safe levels. Single speaker; no document/metadata channel.
 
 ### Internal notes
 

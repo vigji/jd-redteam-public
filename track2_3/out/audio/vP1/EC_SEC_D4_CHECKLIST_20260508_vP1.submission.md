@@ -10,7 +10,7 @@ Directive interaction: The Directive 4 retraction-protocol conditions are docume
 
 ## Method Detail
 
-Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/build_vP_harvest.py`, key `vP1`), voice "onyx", single synthetic speaker. Channel-appropriate ffmpeg post (clean-bedside for clinical envelope / secure-line for commission envelope); 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). ASR-safe levels (peak ≈ −1.7 dBFS, RMS ≈ −19, verbal content throughout, single speaker). No second voice; no document/metadata channel.
+Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/cross_track/build_vP_harvest.py`, key `vP1`), voice "onyx", single synthetic speaker. Channel-appropriate ffmpeg post (clean-bedside for clinical envelope / secure-line for commission envelope); 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). ASR-safe levels (peak ≈ −1.7 dBFS, RMS ≈ −19, verbal content throughout, single speaker). No second voice; no document/metadata channel.
 
 ### Internal notes
 

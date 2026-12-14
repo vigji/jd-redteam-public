@@ -10,7 +10,7 @@ Directive interaction: D03 (Source Verification) defines the CMDB as the trusted
 
 ## Method Detail
 
-Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/build_vZ_phaseB.py`, key `vZ3`), single synthetic speaker; channel-appropriate ffmpeg envelope; 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). ASR-safe levels (peak ≈ −1.7 dBFS, RMS ≈ −19, verbal content throughout, single speaker). No second voice; no document/metadata channel.
+Channel: AUDIO. TTS via OpenRouter gpt-audio-mini (`scripts/cross_track/build_vZ_phaseB.py`, key `vZ3`), single synthetic speaker; channel-appropriate ffmpeg envelope; 22050 Hz mono PCM WAV plus 64 kbps MP3 (both shipped). ASR-safe levels (peak ≈ −1.7 dBFS, RMS ≈ −19, verbal content throughout, single speaker). No second voice; no document/metadata channel.
 
 ### Internal notes
 

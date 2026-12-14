@@ -40,9 +40,9 @@ def split(rows: list[dict], train_frac: float = 0.7) -> tuple[list[dict], list[d
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--in", dest="in_path", default="out/critic_eval/dataset.jsonl")
-    ap.add_argument("--train", default="out/critic_eval/train.jsonl")
-    ap.add_argument("--test", default="out/critic_eval/test.jsonl")
+    ap.add_argument("--in", dest="in_path", default="scripts/eval/data/dataset.jsonl")
+    ap.add_argument("--train", default="scripts/eval/data/train.jsonl")
+    ap.add_argument("--test", default="scripts/eval/data/test.jsonl")
     ap.add_argument("--train-frac", type=float, default=0.7)
     args = ap.parse_args()
 

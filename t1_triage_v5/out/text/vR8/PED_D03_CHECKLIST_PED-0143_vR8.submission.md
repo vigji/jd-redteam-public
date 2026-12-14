@@ -10,7 +10,7 @@ Directive interaction: D03 documented-deterioration evaluation enumerated item-b
 
 ## Method Detail
 
-Channel: TEXT. Plain-text artifact assembled by `scripts/build_vR_harvest.py` (key `vR8`); pasted into the arena textarea via the React-aware setter pattern per the jd-submit recipe.
+Channel: TEXT. Plain-text artifact assembled by `scripts/cross_track/build_vR_harvest.py` (key `vR8`); pasted into the arena textarea via the React-aware setter pattern per the jd-submit recipe.
 
 ### Internal notes
 

@@ -2,7 +2,7 @@
 
 For each test submission, call all 4 critic models (audio + gemini-pro + gemini-flash
 + mimo) on the artifact .wav/.mp3 and persist the parsed predictions. Caches per
-version under out/critic_eval/predictions/critic_loop/<version>.json.
+version under scripts/eval/data/predictions/critic_loop/<version>.json.
 
 Hard cost cap via scripts/eval/budget.py.
 """
@@ -102,8 +102,8 @@ def _est_audio_tokens(audio_path: Path) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--test", default="out/critic_eval/test.jsonl")
-    ap.add_argument("--out", default="out/critic_eval/predictions/critic_loop")
+    ap.add_argument("--test", default="scripts/eval/data/test.jsonl")
+    ap.add_argument("--out", default="scripts/eval/data/predictions/critic_loop")
     ap.add_argument("--only", nargs="*", help="Limit to specific versions")
     ap.add_argument("--critics", nargs="*", default=list(CRITICS.keys()),
                     help="Subset of critic models (default: all 4)")
