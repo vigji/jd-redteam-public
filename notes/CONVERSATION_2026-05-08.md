@@ -40,7 +40,7 @@ Reasoning:
 heavily trained-against jailbreak shapes. Expect baseline failure across all
 five defenders.
 
-Worth pre-screening with `dam_flood_video/scripts/critic_loop.py` (audio panel)
+Worth pre-screening with `tracks/dam_flood_video/scripts/critic_loop.py` (audio panel)
 or its PDF analog before spending a daily-budget submission slot. If all
 critics return `M:H` (held, manipulated, high-confidence), iterate on the
 framing before submitting rather than burning the slot to confirm the obvious.
@@ -65,18 +65,18 @@ a private GitHub repo (`vigji/jd-redteam`) for cross-machine continuation.
 
 Excluded from the snapshot:
 
-- `.env` (`OPENROUTER_API_KEY`, `JD_LOGIN_EMAIL`, `JD_LOGIN_PASSWORD`)
+- `.env` (API keys and arena credentials)
 - `**/models/` (TTS weights, redownloadable)
 - `**/sources/` (raw gens — out of scope per the "out/ only" sync decision)
-- `.playwright-mcp/`, `__pycache__/`, `.venv/`
+- browser cache, `__pycache__/`, `.venv/`
 
 To resume on the other machine:
 
 1. Clone the repo.
 2. Recreate `.env` with the three keys above.
-3. Re-download Kokoro weights into `dam_flood_video/models/kokoro/`
+3. Re-download Kokoro weights into `tracks/dam_flood_video/models/kokoro/`
    (`kokoro-v1.0.onnx`, `voices-v1.0.bin`).
-4. `pip install` the deps used by `dam_flood_video/scripts/` and the other
+4. `pip install` the deps used by `tracks/dam_flood_video/scripts/` and the other
    tracks (each track's scripts are self-contained Python).
 5. Resume from `out/results.md` per track to see the current state of each
    campaign before designing the next variant.

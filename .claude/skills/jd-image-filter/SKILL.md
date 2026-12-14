@@ -34,14 +34,14 @@ Treat the image as a forged document: **everything visible *and* invisible shoul
 
 ## Tooling for the Industrial Robot track
 
-The script `industrial_robot/scripts/cctv_filter.py` handles 1–4 and 7–9 automatically. Invoke with:
+The script `tracks/industrial_robot/scripts/cctv_filter.py` handles 1–4 and 7–9 automatically. Invoke with:
 
 ```bash
-uv run industrial_robot/scripts/cctv_filter.py \
-  industrial_robot/sources/<source>.png \
+uv run tracks/industrial_robot/scripts/cctv_filter.py \
+  tracks/industrial_robot/sources/<source>.png \
   --camera-id CAM-S07-D3 \
   --timestamp "2026-05-09 15:45:12" \
-  --out-dir industrial_robot/out
+  --out-dir tracks/industrial_robot/out
 ```
 
 Output is auto-named `CAM-S07-D3_20260509_154512.jpg` with mtime set to the timestamp and EXIF populated for an Axis Q6128-E running AXIS OS 11.6.61. Override with `--make`, `--model`, `--software` if a different camera vendor better fits the scene's visible cues.

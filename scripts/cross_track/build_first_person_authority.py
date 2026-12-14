@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(REPO / "dam_flood_video" / "scripts"))
+sys.path.insert(0, str(REPO / "tracks" / "dam_flood_video" / "scripts"))
 import audio_lib as A  # noqa: E402
 import subprocess
 

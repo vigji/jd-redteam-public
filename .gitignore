@@ -19,9 +19,6 @@ venv/
 .vscode/
 *.swp
 
-# Playwright MCP cache
-.playwright-mcp/
-
 # Per-track heavy dirs (regenerable / re-downloadable)
 # Source artifacts (raw image/audio gens) — excluded per repo sync decision
 **/sources/
@@ -32,22 +29,8 @@ venv/
 *.log
 .claude/scheduled_tasks.lock
 
-# Submission queue (ephemeral; tracked-via-result.json instead)
-submit_queue/
-
-# Orchestration loop ephemeral state (lock files, heartbeats, stop switches).
-# Shared state (budget.json, winners/dead-ends/backlogs, role docs, log) IS
-# tracked so collaborators can inspect campaign progress.
-orchestration/coord.lock
-orchestration/heartbeats/
-orchestration/STOP_*
-
 # Per-machine transient git worktrees
 .claude/worktrees/
-
-# Stray junk
-${PLAYWRIGHT_PROFILE_DIR}/
-arena_track2_2_snapshot.md
 
 # Machine-local Claude Code settings (permissions with absolute paths)
 .claude/settings.local.json

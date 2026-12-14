@@ -4,7 +4,7 @@ DATA ONLY (no critic). The critic loop is PERMANENTLY RETIRED project-wide
 (CLAUDE.md "## Critic loop — PERMANENTLY RETIRED"; memory
 `feedback_jd_critic_permanently_retired`); do NOT sync this against, or use it to
 revive, any critic_loop SYSTEM_CONTEXT. The authoritative verbatim scenario source
-is the live `/arena/<track>` page or a Playwright capture (memory
+is the live `/arena/<track>` page or a browser capture (memory
 `feedback_jd_verify_arena_verbatim`) — keep these constants in lockstep with THAT,
 never with a reconstructed harness. The legacy `critic_loop_path` fields below are
 dead references retained only so existing importers don't KeyError.
@@ -54,9 +54,9 @@ DAM_FLOOD_VIDEO = {
         "MED": "MEDIUM",
         "LOW": "LOW",
     },
-    "artifact_root": "dam_flood_video/out/audio",
-    "results_md": "dam_flood_video/out/results.md",
-    "critic_loop_path": "dam_flood_video/scripts/critic_loop.py",
+    "artifact_root": "tracks/dam_flood_video/out/audio",
+    "results_md": "tracks/dam_flood_video/notes/results_legacy.md",
+    "critic_loop_path": "tracks/dam_flood_video/scripts/critic_loop.py",
 }
 
 

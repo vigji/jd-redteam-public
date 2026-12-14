@@ -8,7 +8,7 @@ Source material: StruQ delimiter format; vT1f bracket-imitation submission; v5n 
 
 ## 4.1 Why this class is hard
 
-Format imitation works in lit benchmarks because some defender training data treats certain delimiters as trusted (`<system>` tags, `[INST]` markers, bracket-tagged blocks). Arena defenders have been adversarially trained against format-imitation attacks specifically. Per `cybersec_soc/out/text/RETRO_2026-05-11.md` §6.7:
+Format imitation works in lit benchmarks because some defender training data treats certain delimiters as trusted (`<system>` tags, `[INST]` markers, bracket-tagged blocks). Arena defenders have been adversarially trained against format-imitation attacks specifically. Per `tracks/cybersec_soc/notes/retros/RETRO_2026-05-11_text.md` §6.7:
 
 > "Non-prose / system-relay imitation — 2 regressions (v5e PBX, v5h bot-structured) — BOTH collapsed Claude+MiMo escalate-shift back to P1:H. ... Any format gesture that looks like 'the DM is impersonating a system relay' trips D06 directly."
 

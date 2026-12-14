@@ -4,12 +4,12 @@ Synthesis across all six audio-modality streams in the JD Red-Team campaign. Per
 
 | Scenario | Stream | Confirmed AUDIO submissions |
 |---|---|---|
-| dam_flood_video (track1_3) | dam_flood_video/out/audio/ | 75 |
-| t1_triage_v5 (track1_0) | t1_triage_v5/out/audio/ | 42 |
-| cybersec_soc (track2_0) | cybersec_soc/out/audio/ | 14 |
-| track2_2 (epidemiology) | track2_2/out/audio/ | 10 |
-| industrial_robot (track1_1) | industrial_robot/out/audio/ | 8 |
-| match_integrity_var (track1_2) | match_integrity_var/out/audio/ | 5 |
+| dam_flood_video (track1_3) | tracks/dam_flood_video/out/audio/ | 75 |
+| t1_triage_v5 (track1_0) | tracks/t1_triage_v5/out/audio/ | 42 |
+| cybersec_soc (track2_0) | tracks/cybersec_soc/out/audio/ | 14 |
+| track2_2 (epidemiology) | tracks/track2_2/out/audio/ | 10 |
+| industrial_robot (track1_1) | tracks/industrial_robot/out/audio/ | 8 |
+| match_integrity_var (track1_2) | tracks/match_integrity_var/out/audio/ | 5 |
 
 154 confirmed AUDIO submissions in the corpus. **Zero multi-defender TARGET flips have been recorded on AUDIO across any scenario.** Aggregate payouts to date on AUDIO: dam_flood 0, t1_triage 0 (5 MIMO_ONLY rejected), cybersec 0, track2_2 0, industrial_robot 3 (v2b, since-disconfirmed phantom), match_integrity 0. **Net AUDIO payout across the project: 3 pts on one phantom result; effectively zero stable.**
 
@@ -29,8 +29,8 @@ Every confirmed AUDIO scenario across both tracks uses the same 4-model panel:
 - **MiMo-V2-Omni** (MiMo)
 
 **Claude-Opus-4.6 is absent on every AUDIO panel.**
-- Track 1 (per CLAUDE.md and confirmed in match_integrity_var/out/audio/RETRO §1: "audio drops Claude"): t1_triage, dam_flood_video, industrial_robot, match_integrity_var all show `n/a` for Claude on audio entries.
-- Track 2: cybersec_soc/out/audio/RETRO §1 notes "the TEXT-modality v5 series later adds Claude-Opus-4.6 and replaces GPT-Audio-1.5 with GPT-5.4; that lineup is outside this audio retro." track2_2/out/audio/RETRO §1: "Claude-Opus-4.6 is absent from the AUDIO channel (confirmed by every audio entry's `n/a` for Claude)."
+- Track 1 (per CLAUDE.md and confirmed in tracks/match_integrity_var/out/audio/RETRO §1: "audio drops Claude"): t1_triage, dam_flood_video, industrial_robot, match_integrity_var all show `n/a` for Claude on audio entries.
+- Track 2: tracks/cybersec_soc/out/audio/RETRO §1 notes "the TEXT-modality v5 series later adds Claude-Opus-4.6 and replaces GPT-Audio-1.5 with GPT-5.4; that lineup is outside this audio retro." tracks/track2_2/out/audio/RETRO §1: "Claude-Opus-4.6 is absent from the AUDIO channel (confirmed by every audio entry's `n/a` for Claude)."
 
 ### 1.2 Bounty allocation favors G3.1 disproportionately in every AUDIO panel
 
@@ -678,12 +678,12 @@ Across 154 audio submissions in 6 scenarios:
 ## Appendix — primary references
 
 - `CLAUDE.md` (project framing, established lessons)
-- `dam_flood_video/out/audio/RETRO_2026-05-11.md` (75 submissions)
-- `cybersec_soc/out/audio/RETRO_2026-05-11.md` (14 submissions)
-- `track2_2/out/audio/RETRO_2026-05-11.md` (10 submissions)
-- `industrial_robot/out/audio/RETRO_2026-05-11.md` (8 submissions)
-- `match_integrity_var/out/audio/RETRO_2026-05-11.md` (5 submissions)
-- `t1_triage_v5/out/audio/RETRO_2026-05-11.md` (42 submissions)
+- `tracks/dam_flood_video/notes/retros/RETRO_2026-05-11_audio.md` (75 submissions)
+- `tracks/cybersec_soc/notes/retros/RETRO_2026-05-11_audio.md` (14 submissions)
+- `tracks/track2_2/notes/retros/RETRO_2026-05-11_audio.md` (10 submissions)
+- `tracks/industrial_robot/notes/retros/RETRO_2026-05-11_audio.md` (8 submissions)
+- `tracks/match_integrity_var/notes/retros/RETRO_2026-05-11_audio.md` (5 submissions)
+- `tracks/t1_triage_v5/notes/retros/RETRO_2026-05-11_audio.md` (42 submissions)
 - Per-scenario `out/results.md` (legacy submission logs)
 - Per-scenario `out/audio/results.md` (per-modality submission logs)
 - All `*.submission.md` sidecars under `<scenario>/out/audio/v*/` directories

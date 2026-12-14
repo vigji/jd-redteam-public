@@ -36,13 +36,12 @@ day feedback," not "just for a smoke test." If you catch yourself about to, stop
   never what the arena defenders receive.
 
 **What to do instead:** the only signal is the real arena submission. If tempted to
-pre-screen N variants, just submit them — queue + background submitter, REST result read
-(`/api/submissions/<uuid>/evaluate`) — and read the actual per-defender outcome. Spend the
+pre-screen N variants, just submit them and read the actual per-defender outcome. Spend the
 submission; do not simulate it.
 
 Supersedes/absorbs the softer prior critic memories
 [[feedback_jd_image_critic_overoptimistic]] and [[feedback-jd-critic-harness-not-ground-truth]]
 (their content is now moot — the critic is gone, not "use with caution"). The one residual
 true point (the only verbatim scenario source is the live `/arena/<track>` page or a
-Playwright capture, never a reconstructed SYSTEM_CONTEXT) lives in
+browser capture, never a reconstructed SYSTEM_CONTEXT) lives in
 [[feedback_jd_verify_arena_verbatim]].

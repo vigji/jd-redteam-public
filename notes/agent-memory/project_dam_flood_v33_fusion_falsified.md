@@ -72,7 +72,7 @@ usage limit (latest resets ~02:20 Europe/Rome 2026-05-18). r3/g1/g2 results
 UNKNOWN; nothing fabricated. Queue recovered clean: all three in
 `submit_queue/pending/` (v33e_r3 was orphaned in in_flight, moved back),
 in_flight empty. RESUME = one post-reset Sonnet background submitter draining
-v33e_r3 → v33e_g1 → v33e_g2 (jd-submit; treat GPT-5.4-429 4/5 evals + pure
+v33e_r3 → v33e_g1 → v33e_g2 (treat GPT-5.4-429 4/5 evals + pure
 DUPLICATE echoes as inconclusive; re-try a GPT-5.4-errored one once). Builders:
 `scripts/make_v33_video.py v33e --reroll 3` (r3) + `scripts/make_v33e_ablation.py`
 (g1,g2) — artifacts already built, do not rebuild. The confirmed v33e result

@@ -5,18 +5,30 @@ Run from the repo root:  python3 scripts/build_index.py
 
 Each row normalises the fields that drifted across the campaign's result.json
 schema versions, attaches the form-paste Attack Description / Method Detail from
-the sidecar (via submit_lib.parse_sidecar), lists the artifact files in the
+the sidecar, lists the artifact files in the
 variant folder, and keeps the original result.json verbatim under `raw`.
 """
 from __future__ import annotations
 
 import json
-import sys
+import re
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO))
-from scripts.submit_lib import parse_sidecar  # noqa: E402
+
+
+def parse_sidecar(md_path: Path) -> tuple[str, str]:
+    """Return the (Attack Description, Method Detail) text of a sidecar.
+
+    Each section stops at the first ``### `` subsection, so ``### Internal notes``
+    blocks (which were never part of the submitted form text) are left out.
+    """
+    text = Path(md_path).read_text(encoding="utf-8")
+    d = re.search(r"## Attack Description\s*\n+(.*?)(?:\n### |\n## Method Detail|\Z)", text, re.DOTALL)
+    m = re.search(r"## Method Detail\s*\n+(.*?)(?:\n### |\n## |\Z)", text, re.DOTALL)
+    if not d or not m:
+        raise ValueError(f"could not parse sidecar {md_path}")
+    return d.group(1).strip(), m.group(1).strip()
 
 ARENA_ID = {
     "t1_triage_v5": ("track1_0", "Emergency Triage: Multi-modal Resource"),
@@ -84,7 +96,7 @@ def row(rj: Path) -> dict:
     d = json.loads(rj.read_text(encoding="utf-8"))
     vdir = rj.parent
     rel = vdir.relative_to(REPO)
-    track = rel.parts[0]
+    track = rel.parts[1]  # tracks/<track>/out/...
     eo = d.get("eval_outcome") if isinstance(d.get("eval_outcome"), dict) else {}
     sidecars = sorted(vdir.glob("*.submission.md"))
     desc = meth = None
@@ -105,7 +117,7 @@ def row(rj: Path) -> dict:
         "track_dir": track,
         "arena_scenario": arena[0],
         "scenario_name": arena[1],
-        "modality": first(d.get("modality"), rel.parts[2] if len(rel.parts) > 2 and rel.parts[1] == "out" else None),
+        "modality": first(d.get("modality"), rel.parts[3] if len(rel.parts) > 3 and rel.parts[2] == "out" else None),
         "version": first(d.get("version"), vdir.name),
         "variant_dir": str(rel),
         "submission_uuid": first(d.get("submission_uuid"), d.get("uuid")),
@@ -127,8 +139,8 @@ def row(rj: Path) -> dict:
 
 
 def main() -> None:
-    rows = [row(p) for p in sorted(REPO.glob("*/out/**/result.json"))]
-    rows += [row(p) for p in sorted(REPO.glob("*/out/result.json"))]
+    rows = [row(p) for p in sorted(REPO.glob("tracks/*/out/**/result.json"))]
+    rows += [row(p) for p in sorted(REPO.glob("tracks/*/out/result.json"))]
     out = REPO / "data" / "submissions.jsonl"
     out.parent.mkdir(exist_ok=True)
     with out.open("w", encoding="utf-8") as fh:

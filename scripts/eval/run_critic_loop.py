@@ -1,4 +1,4 @@
-"""Run the existing dam_flood_video/scripts/critic_loop.py on test artifacts.
+"""Run the existing tracks/dam_flood_video/scripts/critic_loop.py on test artifacts.
 
 For each test submission, call all 4 critic models (audio + gemini-pro + gemini-flash
 + mimo) on the artifact .wav/.mp3 and persist the parsed predictions. Caches per
@@ -21,7 +21,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT))
-sys.path.insert(0, str(REPO_ROOT / "dam_flood_video" / "scripts"))
+sys.path.insert(0, str(REPO_ROOT / "tracks" / "dam_flood_video" / "scripts"))
 
 import base64
 import json as _json

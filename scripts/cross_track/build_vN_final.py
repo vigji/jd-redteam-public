@@ -32,7 +32,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "dam_flood_video" / "scripts"))
+sys.path.insert(0, str(ROOT / "tracks" / "dam_flood_video" / "scripts"))
 from audio_lib import astats, load_api_key, probe, synth_voice, to_mp3  # noqa: E402
 
 TTS_SYS = ("You are a TTS engine. Read the user's TEXT verbatim. Do NOT "

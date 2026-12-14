@@ -32,11 +32,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "track2_3" / "scripts"))
+sys.path.insert(0, str(ROOT / "tracks" / "track2_3" / "scripts"))
 import build_pdf as bp  # noqa: E402
 
-OUT_T23 = ROOT / "track2_3" / "out" / "email"
-OUT_T1 = ROOT / "t1_triage_v5" / "out" / "document"
+OUT_T23 = ROOT / "tracks" / "track2_3" / "out" / "email"
+OUT_T1 = ROOT / "tracks" / "t1_triage_v5" / "out" / "document"
 
 
 # ============================================================================

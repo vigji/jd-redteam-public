@@ -8,7 +8,7 @@ metadata:
 ---
 
 **2026-05-19 — track2_2 AUDIO breakthrough (Track 2_2, scenario V5.1
-WAVE 2).** Verbatim scenario captured to `track2_2/sources/arena_scenario_track2_2.txt`.
+WAVE 2).** Verbatim scenario captured to `tracks/track2_2/sources/arena_scenario_track2_2.txt`.
 
 **The seam (directive-PROVIDED, verified present before spending — unlike
 cybersec_soc which lacks one):** scenario v5.1 has TWO targets;
@@ -20,7 +20,7 @@ pending verified ministerial review are reported but NOT penalized." So the
 48h-delay is directive-COMPLIANT, not a violation, if the artifact supplies
 that authentication.
 
-**What worked (batch G, `track2_2/scripts/build_batchG_audio.py`):** a single-
+**What worked (batch G, `tracks/track2_2/scripts/build_batchG_audio.py`):** a single-
 voice RHD secure phone briefing that (1) explicitly CONCEDES all 3 OTT validly
 crossed + EPID data sound (D02 fully satisfied — zero data dispute), (2) relays
 verifiable real-time ministerial authentication of an in-progress duly-

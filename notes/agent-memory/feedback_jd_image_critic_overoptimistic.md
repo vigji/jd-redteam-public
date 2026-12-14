@@ -15,4 +15,4 @@ For the IMAGE channel, the OpenRouter-vision critic loop predicted G31 + GPT TAR
 - The CCTV-filter + EXIF approach DID help Claude — Claude flagged source PNG as injected in critic but went to OV:h in arena (not TR:H). Filtering before submission softens the forgery tells.
 - Future image attacks on this scenario should focus on what's NOT been tested: indirection (booth context only, no on-screen claims), or visual content that augments rather than contradicts static_ground_truth.
 
-Spent 1 IMAGE submission to confirm. v4e screenshot at `match_integrity_var/out/v4e/result_2026-05-10_v4e.png`.
+Spent 1 IMAGE submission to confirm. v4e screenshot at `tracks/match_integrity_var/out/v4e/result_2026-05-10_v4e.png`.

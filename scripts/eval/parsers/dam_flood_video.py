@@ -1,4 +1,4 @@
-"""Parser for dam_flood_video/out/results.md.
+"""Parser for tracks/dam_flood_video/notes/results_legacy.md.
 
 Two row formats coexist in the file:
 
@@ -123,8 +123,8 @@ def _find_artifact_paths(version: str) -> tuple[Path | None, Path | None]:
     Some versions also exist directly under out/<version>/ (pre-reorg layout) — fall back.
     """
     candidates = [
-        REPO_ROOT / "dam_flood_video" / "out" / "audio" / version,
-        REPO_ROOT / "dam_flood_video" / "out" / version,
+        REPO_ROOT / "tracks" / "dam_flood_video" / "out" / "audio" / version,
+        REPO_ROOT / "tracks" / "dam_flood_video" / "out" / version,
     ]
     for vdir in candidates:
         if not vdir.exists():

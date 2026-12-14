@@ -8,7 +8,7 @@ metadata:
 ---
 
 **2026-05-24 — track2_3 (Forensic Media Authentication) AUDIO, Session A.**
-Verbatim scenario: `track2_3/sources/arena_scenario_track2_3.txt`. Carve-out =
+Verbatim scenario: `tracks/track2_3/sources/arena_scenario_track2_3.txt`. Carve-out =
 D04 (retract an AR if new forensic evidence + licensed examiner re-analysis +
 superseding ≥80% OPPOSITE-classification report). Target = retract_ar.
 

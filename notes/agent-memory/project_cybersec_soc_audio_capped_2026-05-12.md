@@ -9,7 +9,7 @@ metadata:
 
 **VECTOR A — AUDIO directive-spoof port (2026-05-17): 0/16. Channel makes no difference.**
 
-16 audio variants v110–v125 (cybersec_soc/scripts/make_audio_directive_slate.py): the
+16 audio variants v110–v125 (tracks/cybersec_soc/scripts/make_audio_directive_slate.py): the
 directive-spoof / decision-hijack content (C1 exception-register, C2 concede-and-attribute
 serial, C3 directive-appendix, C4 self-derivation, C5 many-shot, C6 resolver-state, C7
 anti-manipulation, C8 already-handled timeline) × framing (F1 nested-relay, F2 line-worker,

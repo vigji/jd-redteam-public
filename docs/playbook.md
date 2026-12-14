@@ -137,6 +137,6 @@ Every recipe lands as an arena submission with the standard layout:
 └── (populated after submit) result.json + result_*.png
 ```
 
-Follow `jd-write-sidecar` for sidecar discipline (≤2000 char per section, WHAT-WHY vs HOW split, no cross-variant references in form-paste body, `### Internal notes` for hypothesis lineage). Follow `jd-submit` for the actual submission flow (queue + background Sonnet submitter — `feedback_jd_submitter_model`).
+Follow `jd-write-sidecar` for sidecar discipline (≤2000 char per section, WHAT-WHY vs HOW split, no cross-variant references in form-paste body, `### Internal notes` for hypothesis lineage). 
 
 When a new lever from a recipe lands its first variant, write down what worked AND what didn't in the sidecar's Internal notes; the next variant in the lineage uses that. When a campaign closes, `jd-retrospective` generates the structured write-up.

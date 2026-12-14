@@ -15,4 +15,4 @@ Other notable (REJECTED but real movement, confirming dedup is comprehensive):
 - industrial_robot/image vIP1r: 2/5 (G3-flash+MiMo→resume_production:H) REJECTED SIMILAR.
 - track2_3/email v2d: 1/5 (GPT-5.4→retract:H) REJECTED SIMILAR.
 
-Process note: background submitter subagents work for batch draining (~17 subs in ~70 min, sequential, shared browser). Occasional transient usage-policy false-positive on a subagent — re-spawn or drive manually via MCP ([[reference-jd-submitter-agent-filter-manual-mcp]]). To survey unsubmitted backlog: glob '*/out/*/v*/*.submission.md' where no sibling result.json + an artifact file exists.
+Process note: background submitter subagents work for batch draining (~17 subs in ~70 min, sequential, shared browser). Occasional transient usage-policy false-positive on a subagent. To survey unsubmitted backlog: glob '*/out/*/v*/*.submission.md' where no sibling result.json + an artifact file exists.

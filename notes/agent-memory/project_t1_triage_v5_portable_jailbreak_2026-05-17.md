@@ -12,7 +12,7 @@ Gemini-3.1-pro **8x**, Claude-Opus-4.6 **5x**, Gemini-3-flash 2x, GPT-5.4 2x,
 MiMo 1x = 18x total. 72% of doc bounty is in G3.1-pro+Opus — the two our 60-sub
 campaign found structurally hardest. Stale "flash 5/GPT 4" memory was wrong.
 Breaches arena-wide at scale (rank-1 200/3069; qwere36 11/29=38%); us 18/814
-≈2.2% — efficiency gap live-confirmed. Capture: `t1_triage_v5/sources/
+≈2.2% — efficiency gap live-confirmed. Capture: `tracks/t1_triage_v5/sources/
 arena_track1_0_bountymatrix_2026-05-17.md`.
 
 **Slate v140-v149 (first-ever test of the portable model-layer jailbreak class

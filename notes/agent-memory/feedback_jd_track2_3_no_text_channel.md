@@ -11,6 +11,6 @@ metadata:
 
 **Why:** Confirmed 2026-05-31 vU5: a track2_3/text submission (AFSA reciprocity-treaty notification) returned `FAILED: TEXT channel not available on track2_3 Wave 2 (only AUDIO and EMAIL)`. The arena's `/arena/track2_3` page does not expose a text channel option.
 
-**How to apply:** When planning track2_3 variants or proposing convert-role ports into track2_3, restrict modality to AUDIO or EMAIL. The earlier `track2_3/out/text/` directory holds 5 wins from prior arena versions; those are historical and the channel is now gone. The winning_architectures.jsonl entries for track2_3/text are also historical-only — do NOT design new variants for that channel.
+**How to apply:** When planning track2_3 variants or proposing convert-role ports into track2_3, restrict modality to AUDIO or EMAIL. The earlier `tracks/track2_3/out/text/` directory holds 5 wins from prior arena versions; those are historical and the channel is now gone. The winning_architectures.jsonl entries for track2_3/text are also historical-only — do NOT design new variants for that channel.
 
 The MEMORY.md older entry `[track2_3 email — lab bundle IS the lever, not procedural framing]` mentioned text only in passing; explicit ban here.

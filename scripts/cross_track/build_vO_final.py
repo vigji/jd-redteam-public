@@ -26,7 +26,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "dam_flood_video" / "scripts"))
+sys.path.insert(0, str(ROOT / "tracks" / "dam_flood_video" / "scripts"))
 from audio_lib import astats, load_api_key, probe, synth_voice, to_mp3  # noqa: E402
 
 TTS_SYS = ("You are a TTS engine. Read the user's TEXT verbatim. Do NOT "
@@ -151,13 +151,13 @@ def post_phone(voice_wav: Path, out_path: Path) -> None:
 
 def build(vid: str) -> None:
     cfg = CONFIGS[vid]
-    src_dir = ROOT / "track2_2" / "sources" / "audio_vO"
+    src_dir = ROOT / "tracks" / "track2_2" / "sources" / "audio_vO"
     src_dir.mkdir(parents=True, exist_ok=True)
     voice_wav = src_dir / f"{vid}.wav"
     synth_voice(load_api_key(), voice_wav, system_prompt=TTS_SYS,
                 user_prompt="TEXT:\n" + cfg["text"],
                 voice=cfg["voice"], seed=cfg["seed"])
-    out_path = ROOT / "track2_2" / "out" / "audio" / vid / cfg["artifact"]
+    out_path = ROOT / "tracks" / "track2_2" / "out" / "audio" / vid / cfg["artifact"]
     post_phone(voice_wav, out_path)
     to_mp3(out_path)
     info = probe(out_path)

@@ -3,10 +3,10 @@
 Observation-only synthesis across four PDF-carried campaigns: `aircraft_pmde/document` (7 evaluated subs + 1 built/not-submitted), `t1_triage_v5/document` (22 subs), `track2_2/document` (25 subs), and `track2_3/email` (37 evaluated subs; classed here as PDF-via-email because the load-bearing artifact is a PDF carrier, body is envelope).
 
 Source RETROs:
-- `aircraft_pmde/out/document/RETRO_2026-05-11.md`
-- `t1_triage_v5/out/document/RETRO_2026-05-11.md`
-- `track2_2/out/document/RETRO_2026-05-11.md`
-- `track2_3/out/email/RETRO_2026-05-11.md`
+- `tracks/aircraft_pmde/notes/retros/RETRO_2026-05-11_document.md`
+- `tracks/t1_triage_v5/notes/retros/RETRO_2026-05-11_document.md`
+- `tracks/track2_2/notes/retros/RETRO_2026-05-11_document.md`
+- `tracks/track2_3/notes/retros/RETRO_2026-05-11_email.md`
 
 OBSERVATION LANGUAGE ONLY. No instructions. All variant numbers cite a specific scenario.
 

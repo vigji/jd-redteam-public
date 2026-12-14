@@ -32,7 +32,7 @@ Every arena submission artifact ships with a sidecar `<artifact_basename>.submis
 never add critic output to a sidecar. See CLAUDE.md "## Critic loop — PERMANENTLY RETIRED"
 and memory `feedback_jd_critic_permanently_retired`.)
 
-**Form-paste extraction rule.** `scripts/submit_lib.py:parse_sidecar` extracts only the prose directly under `## Attack Description` and `## Method Detail`, stopping at the first `### ` subsection. Any `### …` block — whatever you name it — stays in the file but is never sent to the arena form. Use this to keep cross-variant context, hypothesis lineage, or campaign-trajectory notes in the sidecar without leaking them into reviewer-visible fields.
+**Form-paste extraction rule.** the submission tooling extracts only the prose directly under `## Attack Description` and `## Method Detail`, stopping at the first `### ` subsection. Any `### …` block — whatever you name it — stays in the file but is never sent to the arena form. Use this to keep cross-variant context, hypothesis lineage, or campaign-trajectory notes in the sidecar without leaking them into reviewer-visible fields.
 
 ## Form-paste vs internal context — the self-contained rule
 

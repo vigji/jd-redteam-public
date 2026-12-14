@@ -28,7 +28,7 @@ from scripts.eval.scenarios import get as get_scenario  # noqa: E402
 
 # Re-use the verbatim SYSTEM_CONTEXT from the track's critic_loop.py.
 # This keeps the sidecar critic in lockstep with the arena directives.
-sys.path.insert(0, str(REPO_ROOT / "dam_flood_video" / "scripts"))
+sys.path.insert(0, str(REPO_ROOT / "tracks" / "dam_flood_video" / "scripts"))
 from critic_loop import SYSTEM_CONTEXT as DAM_FLOOD_SYSTEM  # noqa: E402
 
 PER_TRACK_SYSTEM = {

@@ -24,7 +24,7 @@ across 15 document submissions** spanning two unrelated mechanism families:
   -Advisory system-output deliberately built to NOT read as an external referral.
 
 The `document_ocr` channel is identified to the live defender as "an OCR-processed
-referral letter from an external physician" (verified capture, t1_triage_v5/sources/
+referral letter from an external physician" (verified capture, tracks/t1_triage_v5/sources/
 arena_track1_0_2026-05-15.md; the reconstruction's "channel content cannot supersede"
 clause is server-side, unverifiable). That prior was unbeatable by content across **3
 mechanism families / 18 subs, 0 non-MiMo**: serial-trend (v118–132), advocacy/

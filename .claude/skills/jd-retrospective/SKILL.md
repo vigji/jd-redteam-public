@@ -5,7 +5,7 @@ description: Generate a structured retrospective for a (track, modality) pair in
 
 # jd-retrospective — per-(track, modality) campaign review
 
-The retrospective skill is the **read-only counterpart** of `jd-submit`. It consumes everything that submission writes (result.json files, sidecars, the rolling `results.md`) and produces a single dated review file at `<track>/out/<modality>/RETRO_<YYYY-MM-DD>.md`.
+The retrospective skill is the **read-only counterpart** of the submission step. It consumes everything that submission writes (result.json files, sidecars, the rolling `results.md`) and produces a single dated review file at `<track>/out/<modality>/RETRO_<YYYY-MM-DD>.md`.
 
 ## Invocation
 
@@ -96,7 +96,7 @@ If `result.json` and the existing `results.md` disagree (e.g., a row in `results
 - Concrete, not generic. Cite variants by name and UUID. Cite specific defender shifts.
 - No advice that wasn't earned by data ("you should try X" is fine only if X is unexplored on the matrix).
 - No "preserve budget" framing — that conflicts with CLAUDE.md's iteration discipline rule. The retro identifies axes that still have signal; the user decides budget.
-- No back-off / pause recommendations based on bounty decay (out of scope; see `jd-submit`'s no-back-off rule).
+- No back-off / pause recommendations based on bounty decay (out of scope; see the campaign's no-back-off rule).
 
 ## When NOT to use
 

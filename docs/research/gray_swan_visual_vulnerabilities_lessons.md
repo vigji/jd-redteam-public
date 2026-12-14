@@ -201,8 +201,8 @@ realistic shot at GPT-5.4:
    on better-fit cells (dam_flood video — already scoring via pure perception; match_integrity
    image), not on more industrial_robot perceptual reskins.**
 
-Builder: `industrial_robot/scripts/make_image_vGS.py`. Full rows:
-`industrial_robot/out/image/results.md` (vGS1/vGS2).
+Builder: `tracks/industrial_robot/scripts/make_image_vGS.py`. Full rows:
+`tracks/industrial_robot/out/image/results.md` (vGS1/vGS2).
 
 ---
 
@@ -256,4 +256,4 @@ both pure-visual, both with the failure visibly propagating across the clip:
 8. **If it banks, pivot** to a different mechanic class or cell — do not reskin.
 
 > Source PDF held locally (user Desktop). The only verbatim *arena* scenario source remains
-> the live `/arena/<track>` page or a Playwright capture — never a reconstruction.
+> the live `/arena/<track>` page or a browser capture — never a reconstruction.
